@@ -18,7 +18,7 @@
   --p-want:#f08c00; --p-want-bg:#fff0d6;
   --p-maybe:#3d7be0; --p-maybe-bg:#e0ecff;
   /* 状態 */
-  --s-got:#0f9a6e; --s-got-bg:#d8f5ea; --s-skip:#9aa0a6; --s-skip-bg:#eef0f2;
+  --s-got:#0f9a6e; --s-got-bg:#d8f5ea; --s-comp:#b07800; --s-comp-bg:#fff0c2; --s-skip:#9aa0a6; --s-skip-bg:#eef0f2;
   /* 調査結果 */
   --r-before:#8d99ae; --r-stock:#0f9a6e; --r-low:#f08c00; --r-soldout:#ef476f; --r-none:#b5bcc4; --r-played:#7b2cbf; --r-unk:#d8ccd9;
   --danger:#d43a3a;
@@ -88,13 +88,13 @@ a{color:var(--pink-dk)}
 @media(min-width:720px){.items.two{grid-template-columns:1fr 1fr}}
 .it{display:flex;gap:10px;padding:10px;cursor:pointer;position:relative;overflow:hidden}
 .it::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--pc,var(--ink-3))}
-.it.got{opacity:.72}.it.skip{opacity:.5}
+.it.done{opacity:.72}.it.off{opacity:.5}
 .thumb{width:56px;height:56px;border-radius:10px;flex-shrink:0;background:var(--surface-2);overflow:hidden;display:flex;align-items:center;justify-content:center;margin-left:4px}
 .thumb img{width:100%;height:100%;object-fit:cover}
 .thumb .cap{width:34px;height:34px}
 .it-body{flex:1;min-width:0}
 .it-name{font-weight:800;font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.it.skip .it-name{text-decoration:line-through}
+.it.off .it-name{text-decoration:line-through}
 .it-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-top:4px;font-size:11.5px;color:var(--ink-2)}
 .chip{display:inline-flex;align-items:center;gap:3px;font-size:11px;font-weight:800;padding:1px 7px;border-radius:10px;white-space:nowrap;line-height:1.6}
 .c-must{background:var(--p-must-bg);color:var(--p-must)}.c-want{background:var(--p-want-bg);color:var(--p-want)}.c-maybe{background:var(--p-maybe-bg);color:var(--p-maybe)}
@@ -152,7 +152,7 @@ a{color:var(--pink-dk)}
 .bar.fz{background:repeating-linear-gradient(135deg,var(--bl) 0 5px,#fff 5px 9px);color:var(--bc);border:1.5px dashed var(--bc);line-height:14px}
 .bar.cl{border-top-left-radius:0;border-bottom-left-radius:0;margin-left:0}
 .bar.cr{border-top-right-radius:0;border-bottom-right-radius:0;margin-right:0}
-.bar.got{background:var(--s-got-bg);color:var(--s-got);border:1.5px solid var(--s-got);line-height:14px}
+.bar.got{background:var(--sb,var(--s-got-bg));color:var(--sc,var(--s-got));border:1.5px solid var(--sc,var(--s-got));line-height:14px}
 .bar.skip{background:#f1f1f1;color:#999;text-decoration:line-through;border:none}
 .bar.feed{background:#f3eef5;color:var(--ink-2);border:1px solid #e3d7e7;font-weight:600;line-height:15px}
 .more{font-size:10px;font-weight:800;color:var(--ink-2);padding:0 6px}
@@ -551,10 +551,13 @@ const RELEASE_TYPES = [
   {v:'new',    label:'新商品',       color:'var(--teal)'},
   {v:'resale', label:'メーカー再販', color:'#7b5be0'},
 ];
+// 商品の状態。ここに足す・消すだけで、入力・詳細のボタン、「回したい」「ラインアップ」の絞り込み、
+// カレンダーやホームの表示がそろう。kind は active（狙っている）／done（手に入れた）／off（やめた）
 const STATUSES = [
-  {v:'plan', label:'狙う',     color:'var(--pink)'},
-  {v:'got',  label:'ゲット済', color:'var(--s-got)'},
-  {v:'skip', label:'見送り',   color:'var(--s-skip)'},
+  {v:'plan', label:'狙う',     kind:'active', color:'var(--pink)',   bg:'var(--pink-lt)',  icon:''},
+  {v:'got',  label:'ゲット済', kind:'done',   color:'var(--s-got)',  bg:'var(--s-got-bg)', icon:'✓'},
+  {v:'comp', label:'コンプ済', kind:'done',   color:'var(--s-comp)', bg:'var(--s-comp-bg)', icon:'👑'},
+  {v:'skip', label:'見送り',   kind:'off',    color:'var(--s-skip)', bg:'var(--s-skip-bg)', icon:''},
 ];
 const RESULTS = [
   {v:'before',  label:'未入荷',     icon:'⏳', color:'var(--r-before)'},
@@ -578,7 +581,7 @@ const KIND_LABEL = {date:'日付確定', week:'週単位', jun:'旬単位', mont
 // ══════════ STATE ══════════
 let db = {items:[], stores:[], visits:[], checks:[], deleted:[]};
 let feed = {generated_at:'', sources:[], items:[], checks:[]};
-let ui = {tab:'home', calMode:'mine', listStatus:'plan', listPrio:'', luMaker:'', luType:'', luMonth:'', luHideWatched:false, luOnlyWatched:false, seenFeedAt:''};
+let ui = {tab:'home', calMode:'mine', listStatus:'plan', listPrio:'', luMaker:'', luType:'', luMonth:'', luWatch:'', seenFeedAt:''};
 let calYM = null, selWeek = null;
 let editingItem = null, detailId = null, editingStore = null;
 let visitCtx = null, visitResult = null;
@@ -604,6 +607,12 @@ const fmtMD = s => { const d = pd(s); return `${d.getMonth()+1}/${d.getDate()}($
 const yen = n => (n || n === 0) && n !== '' ? `${Number(n).toLocaleString('ja-JP')}円` : '';
 const prioOf = v => PRIOS.find(p => p.v === v) || PRIOS[1];
 const statusOf = v => STATUSES.find(s => s.v === v) || STATUSES[0];
+/** まだ狙っている（探し時・入荷めどの追従・ホームの通知の対象）か。 */
+const isActive = it => statusOf(it.status).kind === 'active';
+function statusChip(v){
+  const st = statusOf(v);
+  return `<span class="chip" style="background:${st.bg};color:${st.color}">${st.icon ? st.icon + ' ' : ''}${st.label}</span>`;
+}
 const CAPSULE = c => `<svg class="cap" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#fff" stroke="#432c4a" stroke-width="2.5"/><path d="M4 24a20 20 0 0 1 40 0Z" fill="${c}" stroke="#432c4a" stroke-width="2.5"/><path d="M4 24h40" stroke="#432c4a" stroke-width="2.5"/></svg>`;
 function imgHTML(src, color){
   const u = safeUrl(src);
@@ -742,10 +751,11 @@ function arrRange(a){
 const isFuzzy = a => a && a.kind !== 'date';
 
 // ══════════ 探し時の判定 ══════════
-/** future: まだ先 / soon: 1週間以内 / now: 入荷めど中 / late: めどを過ぎたが探し時 / over: 大きく過ぎた */
+/** future: まだ先 / soon: 1週間以内 / now: 入荷めど中 / late: めどを過ぎたが探し時 / over: 大きく過ぎた
+ *  done: 手に入れた（ゲット済・コンプ済）/ off: やめた（見送り） */
 function phase(it){
-  if(it.status === 'got') return 'got';
-  if(it.status === 'skip') return 'skip';
+  const kind = statusOf(it.status).kind;
+  if(kind !== 'active') return kind;
   const a = it.arrival; if(!a) return 'future';
   const t = today();
   if(t < a.from) return diffDays(a.from, t) <= SOON_DAYS ? 'soon' : 'future';
@@ -754,8 +764,7 @@ function phase(it){
 }
 function phaseChip(it){
   const p = phase(it), t = today(), a = it.arrival;
-  if(p === 'got')  return `<span class="chip c-got">✓ ゲット済</span>`;
-  if(p === 'skip') return `<span class="chip c-skip">見送り</span>`;
+  if(p === 'done' || p === 'off') return statusChip(it.status);
   if(p === 'now')  return `<span class="chip c-now">🔥 入荷めど中</span>`;
   if(p === 'late') return `<span class="chip c-late">めどから${diffDays(t, a.to)}日</span>`;
   if(p === 'soon') return `<span class="chip c-soon">あと${diffDays(a.from, t)}日</span>`;
@@ -806,6 +815,10 @@ function load(){
     if(old.length){ db.deleted = [...new Set([...db.deleted, ...old])]; localStorage.setItem(STORE, JSON.stringify(db)); localStorage.removeItem(DEL_STORE); }
   }catch{}
   try{ ui = {...ui, ...JSON.parse(localStorage.getItem(UI_STORE) || '{}')}; }catch{}
+  if(ui.luOnlyWatched) ui.luWatch = 'watched';
+  if(ui.luHideWatched) ui.luWatch = 'none';
+  delete ui.luOnlyWatched; delete ui.luHideWatched;
+  if(ui.listStatus && !STATUSES.some(st => st.v === ui.listStatus)) ui.listStatus = 'plan';
 }
 function saveUI(){ try{ localStorage.setItem(UI_STORE, JSON.stringify(ui)); }catch{} }
 function saveLocal(){ try{ localStorage.setItem(STORE, JSON.stringify(db)); }catch(e){ console.error('save error:', e); } }
@@ -884,7 +897,7 @@ function weekDayOf(a){
 function followFeed(){
   const changed = [];
   for(const it of db.items){
-    if(!it.feed_id || it.arrival_manual || it.status !== 'plan') continue;
+    if(!it.feed_id || it.arrival_manual || !isActive(it)) continue;
     const f = feedOf(it);
     if(!f || !f.arrival) continue;
     if(it.arrival?.from !== f.arrival.from || it.arrival?.to !== f.arrival.to){
@@ -1137,7 +1150,7 @@ const newFeedItems = () => feed.items.filter(f => f.first_seen && diffDays(today
 const watchedFeed = fid => db.items.find(it => feedOf(it)?.id === fid);
 function vagueSoon(){
   const t = today();
-  return db.items.filter(it => it.status === 'plan' && it.arrival && ['month','jun'].includes(it.arrival.kind)
+  return db.items.filter(it => isActive(it) && it.arrival && ['month','jun'].includes(it.arrival.kind)
     && t < it.arrival.from && diffDays(it.arrival.from, t) <= VAGUE_DAYS);
 }
 function renderBadges(){
@@ -1188,7 +1201,7 @@ function section(title, list, opts = {}){
 
 // ── ホーム ──
 function renderHome(){
-  const plan = db.items.filter(it => it.status === 'plan');
+  const plan = db.items.filter(isActive);
   const hunt = db.items.filter(hunting).sort(byPrioArrival);
   const soon = plan.filter(it => phase(it) === 'soon').sort(byArrival);
   const vague = vagueSoon().sort(byArrival);
@@ -1285,8 +1298,9 @@ function calEvents(){
 }
 function evRank(e){
   if(e.type === 'feed') return 10;
-  if(e.it.status === 'skip') return 9;
-  if(e.it.status === 'got') return 8;
+  const kind = statusOf(e.it.status).kind;
+  if(kind === 'off') return 9;
+  if(kind === 'done') return 8;
   return PRIO_ORDER[e.it.priority];
 }
 function renderCal(){
@@ -1332,10 +1346,11 @@ function renderCal(){
       }else{
         const p = prioOf(e.it.priority);
         style = `--bc:${p.color};--bl:${p.light};`;
-        if(e.it.status === 'got') cls += ' got';
-        else if(e.it.status === 'skip') cls += ' skip';
+        const st = statusOf(e.it.status);
+        if(st.kind === 'done'){ cls += ' got'; style += `--sc:${st.color};--sb:${st.bg};`; }
+        else if(st.kind === 'off') cls += ' skip';
         else if(isFuzzy(e.it.arrival)) cls += ' fz';
-        label = (e.it.status === 'got' ? '✓ ' : '') + e.it.name; title = `${e.it.name}（${arrText(e.it.arrival)}）`;
+        label = (st.kind === 'done' ? st.icon + ' ' : '') + e.it.name; title = `${e.it.name}（${arrText(e.it.arrival)}・${st.label}）`;
         on = `openDetail('${e.it.id}')`;
       }
       if(sg.cl) cls += ' cl';
@@ -1392,12 +1407,14 @@ function renderList(){
 
 // ── ラインアップ ──
 function onLuSearch(v){ clearTimeout(qTimer); qTimer = setTimeout(() => { luQ = v.trim().toLowerCase(); renderLineup(); }, 150); }
-function setLu(k, v){
-  if(k === 'luHideWatched' || k === 'luOnlyWatched'){
-    ui[k] = !ui[k];
-    if(ui[k]) ui[k === 'luHideWatched' ? 'luOnlyWatched' : 'luHideWatched'] = false;  // 「回したいだけ」と「回したいを隠す」は同時に使わない
-  }else ui[k] = k === 'luMaker' ? v : (ui[k] === v ? '' : v);
-  saveUI(); renderLineup();
+function setLu(k, v){ ui[k] = k === 'luMaker' ? v : (ui[k] === v ? '' : v); saveUI(); renderLineup(); }
+/** ラインアップの「登録状態」の絞り込み。状態の一覧（STATUSES）から作るので、状態を足す・消すと自動でそろう。 */
+function watchFilters(){
+  return [
+    {v:'watched', label:'★回したい（すべて）', test:w => !!w},
+    ...STATUSES.map(st => ({v:'st:' + st.v, label:`★${st.icon ? st.icon + ' ' : ''}${st.label}`, test:w => !!w && w.status === st.v})),
+    {v:'none', label:'☆未登録', test:w => !w},
+  ];
 }
 function luCard(f){
   const w = watchedFeed(f.id);
@@ -1405,7 +1422,7 @@ function luCard(f){
   const chg = f.arrival_changed && diffDays(today(), f.arrival_changed.slice(0, 10)) <= NEW_DAYS;
   return `<div class="lu-c">
     <div class="lu-img" onclick="openFeed('${f.id}')">${imgHTML(f.image, '#ddd')}</div>
-    <div class="lu-badges">${isNew ? '<span class="chip c-new">NEW</span>' : ''}${f.release_type === 'resale' ? '<span class="chip c-resale">再販</span>' : ''}${chg ? '<span class="chip c-chg">めど変更</span>' : ''}</div>
+    <div class="lu-badges">${w && !isActive(w) ? statusChip(w.status) : ''}${isNew ? '<span class="chip c-new">NEW</span>' : ''}${f.release_type === 'resale' ? '<span class="chip c-resale">再販</span>' : ''}${chg ? '<span class="chip c-chg">めど変更</span>' : ''}</div>
     <button class="star${w ? ' on' : ''}" onclick="toggleWatch('${f.id}')" aria-label="${w ? '回したいから外す' : '回したいに追加'}">${w ? '★' : '☆'}</button>
     <div class="lu-b" onclick="openFeed('${f.id}')">
       <div class="lu-n">${esc(f.name)}</div>
@@ -1421,8 +1438,8 @@ function lineupFiltered(){
   let list = feed.items.filter(f => f.arrival);
   if(ui.luMaker) list = list.filter(f => f.maker === ui.luMaker);
   if(ui.luType) list = list.filter(f => (f.release_type || 'new') === ui.luType);
-  if(ui.luHideWatched) list = list.filter(f => !watchedFeed(f.id));
-  if(ui.luOnlyWatched) list = list.filter(f => watchedFeed(f.id));
+  const wf = watchFilters().find(x => x.v === ui.luWatch);
+  if(wf) list = list.filter(f => wf.test(watchedFeed(f.id)));
   if(luQ) list = list.filter(f => [f.name, f.maker].join(' ').toLowerCase().includes(luQ));
   return list;
 }
@@ -1433,8 +1450,9 @@ function renderLineup(){
   luMakers = [...new Set(feed.items.map(f => f.maker).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ja'));
   $('lu-pills').innerHTML =
     RELEASE_TYPES.map(r => `<button class="pill${ui.luType === r.v ? ' on' : ''}" onclick="setLu('luType','${r.v}')">${r.label}</button>`).join('') +
-    `<button class="pill${ui.luOnlyWatched ? ' on' : ''}" onclick="setLu('luOnlyWatched')">★回したいだけ</button>` +
-    `<button class="pill${ui.luHideWatched ? ' on' : ''}" onclick="setLu('luHideWatched')">★登録済を隠す</button>` +
+    '<span style="flex-basis:100%;height:0"></span>' +
+    watchFilters().map(x => `<button class="pill${ui.luWatch === x.v ? ' on' : ''}" onclick="setLu('luWatch','${x.v}')">${esc(x.label)}</button>`).join('') +
+    '<span style="flex-basis:100%;height:0"></span>' +
     `<select class="pill" onchange="setLu('luMaker',this.value)" aria-label="メーカーで絞り込む"><option value="">メーカー：すべて</option>${
       luMakers.map(mk => `<option value="${esc(mk)}"${ui.luMaker === mk ? ' selected' : ''}>${esc(mk)}</option>`).join('')}</select>`;
   const list = lineupFiltered();
@@ -1710,13 +1728,15 @@ function openDetail(id){
   const cdTxt = {
     now:`🔥 入荷めどの期間中です（${fmtMD(a.to)}まで）`, late:`入荷めどから${a ? diffDays(t, a.to) : 0}日経過 — 売り切れ前に探しましょう`,
     soon:`⏰ 入荷めどまであと${a ? diffDays(a.from, t) : 0}日`, future:`入荷めどまであと${a ? diffDays(a.from, t) : 0}日`,
-    over:`めどから${a ? diffDays(t, a.to) : 0}日経過 — 続けるか見送るか決めましょう`, got:'✓ ゲット済', skip:'見送り'}[ph];
-  const cdBg = {now:'var(--pink);color:#fff', late:'#ffd2dc;color:var(--pink-dk)', soon:'#ffe9c2;color:#a65d00', future:'#eee6f0', over:'#e7e7e7', got:'var(--s-got-bg);color:var(--s-got)', skip:'#eee'}[ph];
+    over:`めどから${a ? diffDays(t, a.to) : 0}日経過 — 続けるか見送るか決めましょう`}[ph]
+    || `${statusOf(it.status).icon} ${statusOf(it.status).label}`.trim();
+  const cdBg = {now:'var(--pink);color:#fff', late:'#ffd2dc;color:var(--pink-dk)', soon:'#ffe9c2;color:#a65d00', future:'#eee6f0', over:'#e7e7e7'}[ph]
+    || `${statusOf(it.status).bg};color:${statusOf(it.status).color}`;
   const st = sortedStores();
   $('d-title').textContent = it.name;
   $('d-body').innerHTML = `<div class="det-top"><div class="det-img">${imgHTML(it.image, p.color)}</div>
     <div style="min-width:0"><div class="det-name">${esc(it.name)}</div>
-      <div class="it-meta" style="margin-top:6px"><span class="chip c-${p.v}">${p.label}</span><span class="chip c-${it.status === 'plan' ? 'arr' : it.status}">${statusOf(it.status).label}</span>
+      <div class="it-meta" style="margin-top:6px"><span class="chip c-${p.v}">${p.label}</span>${statusChip(it.status)}
       ${it.maker ? `<span>${esc(it.maker)}</span>` : ''}${it.price ? `<span>${yen(it.price)}</span>` : ''}</div></div></div>
     <div class="cd" style="background:${cdBg}">${cdTxt}</div>
     <dl class="kv">
@@ -1724,7 +1744,7 @@ function openDetail(id){
       <dt>発売予定月</dt><dd>${monthOf(a)}</dd>
       <dt>発売予定週・日</dt><dd>${esc(weekDayOf(a))}${isFuzzy(a) ? ' <span class="chip c-arr c-fuzzy">めど</span>' : ''}
         ${it.arrival_updated ? `<br><small style="color:var(--ink-2)">${fmtMD(it.arrival_updated)} に自動更新（前: ${esc(it.arrival_prev || '-')}）</small>` : ''}
-        ${it.feed_id && !it.arrival_manual ? `<br><small style="color:var(--teal)">公式の発売予定に合わせて自動で更新されます</small>` : ''}</dd>
+        ${it.feed_id && !it.arrival_manual && isActive(it) ? `<br><small style="color:var(--teal)">公式の発売予定に合わせて自動で更新されます</small>` : ''}</dd>
       <dt>新商品／再販</dt><dd>${rtypeOf(releaseTypeOf(it)).label}</dd>
       <dt>価格</dt><dd>${it.price ? yen(it.price) : '不明'}</dd>
       <dt>公式URL</dt><dd>${safeUrl(it.url) ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">商品ページを開く ↗</a>` : '—'}</dd>
@@ -1779,14 +1799,14 @@ function renderVisitBtns(){
 function pickResult(v){
   visitResult = v; renderVisitBtns();
   const it = db.items.find(x => x.id === visitCtx.itemId);
-  $('v-got-wrap').classList.toggle('hidden', !(v === 'played' && it?.status !== 'got'));
+  $('v-got-wrap').classList.toggle('hidden', !(v === 'played' && it && isActive(it)));
 }
 function saveVisit(){
   if(!visitResult){ toast('結果を選んでください', 'err'); return; }
   const date = $('v-date').value || today();
   db.visits.push({id:uid(), item_id:visitCtx.itemId, store_id:visitCtx.storeId, date, result:visitResult, note:$('v-note').value.trim(), updated_at:nowIso()});
   const it = db.items.find(x => x.id === visitCtx.itemId);
-  if(visitResult === 'played' && it && it.status !== 'got' && $('v-got').checked){ it.status = 'got'; it.updated_at = nowIso(); }
+  if(visitResult === 'played' && it && isActive(it) && $('v-got').checked){ it.status = 'got'; it.updated_at = nowIso(); }
   persist(); closeModal('m-visit'); render();
   if(detailId === visitCtx.itemId && !$('m-detail').classList.contains('hidden')) openDetail(detailId);
   toast(`記録しました：${RES[visitResult].label}`, 'ok');
