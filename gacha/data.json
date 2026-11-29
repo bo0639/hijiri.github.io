@@ -258,7 +258,7 @@
         "to": "2026-11-22"
       },
       "priority": "want",
-      "status": "plan",
+      "status": "comp",
       "release_type": "new",
       "target": "",
       "url": "https://gashapon.jp/products/detail.php?jan_code=4570118184474000",
@@ -266,7 +266,7 @@
       "note": "",
       "feed_id": "g-9729b173b2",
       "created_at": "2026-11-29T13:35:06.117Z",
-      "updated_at": "2026-11-29T13:35:06.117Z"
+      "updated_at": "2026-11-29T13:38:56.141Z"
     },
     {
       "id": "32b60a89-5892-47ab-b5eb-10a55165e832",
