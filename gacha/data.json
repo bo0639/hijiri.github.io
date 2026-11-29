@@ -81,14 +81,14 @@
         "to": "2026-10-31"
       },
       "priority": "want",
-      "status": "plan",
+      "status": "got",
       "target": "",
       "url": "https://gashapon.jp/products/detail.php?jan_code=4582770054705000",
       "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258568_1.jpg",
       "note": "",
       "feed_id": "bandai-4c79d1fa19",
       "created_at": "2026-10-05T14:24:33.000Z",
-      "updated_at": "2026-10-05T14:24:33.000Z"
+      "updated_at": "2026-11-29T13:39:10.999Z"
     },
     {
       "id": "27a9dfdd-b287-4f24-864c-22c72ae3a112",
