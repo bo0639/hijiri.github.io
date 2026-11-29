@@ -179,6 +179,50 @@
       "feed_id": "g-29831fa390",
       "created_at": "2026-11-29T13:32:55.594Z",
       "updated_at": "2026-11-29T13:32:55.594Z"
+    },
+    {
+      "id": "a4ee4d17-a5a6-4213-9e7d-6dab50061ac2",
+      "name": "たまごっち カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "arrival": {
+        "kind": "week",
+        "label": "11月第3週",
+        "from": "2026-11-09",
+        "to": "2026-11-15"
+      },
+      "priority": "want",
+      "status": "plan",
+      "release_type": "resale",
+      "target": "",
+      "url": "https://gashapon.jp/products/detail.php?jan_code=4582769889752000",
+      "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000234106_1.jpg",
+      "note": "",
+      "feed_id": "g-042a6a6840",
+      "created_at": "2026-11-29T13:34:35.294Z",
+      "updated_at": "2026-11-29T13:34:35.294Z"
+    },
+    {
+      "id": "fefe11af-b036-4f44-9379-23e42472f7f0",
+      "name": "たまごっち めじるしアクセサリー 30th anniversary edition",
+      "maker": "バンダイ",
+      "price": 300,
+      "arrival": {
+        "kind": "week",
+        "label": "11月第4週",
+        "from": "2026-11-16",
+        "to": "2026-11-22"
+      },
+      "priority": "want",
+      "status": "plan",
+      "release_type": "new",
+      "target": "",
+      "url": "https://gashapon.jp/products/detail.php?jan_code=4582770071023000",
+      "image": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259540_1.jpg",
+      "note": "",
+      "feed_id": "g-bff4f8dd4f",
+      "created_at": "2026-11-29T13:34:37.367Z",
+      "updated_at": "2026-11-29T13:34:37.367Z"
     }
   ],
   "stores": [],
