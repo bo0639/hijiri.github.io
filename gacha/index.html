@@ -578,7 +578,7 @@ const KIND_LABEL = {date:'日付確定', week:'週単位', jun:'旬単位', mont
 // ══════════ STATE ══════════
 let db = {items:[], stores:[], visits:[], checks:[], deleted:[]};
 let feed = {generated_at:'', sources:[], items:[], checks:[]};
-let ui = {tab:'home', calMode:'mine', listStatus:'plan', listPrio:'', luMaker:'', luType:'', luMonth:'', luHideWatched:false, seenFeedAt:''};
+let ui = {tab:'home', calMode:'mine', listStatus:'plan', listPrio:'', luMaker:'', luType:'', luMonth:'', luHideWatched:false, luOnlyWatched:false, seenFeedAt:''};
 let calYM = null, selWeek = null;
 let editingItem = null, detailId = null, editingStore = null;
 let visitCtx = null, visitResult = null;
@@ -1095,14 +1095,17 @@ function importData(input){
 }
 
 // ══════════ NAV / MODAL ══════════
+// タブごとに最後に見ていた位置（別のタブから戻ったときに、その位置に戻す）
+const scrollPos = {};
 function go(tab){
+  if(ui.tab !== tab) scrollPos[ui.tab] = window.scrollY;
   ui.tab = tab; saveUI();
   document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === 'v-' + tab));
   document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('on', b.dataset.v === tab));
   $('fab').classList.toggle('hidden', tab === 'stores' || tab === 'lineup');
   if(tab === 'lineup' && feed.generated_at){ ui.seenFeedAt = feed.generated_at; saveUI(); }
   render();
-  window.scrollTo(0, 0);
+  window.scrollTo(0, scrollPos[tab] || 0);
 }
 function openModal(id){ $(id).classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
 function closeModal(id){
@@ -1389,7 +1392,13 @@ function renderList(){
 
 // ── ラインアップ ──
 function onLuSearch(v){ clearTimeout(qTimer); qTimer = setTimeout(() => { luQ = v.trim().toLowerCase(); renderLineup(); }, 150); }
-function setLu(k, v){ ui[k] = (k === 'luHideWatched') ? !ui[k] : (k === 'luMaker' ? v : (ui[k] === v ? '' : v)); saveUI(); renderLineup(); }
+function setLu(k, v){
+  if(k === 'luHideWatched' || k === 'luOnlyWatched'){
+    ui[k] = !ui[k];
+    if(ui[k]) ui[k === 'luHideWatched' ? 'luOnlyWatched' : 'luHideWatched'] = false;  // 「回したいだけ」と「回したいを隠す」は同時に使わない
+  }else ui[k] = k === 'luMaker' ? v : (ui[k] === v ? '' : v);
+  saveUI(); renderLineup();
+}
 function luCard(f){
   const w = watchedFeed(f.id);
   const isNew = f.first_seen && diffDays(today(), f.first_seen.slice(0, 10)) <= NEW_DAYS;
@@ -1405,6 +1414,7 @@ function luCard(f){
     </div>
   </div>`;
 }
+let centeredMonth = '';
 function setLuMonth(m){ ui.luMonth = m; saveUI(); renderLineup(); }
 /** ラインアップを、絞り込み（月以外）に合わせて返す。 */
 function lineupFiltered(){
@@ -1412,6 +1422,7 @@ function lineupFiltered(){
   if(ui.luMaker) list = list.filter(f => f.maker === ui.luMaker);
   if(ui.luType) list = list.filter(f => (f.release_type || 'new') === ui.luType);
   if(ui.luHideWatched) list = list.filter(f => !watchedFeed(f.id));
+  if(ui.luOnlyWatched) list = list.filter(f => watchedFeed(f.id));
   if(luQ) list = list.filter(f => [f.name, f.maker].join(' ').toLowerCase().includes(luQ));
   return list;
 }
@@ -1422,6 +1433,7 @@ function renderLineup(){
   luMakers = [...new Set(feed.items.map(f => f.maker).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ja'));
   $('lu-pills').innerHTML =
     RELEASE_TYPES.map(r => `<button class="pill${ui.luType === r.v ? ' on' : ''}" onclick="setLu('luType','${r.v}')">${r.label}</button>`).join('') +
+    `<button class="pill${ui.luOnlyWatched ? ' on' : ''}" onclick="setLu('luOnlyWatched')">★回したいだけ</button>` +
     `<button class="pill${ui.luHideWatched ? ' on' : ''}" onclick="setLu('luHideWatched')">★登録済を隠す</button>` +
     `<select class="pill" onchange="setLu('luMaker',this.value)" aria-label="メーカーで絞り込む"><option value="">メーカー：すべて</option>${
       luMakers.map(mk => `<option value="${esc(mk)}"${ui.luMaker === mk ? ' selected' : ''}>${esc(mk)}</option>`).join('')}</select>`;
@@ -1434,7 +1446,13 @@ function renderLineup(){
   if(!months.includes(ui.luMonth)) ui.luMonth = months.find(m => m >= cur) || months[months.length - 1] || '';
   $('lu-months').innerHTML = months.map(m => `<button class="mtab${m === ui.luMonth ? ' on' : ''}${m === cur ? ' cur' : ''}" role="tab" aria-selected="${m === ui.luMonth}" onclick="setLuMonth('${m}')">
       <small>${m.slice(0, 4)}年${m === cur ? '・今月' : ''}</small><b>${+m.slice(5)}月</b><small>${byMonth[m].length}件</small></button>`).join('');
-  setTimeout(() => $('lu-months').querySelector('.on')?.scrollIntoView({inline:'center', block:'nearest'}), 0);
+  if(centeredMonth !== ui.luMonth){
+    centeredMonth = ui.luMonth;
+    setTimeout(() => {
+      const box = $('lu-months'), on = box.querySelector('.on');
+      if(on) box.scrollLeft = on.offsetLeft - box.offsetLeft - (box.clientWidth - on.clientWidth) / 2;
+    }, 0);
+  }
   if(!months.length){ $('lu-body').innerHTML = `<div class="empty">${feed.items.length ? '条件に合うラインアップはありません' : 'ラインアップはまだありません'}</div>`; return; }
   const fs = byMonth[ui.luMonth].sort((a, b) => (a.arrival.kind === 'month') - (b.arrival.kind === 'month')
     || a.arrival.from.localeCompare(b.arrival.from) || a.name.localeCompare(b.name, 'ja'));
@@ -1506,7 +1524,7 @@ function renderChecks(){
           }).join('')}</div></details>` : ''}
       </div>`;
     }).join('') : `<div class="ck-row"><div class="meta">自動収集の実行後に、確認先の一覧が表示されます。</div></div>`);
-  el.open = wasOpen || due > 0;
+  el.open = wasOpen;
 }
 function toggleWatch(fid){
   const w = watchedFeed(fid);
