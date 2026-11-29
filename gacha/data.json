@@ -117,5 +117,11 @@
   ],
   "stores": [],
   "visits": [],
-  "checks": []
+  "checks": [
+    {
+      "id": "island",
+      "last_checked": "2026-11-29",
+      "updated_at": "2026-11-29T13:27:56.034Z"
+    }
+  ]
 }
