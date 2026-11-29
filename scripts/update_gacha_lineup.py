@@ -396,10 +396,13 @@ def strip_resale_prefix(name: str) -> str:
 
 
 def name_key(name: str) -> str:
-    """サイトをまたいで同じ商品を見分けるための名前（空白・記号・再販の印・全角半角の違いを無視）。"""
+    """サイトをまたいで同じ商品を見分けるための名前（再販の印・全角半角・大文字小文字・空白や記号の違いを無視）。
+
+    サイトによって「“ディズニーキャラクター”」と「ディズニーキャラクター」、「＆」と「×」、「_」の有無などが
+    違うので、記号を一つずつ並べるのではなく、文字（かな・漢字・英字）と数字以外はすべて無視する。"""
     t = unicodedata.normalize("NFKC", name or "").lower()
     t = RESALE_PREFIX_RE.sub("", t)
-    return re.sub(r"[\s・･·\-‐―〜~!?「」『』()\[\]【】&＆.,、。:：/'\"’”♪☆★]", "", t)
+    return re.sub(r"[\W_]", "", t)
 
 
 def pick_maker(card: Node, src: dict) -> str:
@@ -880,7 +883,21 @@ def collect(today: dt.date, force: bool = False) -> tuple[dict, dict]:
 
     items = merge_items(raws, prio)
     for it in items:
-        old = next((prev_by[k] for k in [it["id"], *it["alt_ids"]] if k in prev_by), None)
+        # 前回の商品を、いまのid・各サイトのidのどれかで探す（まとめ方を変えて複数が1件になることもある）
+        olds = []
+        for k in [it["id"], *it["alt_ids"]]:
+            o = prev_by.get(k)
+            if o is not None and all(o is not x for x in olds):
+                olds.append(o)
+        # 複数あったときは、情報元の多い方（公式を含むことが多い）のidを残す
+        old = max(olds, key=lambda o: (len(o.get("links", [])), -len(o.get("first_seen") or ""))) if olds else None
+        if old is not None:
+            # id は前回のものを使い続け、「回したい」の紐づけ（feed_id）が切れないようにする。
+            # 1件にまとまった他の商品のidも alt_ids に残し、どちらに☆を付けていても引けるようにする
+            gids = {o["id"] for o in olds} | {a for o in olds for a in o.get("alt_ids", []) if a.startswith("g-")}
+            gids.add(it["id"])
+            it["id"] = old["id"]
+            it["alt_ids"] = sorted(set(it["alt_ids"]) | (gids - {it["id"]}))
         # 新しい形式に切り替えた初回は、既存の商品をすべて「NEW」「めど変更」にしないよう記録を引き継ぐだけにする
         if old is not None and "first_seen" in old:
             it["first_seen"] = old["first_seen"]  # 空欄＝既存の商品（NEWを付けない）
