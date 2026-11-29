@@ -40,8 +40,10 @@ a{color:var(--pink-dk)}
 .brand{flex:1;min-width:0;line-height:1.15}
 .brand b{display:block;font-size:17px;font-weight:900;letter-spacing:.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brand small{font-size:10px;opacity:.85;letter-spacing:1.5px}
-.sync{font-size:11px;display:none;align-items:center;gap:4px;white-space:nowrap;background:rgba(255,255,255,.2);padding:3px 8px;border-radius:20px}
-.sync.on{display:flex}
+.sync{font-size:11px;font-weight:800;display:flex;align-items:center;gap:4px;white-space:nowrap;background:rgba(255,255,255,.2);
+  padding:4px 9px;border-radius:20px;border:1px solid rgba(255,255,255,.35);color:#fff;cursor:pointer;font-family:inherit}
+.sync.off{background:#fff;color:var(--pink-dk);border-color:#fff}
+.sync.err{background:#fff3f3;color:var(--danger);border-color:#fff}
 .sdot{width:7px;height:7px;border-radius:50%;background:currentColor}
 .sdot.spin{animation:pulse 1s infinite}@keyframes pulse{50%{opacity:.25}}
 .iconbtn{width:36px;height:36px;border-radius:50%;border:none;background:rgba(255,255,255,.2);color:#fff;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center}
@@ -272,6 +274,15 @@ details.more-d summary{font-size:12px;color:var(--ink-2);cursor:pointer;margin-t
 .check{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;margin-top:12px}
 .check input{width:18px;height:18px}
 
+/* 同期設定 */
+.sy-sec{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:12px;margin-bottom:12px}
+.sy-sec h3{font-size:13.5px;font-weight:900;margin-bottom:6px}
+.sy-sec p{font-size:12.5px;color:var(--ink-2);line-height:1.7}
+.sy-state{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:800;margin-bottom:12px}
+.qr{display:flex;justify-content:center;padding:10px;background:#fff;border-radius:10px;margin:8px 0}
+.qr svg{width:220px;height:220px;max-width:100%}
+.warn{font-size:11.5px;color:#8a4b00;background:#fff4dc;border-radius:8px;padding:6px 9px;margin-top:6px;line-height:1.6}
+.btn-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 #toasts{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--nav) + var(--safe-b) + 18px);z-index:300;display:grid;gap:6px;width:min(92vw,420px)}
 .toast{background:var(--ink);color:#fff;border-radius:12px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25);animation:tin .2s}
 .toast.ok{background:#0f8a63}.toast.err{background:var(--danger)}
@@ -284,11 +295,11 @@ details.more-d summary{font-size:12px;color:var(--ink-2);cursor:pointer;margin-t
 <header class="hdr">
   <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#fff" stroke="#432c4a" stroke-width="3"/><path d="M3 24a21 21 0 0 1 42 0Z" fill="#18b5a4" stroke="#432c4a" stroke-width="3"/><path d="M3 24h42" stroke="#432c4a" stroke-width="3"/><circle cx="16" cy="14" r="3" fill="#fff" opacity=".7"/></svg>
   <div class="brand"><b>ガチャ入荷カレンダー</b><small>CAPSULE TOY TRACKER</small></div>
-  <div class="sync" id="sync"></div>
+  <button class="sync off" id="sync" onclick="openSync()" aria-label="端末間の同期">☁ 同期オフ</button>
   <button class="iconbtn" onclick="toggleMenu(event)" aria-label="メニュー">⋯</button>
   <div class="menu" id="menu">
     <button onclick="manualSync()">🔄 最新データを取得</button>
-    <button onclick="openSync()">☁️ スマホと同期（GitHub）</button>
+    <button onclick="openSync()">☁️ 端末間の同期（GitHub）</button>
     <button onclick="exportData()">💾 バックアップを書き出す</button>
     <button onclick="$('import-file').click()">📂 バックアップから読み込む</button>
   </div>
@@ -467,26 +478,53 @@ details.more-d summary{font-size:12px;color:var(--ink-2);cursor:pointer;margin-t
 <!-- 同期設定 -->
 <div class="modal hidden" id="m-sync" onclick="if(event.target===this)closeModal('m-sync')">
   <div class="sheet">
-    <div class="sheet-h"><b>スマホと同期（GitHub）</b><button class="x" onclick="closeModal('m-sync')">✕</button></div>
+    <div class="sheet-h"><b>端末間の同期（GitHub）</b><button class="x" onclick="closeModal('m-sync')">✕</button></div>
     <div class="sheet-b">
-      <p style="font-size:12.5px;color:var(--ink-2);margin-bottom:12px;line-height:1.7">
-        ① <a href="https://github.com/settings/tokens?type=beta" target="_blank" rel="noopener">GitHub Fine-grained Tokens</a> でトークンを作成<br>
-        ② リポジトリ <code>bo0639/hijiri.github.io</code> を選択<br>
-        ③ Permissions → Contents を <b>Read and write</b> に設定<br>
-        ④ 下にトークンを貼り付けて保存（PC・スマホそれぞれで設定）
-      </p>
-      <div class="f"><label for="sy-token">Personal Access Token</label><input type="password" id="sy-token" placeholder="github_pat_…" autocomplete="off">
-        <div class="hint2">トークンはこの端末のlocalStorageにのみ保存され、GitHub以外には送信されません</div></div>
-      <div class="f"><label for="sy-repo">リポジトリ</label><input type="text" id="sy-repo" placeholder="bo0639/hijiri.github.io"></div>
-      <div class="hint2" id="sy-info"></div>
+      <div class="sy-state" id="sy-state"></div>
+
+      <!-- 設定済み：別の端末へ引き継ぐ -->
+      <div class="sy-sec" id="sy-share">
+        <h3>📱 別の端末でも同期する</h3>
+        <p>別の端末（スマホなど）のカメラでQRコードを読むと、その端末でも同期が始まります。カメラが使えないときは、設定用リンクか設定コードを送って開いてください。</p>
+        <div class="btn-row"><button class="btn btn-p btn-s" id="sy-qr-btn" onclick="showSyncQR()">QRコードを表示</button>
+          <button class="btn btn-g btn-s" onclick="copySyncText('link')">設定用リンクをコピー</button>
+          <button class="btn btn-g btn-s" onclick="copySyncText('code')">設定コードをコピー</button></div>
+        <div class="qr hidden" id="sy-qr"></div>
+        <div class="warn">QRコード・リンク・設定コードにはトークンが含まれます。自分の端末以外には見せたり送ったりしないでください。</div>
+      </div>
+
+      <!-- 未設定：別の端末から引き継ぐ -->
+      <div class="sy-sec" id="sy-join">
+        <h3>🔗 設定済みの端末から引き継ぐ</h3>
+        <p>PCなどで同期を設定済みなら、その端末の「端末間の同期」に出るQRコードをこの端末のカメラで読んでください。読めないときは、設定コードを貼り付けます。</p>
+        <div class="f" style="margin-top:8px"><label for="sy-code">設定コード</label><input type="text" id="sy-code" placeholder="gs1.…" autocomplete="off">
+          <div class="btn-row"><button class="btn btn-p btn-s" onclick="joinByCode()">設定コードで同期を始める</button></div></div>
+      </div>
+
+      <!-- トークンを入力（1台目の設定・トークンの差し替え） -->
+      <details class="sy-sec" id="sy-token-sec">
+        <summary style="font-size:13.5px;font-weight:900;cursor:pointer">🔑 トークンで設定する</summary>
+        <p style="margin:8px 0">
+          ① <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub Fine-grained Tokens</a> でトークンを作成<br>
+          ② Repository access で <code>bo0639/hijiri.github.io</code> だけを選択<br>
+          ③ Permissions → Contents を <b>Read and write</b> に設定<br>
+          ④ 作成したトークンを下に貼り付けて保存（ポケカ抽選トラッカーと同じトークンも使えます）<br>
+          ⑤ 2台目以降は、この端末に出るQRコードを読むだけで設定できます
+        </p>
+        <div class="f"><label for="sy-token">Personal Access Token</label><input type="password" id="sy-token" placeholder="github_pat_…" autocomplete="off">
+          <div class="hint2">トークンはこの端末のブラウザの中にだけ保存され、GitHub以外には送信されません</div></div>
+        <div class="f"><label for="sy-repo">リポジトリ</label><input type="text" id="sy-repo" placeholder="bo0639/hijiri.github.io"></div>
+        <div class="btn-row"><button class="btn btn-p btn-s" onclick="saveSync()">保存して同期</button></div>
+      </details>
     </div>
     <div class="sheet-f">
-      <button class="btn btn-d" onclick="clearSync()">設定を削除</button>
+      <button class="btn btn-d hidden" id="sy-clear" onclick="clearSync()">この端末の同期をやめる</button>
       <span style="flex:1"></span>
-      <button class="btn btn-p" onclick="saveSync()">保存して同期</button>
+      <button class="btn btn-g" onclick="closeModal('m-sync')">閉じる</button>
     </div>
   </div>
 </div>
+<script src="vendor/qrcode.js" defer></script>
 
 <div id="toasts"></div>
 
@@ -872,13 +910,16 @@ function saveSyncConfig(){
 }
 const b64enc = s => { const b = new TextEncoder().encode(s); let r = ''; for(let i = 0; i < b.length; i += 0x8000) r += String.fromCharCode(...b.subarray(i, i + 0x8000)); return btoa(r); };
 const b64dec = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, '')), c => c.charCodeAt(0)));
+let syncState = '', syncError = '';
+const hhmm = t => new Date(t).toLocaleTimeString('ja-JP', {hour:'2-digit', minute:'2-digit'});
+/** ヘッダーの同期表示。未設定なら「同期オフ」、設定済みなら最後に同期した時刻を常に出す。 */
 function syncStatus(state){
+  if(state !== undefined) syncState = state;
   const el = $('sync');
-  const set = (txt) => { el.className = 'sync on'; el.innerHTML = txt; };
-  if(state === 'syncing') set('<span class="sdot spin"></span>同期中');
-  else if(state === 'ok'){ set('<span class="sdot"></span>同期済'); setTimeout(() => { el.className = 'sync'; }, 2500); }
-  else if(state === 'err') set('<span class="sdot"></span>同期失敗');
-  else el.className = 'sync';
+  if(!syncConfig?.token){ el.className = 'sync off'; el.innerHTML = '☁ 同期オフ'; el.title = 'この端末の記録は、まだ他の端末と共有されていません'; return; }
+  if(syncState === 'syncing'){ el.className = 'sync'; el.innerHTML = '<span class="sdot spin"></span>同期中'; }
+  else if(syncState === 'err'){ el.className = 'sync err'; el.innerHTML = '⚠ 同期失敗'; el.title = syncError; }
+  else { el.className = 'sync'; el.innerHTML = `<span class="sdot"></span>同期 ${lastSyncAt ? hhmm(lastSyncAt) : 'オン'}`; el.title = '他の端末と共有しています'; }
 }
 function apiUrl(){
   const [owner, repo] = (syncConfig?.repo || DEFAULT_REPO).split('/');
@@ -888,6 +929,8 @@ function apiUrl(){
 async function fetchRemote(){
   const res = await fetch(apiUrl(), {cache:'no-store', headers:{'Authorization':`Bearer ${syncConfig.token}`, 'Accept':'application/vnd.github+json'}});
   if(res.status === 404) return {data:null, sha:null};
+  if(res.status === 401) throw new Error('トークンが無効か、有効期限が切れています。新しいトークンを設定してください。');
+  if(res.status === 403) throw new Error('トークンにこのリポジトリを読み書きする権限がありません（Contents: Read and write が必要です）。');
   if(!res.ok) throw new Error('HTTP ' + res.status);
   const file = await res.json();
   return {data: normalize(JSON.parse(b64dec(file.content))), sha: file.sha};
@@ -902,6 +945,8 @@ async function putRemote(){
     headers:{'Authorization':`Bearer ${syncConfig.token}`, 'Accept':'application/vnd.github+json', 'Content-Type':'application/json'},
     body: JSON.stringify(body)});
   if(res.status === 409 || res.status === 422) return false; // 他の端末が先に保存していた
+  if(res.status === 401) throw new Error('トークンが無効か、有効期限が切れています。新しいトークンを設定してください。');
+  if(res.status === 403) throw new Error('トークンにこのリポジトリへ書き込む権限がありません（Contents: Read and write が必要です）。');
   if(!res.ok){ const j = await res.json().catch(() => ({})); throw new Error(j.message || 'HTTP ' + res.status); }
   fileSha = (await res.json()).content.sha; saveSyncConfig();
   return true;
@@ -931,8 +976,10 @@ function syncNow(){
       }
       throw new Error('他の端末と保存が重なりました');
     }catch(e){
-      console.error('sync error:', e); syncStatus('err');
-      toast('GitHubとの同期に失敗しました。通信状態とトークンの権限を確認してください（この端末には保存されています）。', 'err');
+      console.error('sync error:', e);
+      syncError = /トークン/.test(e.message) ? e.message : '通信できませんでした。電波の良いところで「⋯ → 最新データを取得」を押してください。';
+      syncStatus('err');
+      toast(`同期できませんでした：${syncError}（この端末には保存されています）`, 'err');
       return false;
     }finally{ syncing = null; }
   })();
@@ -951,26 +998,83 @@ async function manualSync(){
 }
 function openSync(){
   closeMenu();
+  const on = !!syncConfig?.token;
   $('sy-token').value = syncConfig?.token || '';
   $('sy-repo').value = syncConfig?.repo || DEFAULT_REPO;
-  $('sy-info').textContent = syncConfig?.token
-    ? `設定済み — ${syncConfig.repo || DEFAULT_REPO}${lastSyncAt ? `（最終同期 ${new Date(lastSyncAt).toLocaleTimeString('ja-JP', {hour:'2-digit', minute:'2-digit'})}）` : ''}`
-    : '未設定です（Claude Codeで更新した共有データは表示されます。この端末での編集は、この端末だけに保存されます）';
+  $('sy-code').value = '';
+  $('sy-state').innerHTML = on
+    ? (syncState === 'err'
+        ? `<span class="chip c-due">⚠ 同期できていません</span><span style="font-weight:600;color:var(--ink-2)">${esc(syncError)}</span>`
+        : `<span class="chip c-ok">✓ 同期オン</span><span style="font-weight:600;color:var(--ink-2)">${esc(syncConfig.repo || DEFAULT_REPO)}${lastSyncAt ? ` ・ 最終同期 ${hhmm(lastSyncAt)}` : ''}</span>`)
+    : `<span class="chip c-due">同期オフ</span><span style="font-weight:600;color:var(--ink-2)">この端末で☆を付けた商品やステータスは、この端末の中だけに保存されています</span>`;
+  $('sy-share').classList.toggle('hidden', !on);
+  $('sy-join').classList.toggle('hidden', on);
+  $('sy-clear').classList.toggle('hidden', !on);
+  $('sy-qr').classList.add('hidden'); $('sy-qr').innerHTML = ''; $('sy-qr-btn').textContent = 'QRコードを表示';
+  $('sy-token-sec').open = !on || syncState === 'err';
   openModal('m-sync');
 }
-async function saveSync(){
-  const token = $('sy-token').value.trim(), repo = $('sy-repo').value.trim() || DEFAULT_REPO;
-  if(!token){ toast('トークンを入力してください', 'err'); return; }
-  syncConfig = {token, repo}; fileSha = null; saveSyncConfig();
-  closeModal('m-sync'); toast('GitHubと同期中…');
-  // この端末のデータとGitHub上のデータを合わせる（どちらも消さない）
+/** 設定を始める（トークン入力・QR・設定コードのどれからでも）。この端末とGitHub上のデータを合わせる。 */
+async function startSync(token, repo){
+  syncConfig = {token, repo: repo || DEFAULT_REPO}; fileSha = null; saveSyncConfig();
+  closeModal('m-sync'); syncStatus('syncing'); toast('GitHubと同期中…');
   const before = lastSyncAt;
   await syncNow();
-  if(lastSyncAt !== before){ followFeed(); render(); toast(`同期しました（回したい${db.items.length}件・店舗${db.stores.length}件）`, 'ok'); }
+  if(lastSyncAt !== before){
+    followFeed(); render();
+    toast(`同期を始めました（回したい${db.items.length}件・店舗${db.stores.length}件）。別の端末でも同じ内容が見られます`, 'ok');
+  }else{
+    openSync();
+  }
+}
+function saveSync(){
+  const token = $('sy-token').value.trim(), repo = $('sy-repo').value.trim() || DEFAULT_REPO;
+  if(!token){ toast('トークンを入力してください', 'err'); return; }
+  startSync(token, repo);
 }
 function clearSync(){
-  if(!confirm('GitHub同期設定を削除しますか？この端末のデータは残ります。')) return;
-  syncConfig = null; fileSha = null; saveSyncConfig(); closeModal('m-sync'); syncStatus(''); toast('同期設定を削除しました');
+  if(!confirm('この端末の同期をやめますか？この端末のデータは残ります（他の端末の同期は続きます）。')) return;
+  syncConfig = null; fileSha = null; saveSyncConfig(); closeModal('m-sync'); syncStatus(''); render(); toast('この端末の同期をやめました');
+}
+
+// ── 別の端末への引き継ぎ（設定コード／設定用リンク／QRコード）──
+// 設定コード = "gs1." + {t:トークン, r:リポジトリ} のJSONをbase64url化したもの
+const b64url = s => b64enc(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const unb64url = s => b64dec(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4));
+function syncCode(){ return 'gs1.' + b64url(JSON.stringify({t:syncConfig.token, r:syncConfig.repo || DEFAULT_REPO})); }
+function syncLink(){ return `${location.origin}${location.pathname}#sync=${syncCode()}`; }
+function parseSyncCode(text){
+  const m = (text || '').trim().match(/gs1\.([A-Za-z0-9_-]+)/);
+  if(!m) return null;
+  try{ const o = JSON.parse(unb64url(m[1])); return o.t ? {token:o.t, repo:o.r || DEFAULT_REPO} : null; }catch{ return null; }
+}
+function showSyncQR(){
+  const box = $('sy-qr');
+  if(!box.classList.contains('hidden')){ box.classList.add('hidden'); box.innerHTML = ''; $('sy-qr-btn').textContent = 'QRコードを表示'; return; }
+  if(typeof qrcode !== 'function'){ toast('QRコードを作れませんでした。設定用リンクをコピーして送ってください', 'err'); return; }
+  const qr = qrcode(0, 'M'); qr.addData(syncLink()); qr.make();
+  box.innerHTML = qr.createSvgTag({cellSize:4, margin:4, scalable:true, alt:'別の端末で同期を始めるQRコード'});
+  box.classList.remove('hidden'); $('sy-qr-btn').textContent = 'QRコードを隠す';
+}
+async function copySyncText(kind){
+  const text = kind === 'link' ? syncLink() : syncCode();
+  try{ await navigator.clipboard.writeText(text); toast(kind === 'link' ? '設定用リンクをコピーしました。別の端末で開いてください' : '設定コードをコピーしました。別の端末の「設定コード」に貼り付けてください', 'ok'); }
+  catch{ prompt('コピーしてください', text); }
+}
+function joinByCode(){
+  const cfg = parseSyncCode($('sy-code').value);
+  if(!cfg){ toast('設定コードを読み取れませんでした。「gs1.」から始まるコードを貼り付けてください', 'err'); return; }
+  startSync(cfg.token, cfg.repo);
+}
+/** QRコード・設定用リンクから開いたとき（#sync=…）。トークンを履歴に残さないよう、すぐにURLから消す。 */
+function takeSyncFromUrl(){
+  const m = location.hash.match(/^#sync=(.+)$/);
+  if(!m) return null;
+  history.replaceState(null, '', location.pathname + location.search);
+  const cfg = parseSyncCode(m[1]);
+  if(!cfg){ toast('設定用リンクを読み取れませんでした', 'err'); return null; }
+  if(syncConfig?.token === cfg.token) return null;
+  return confirm(`この端末でも同期を始めますか？\n（${cfg.repo}）\nこの端末の記録と、他の端末の記録が合わさります。`) ? cfg : null;
 }
 function exportData(){
   closeMenu();
@@ -1096,6 +1200,13 @@ function renderHome(){
   ].map(([c, n, l, on]) => `<div class="tile ${c}" onclick="${on}"><b>${n}</b><span>${l}</span></div>`).join('');
 
   let h = '';
+  if(!syncConfig?.token && !ui.syncHintOff){
+    h += `<div class="card" style="padding:10px 12px;margin-bottom:16px;font-size:12.5px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+      <span style="flex:1;min-width:200px">☁ この端末で☆を付けた商品やステータスは、<b>まだ他の端末と共有されていません</b>。
+        同期を設定すると、PCとスマホで同じ内容を見られます（2台目はQRコードを読むだけ）。</span>
+      <button class="btn btn-p btn-s" onclick="openSync()">同期を設定</button>
+      <button class="btn btn-g btn-s" onclick="ui.syncHintOff=true;saveUI();renderHome()">閉じる</button></div>`;
+  }
   if(!db.items.length){
     h += `<div class="empty" style="margin-bottom:18px">まだ「回したい」ガチャがありません。<br>
       <b>🆕 ラインアップ</b> で ☆ を押すか、右下の <b>＋</b> から登録してください。<br>
@@ -1674,14 +1785,22 @@ function deleteVisit(id){
 // ══════════ INIT ══════════
 (async function init(){
   load(); loadSyncConfig();
+  const joinCfg = takeSyncFromUrl();
+  syncStatus('');
   go(ui.tab || 'home');
   await loadFeed();
+  if(joinCfg){ render(); await startSync(joinCfg.token, joinCfg.repo); return; }
   const ok = syncConfig?.token ? await syncNow() : await mergeSeed();
   followFeed();
   render();
   if(!syncConfig?.token) lastSyncAt = Date.now();
   if(ok) toast('最新の共有データを反映しました', 'ok');
 })();
+// 開いているタブで設定用リンクを開いたとき（ページは読み直されず # 以降だけ変わる）
+window.addEventListener('hashchange', () => {
+  const cfg = takeSyncFromUrl();
+  if(cfg) startSync(cfg.token, cfg.repo);
+});
 document.addEventListener('visibilitychange', async () => {
   if(document.hidden){
     // 保存待ちの変更があれば、アプリを離れる前に送る
