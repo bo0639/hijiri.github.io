@@ -267,6 +267,28 @@
       "feed_id": "g-9729b173b2",
       "created_at": "2026-11-29T13:35:06.117Z",
       "updated_at": "2026-11-29T13:35:06.117Z"
+    },
+    {
+      "id": "32b60a89-5892-47ab-b5eb-10a55165e832",
+      "name": "リラックマ クリアマスコットチャーム",
+      "maker": "アイピーフォー",
+      "price": 300,
+      "arrival": {
+        "kind": "week",
+        "label": "10月第3週",
+        "from": "2026-10-12",
+        "to": "2026-10-18"
+      },
+      "priority": "want",
+      "status": "plan",
+      "release_type": "new",
+      "target": "",
+      "url": "https://gacha-zukan.com/item/ip4-vd3306/",
+      "image": "https://img.gacha-zukan.com/img/items/ip4/vd3306/thumb.webp",
+      "note": "",
+      "feed_id": "g-f6600bed82",
+      "created_at": "2026-11-29T13:36:11.269Z",
+      "updated_at": "2026-11-29T13:36:11.269Z"
     }
   ],
   "stores": [],
