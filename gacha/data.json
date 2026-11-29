@@ -1,4 +1,10 @@
 {
+  "deleted": [
+    "5c156249-4d8b-47a9-b347-e85c272322b5",
+    "deae3c69-4079-4302-a95d-daf1815d5841",
+    "d8f872cb-83cf-499b-8ac8-7b2b39ffe781",
+    "ccc08c3f-5f77-41c3-bf31-2947e2e413bc"
+  ],
   "items": [
     {
       "id": "i-20261005-sanrio-fuwafuwa-baby",
@@ -83,9 +89,33 @@
       "feed_id": "bandai-4c79d1fa19",
       "created_at": "2026-10-05T14:24:33.000Z",
       "updated_at": "2026-10-05T14:24:33.000Z"
+    },
+    {
+      "id": "27a9dfdd-b287-4f24-864c-22c72ae3a112",
+      "name": "ドラえもん つながリングチャーム",
+      "maker": "タカラトミーアーツ",
+      "price": 300,
+      "arrival": {
+        "kind": "week",
+        "label": "12月7日週",
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "priority": "want",
+      "status": "plan",
+      "release_type": "resale",
+      "target": "",
+      "url": "https://gacha-zukan.com/item/amuzu-C72559/",
+      "image": "https://img.gacha-zukan.com/img/items/amuzu/C72559/thumb.webp",
+      "note": "",
+      "feed_id": "g-2964c2c7ca",
+      "created_at": "2026-11-29T13:16:25.573Z",
+      "updated_at": "2026-11-29T13:21:18.310Z",
+      "arrival_prev": "12月第1週",
+      "arrival_updated": "2026-11-29"
     }
   ],
   "stores": [],
   "visits": [],
-  "deleted": []
+  "checks": []
 }
