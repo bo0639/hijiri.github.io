@@ -157,6 +157,28 @@
       "feed_id": "g-2a90d61c2c",
       "created_at": "2026-11-29T13:32:53.440Z",
       "updated_at": "2026-11-29T13:32:53.440Z"
+    },
+    {
+      "id": "0606f296-42e8-434c-ab96-56336b3b37dc",
+      "name": "サンリオキャラクターズ なかよしチャーム オーロラMIX",
+      "maker": "タカラトミーアーツ",
+      "price": "",
+      "arrival": {
+        "kind": "week",
+        "label": "11月16日週",
+        "from": "2026-11-16",
+        "to": "2026-11-22"
+      },
+      "priority": "want",
+      "status": "plan",
+      "release_type": "new",
+      "target": "",
+      "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912337",
+      "image": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912337_b.jpg",
+      "note": "",
+      "feed_id": "g-29831fa390",
+      "created_at": "2026-11-29T13:32:55.594Z",
+      "updated_at": "2026-11-29T13:32:55.594Z"
     }
   ],
   "stores": [],
