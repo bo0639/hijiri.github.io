@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-11-29T02:59:58+09:00",
+  "generated_at": "2026-12-01T08:10:51+09:00",
   "items": [
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "ザクの日イベント 【 開催期間 】 2026/3/9(月)12:00 〜 2026/3/17(火)11:59",
+      "url": "https://game8.jp/ggene-eternal/684154",
+      "date": "2027-03-09",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
     {
       "app": "prospi",
       "kind": "guide",
@@ -274,6 +284,16 @@
     {
       "app": "ggene",
       "kind": "guide",
+      "title": "機動戦士ガンダム外伝 ミッシングリンク 【開催期間】 ~12/23(水)10:59",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2026-12-23",
+      "time": "10:59",
+      "source_label": "GameWith イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
       "title": "次回予想 12月下旬 ※去年は12/23に放送",
       "url": "https://gamewith.jp/ggene-eternal/519980",
       "date": "2026-12-23",
@@ -289,6 +309,16 @@
       "date": "2026-12-22",
       "time": "15:00",
       "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "強敵襲来 【開催期間】 ~12/17(木)11:59",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2026-12-17",
+      "time": "11:59",
+      "source_label": "GameWith イベントスケジュール",
       "upcoming": false
     },
     {
@@ -335,6 +365,26 @@
       "app": "smagro",
       "kind": "guide",
       "title": "デスピサロ軍 開催期間 12/15(火) 11:59 まで 弱点 炎 風 主な報酬 デスピサロ軍",
+      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "date": "2026-12-15",
+      "time": "11:59",
+      "source_label": "GameWith イベント一覧",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "キングレオ 開催期間 12/15(火) 11:59 まで 弱点 氷 主な報酬 キングレオ",
+      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "date": "2026-12-15",
+      "time": "11:59",
+      "source_label": "GameWith イベント一覧",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "デスピサロ 開催期間 12/15(火) 11:59 まで 弱点 炎 風 主な報酬 デスピサロ",
       "url": "https://gamewith.jp/dq-smashgrow/559152",
       "date": "2026-12-15",
       "time": "11:59",
@@ -412,9 +462,49 @@
       "upcoming": false
     },
     {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "スマグロレポートで最新のアップデート情報が公開されました。12/1(火)のアップデートでメインストーリー第7章が公開され、新ほこらクエスト「めいふのばんにん」や夜想シリーズ装備も登場します。",
+      "url": "https://gamewith.jp/dq-smashgrow/558661",
+      "date": "2026-12-01",
+      "time": "",
+      "source_label": "GameWith スマグロレポート",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "、メインストーリーの第7章「古戦場」が追加されます。新たなモンスターたちも登場し、 第7章公開記念として職業経験値獲得量UPのキャンペーンも開催されます。",
+      "url": "https://gamewith.jp/dq-smashgrow/558661",
+      "date": "2026-12-01",
+      "time": "",
+      "source_label": "GameWith スマグロレポート",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "事前DL 『三國志 戦棋版』の事前ダウンロードが開始！12月1日には『FFT』コラボも控えるSRPG",
+      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "date": "2026-12-01",
+      "time": "",
+      "source_label": "GameWith イベント一覧",
+      "upcoming": false
+    },
+    {
       "app": "ggene",
       "kind": "guide",
-      "title": "ミッシングリンクイベントが開催",
+      "title": "事前DL 『三國志 戦棋版』の事前ダウンロードが開始！12月1日には『FFT』コラボも控えるSRPG",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2026-12-01",
+      "time": "",
+      "source_label": "GameWith イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "▶︎ミッシングリンクイベントの攻略 【開催期間：2026/11/30(月)12:00〜12/23(水)10:59】",
       "url": "https://game8.jp/ggene-eternal/684154",
       "date": "2026-11-30",
       "time": "12:00",
@@ -425,26 +515,6 @@
       "app": "ggene",
       "kind": "guide",
       "title": "ストーリーイベント「ミッシングリンク」が開催します。今回のイベントは前半と後半に内容が分かれており、後半は12/7(月)12:00より開催となります。",
-      "url": "https://game8.jp/ggene-eternal/684154",
-      "date": "2026-11-30",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "guide",
-      "title": "ミッシングリンクイベント 【 開催期間 】 2026/11/30(月)12:00 〜",
-      "url": "https://game8.jp/ggene-eternal/684154",
-      "date": "2026-11-30",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "guide",
-      "title": "変革者たち 【 開催期間 】 2025/11/30(日)12:00 〜 2026/5/31(日)11:59",
       "url": "https://game8.jp/ggene-eternal/684154",
       "date": "2026-11-30",
       "time": "12:00",
@@ -472,6 +542,26 @@
       "upcoming": false
     },
     {
+      "app": "monst",
+      "kind": "news",
+      "title": "【2026年12月のガチャギフト】★6キャラ1体確定10連ガチャがフレンドに贈れる！",
+      "url": "https://www.monster-strike.com/news/20261130_1.html",
+      "date": "2026-11-30",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "youtube",
+      "title": "#016 『ドラゴンクエストスマッシュグロウ』の新情報を「マル」がお届け！「スマグロ マル秘 レポート」",
+      "url": "https://www.youtube.com/watch?v=3Mnou1DIyyU",
+      "date": "2026-11-30",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
       "app": "ggene",
       "kind": "guide",
       "title": "機動戦士ガンダム外伝 ミッシングリンク 【開催予定日】 11/30(月)~ 【イベント内容】 ・ストーリーイベント",
@@ -494,7 +584,7 @@
     {
       "app": "ggene",
       "kind": "guide",
-      "title": "「 ミッシングリンク 」イベント（前半）が開催 ・「 強敵襲来 」イベントが開催 ・ 逆襲のシャアのチャレンジ 追加 ・ エターナルロード に新ステージ追加 ・ULT改造「 βアジール 」",
+      "title": "ミッシングリンクイベントが開催",
       "url": "https://game8.jp/ggene-eternal/684154",
       "date": "2026-11-30",
       "time": "",
@@ -502,43 +592,83 @@
       "upcoming": false
     },
     {
-      "app": "smagro",
+      "app": "ggene",
       "kind": "guide",
-      "title": "シーズン6ステージ1 開催期間 11/29(日) 23:59 まで 弱点 風",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
-      "date": "2026-11-29",
-      "time": "23:59",
-      "source_label": "GameWith イベント一覧",
+      "title": "強敵襲来イベントが開催",
+      "url": "https://game8.jp/ggene-eternal/684154",
+      "date": "2026-11-30",
+      "time": "",
+      "source_label": "Game8 イベント最新情報",
       "upcoming": false
     },
     {
-      "app": "smagro",
+      "app": "prospi",
       "kind": "guide",
-      "title": "シーズン6ステージ2 開催期間 11/29(日) 23:59 まで 弱点 雷 風",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "title": "Sランク限界突破コーチつきスカウト 11/29 15:00 〜 12/2 14:59",
+      "url": "https://game8.jp/prospi_a/754178",
       "date": "2026-11-29",
-      "time": "23:59",
-      "source_label": "GameWith イベント一覧",
+      "time": "15:00",
+      "source_label": "Game8 ガチャスケジュール",
       "upcoming": false
     },
     {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "シーズン6ステージ3 開催期間 11/29(日) 23:59 まで 弱点 氷 風 炎 光",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "app": "prospi",
+      "kind": "news",
+      "title": "「プロスピA リーグ」2026シーズン パ・リーグ グループリーグ＆リーグ優勝決定戦が11月29日(日)14:00〜開幕！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9116&dpid=&user_id1=&user_id2=&user_id3=",
       "date": "2026-11-29",
-      "time": "23:59",
-      "source_label": "GameWith イベント一覧",
+      "time": "14:00",
+      "source_label": "お知らせ",
       "upcoming": false
     },
     {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "シーズン6ステージ4 開催期間 11/29(日) 23:59 まで 弱点 炎 氷",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】パ・リーグ リーグ優勝決定戦/プロスピAリーグ #6",
+      "url": "https://www.youtube.com/watch?v=lvFAU6tKjPg",
       "date": "2026-11-29",
-      "time": "23:59",
-      "source_label": "GameWith イベント一覧",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】グループリーグ パ・リーグB/プロスピAリーグ #5",
+      "url": "https://www.youtube.com/watch?v=G7vFETEKTaY",
+      "date": "2026-11-29",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】グループリーグ パ・リーグA/プロスピAリーグ #4",
+      "url": "https://www.youtube.com/watch?v=Joct75ao_k0",
+      "date": "2026-11-29",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "お1人様1回限り！「Sランク限界突破コーチつき10連スカウト」開催中！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9078&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-11-29",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "guide",
+      "title": "Sランク限界突破コーチつきスカウト",
+      "url": "https://game8.jp/prospi_a/754178",
+      "date": "2026-11-29",
+      "time": "",
+      "source_label": "Game8 ガチャスケジュール",
       "upcoming": false
     },
     {
@@ -783,16 +913,6 @@
     },
     {
       "app": "prospi",
-      "kind": "guide",
-      "title": "ワールドスターセレクション 11/25 15:00 〜 12/2 14:59",
-      "url": "https://game8.jp/prospi_a/754178",
-      "date": "2026-11-25",
-      "time": "15:00",
-      "source_label": "Game8 ガチャスケジュール",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
       "kind": "news",
       "title": "ひとりで楽しめる野球盤！イベント「プロスピ野球盤」開催！12月2日(水)14:59まで！",
       "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9094&dpid=&user_id1=&user_id2=&user_id3=",
@@ -882,26 +1002,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "ワールドスターセレクション WSドラフトスカウト 戦力強化スカウト",
-      "url": "https://game8.jp/prospi_a/754178",
-      "date": "2026-11-25",
-      "time": "",
-      "source_label": "Game8 ガチャスケジュール",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「リアルタイム対戦」第18回勝ち星ランキング開始！12月7日(月)14:59まで！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9030&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-24",
-      "time": "14:59",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
       "app": "smagro",
       "kind": "guide",
       "title": "デスピサロ軍 2026/11/24(火)12:00〜12/15(火)11:59",
@@ -929,16 +1029,6 @@
       "date": "2026-11-24",
       "time": "",
       "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "Ver.23.1.0公開と強制アップデート実施について",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9119&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-24",
-      "time": "",
-      "source_label": "お知らせ",
       "upcoming": false
     },
     {
@@ -1023,16 +1113,6 @@
     },
     {
       "app": "monst",
-      "kind": "news",
-      "title": "「パスカル」の獣神化・改が11/24に解禁！",
-      "url": "https://www.monster-strike.com/news/20261119_3.html",
-      "date": "2026-11-19",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
       "kind": "guide",
       "title": "のモンストニュース振り返り",
       "url": "https://game8.jp/monst/110254",
@@ -1072,16 +1152,6 @@
       "upcoming": false
     },
     {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "スマグロレポートで最新のアップデート情報が公開されました。11/17(火)のアップデートでドラゴンクエストIVイベント後編が始まり、新ほこらクエスト「デスピサロ」やデスピサロシリーズ装備も登場します。",
-      "url": "https://gamewith.jp/dq-smashgrow/558661",
-      "date": "2026-11-17",
-      "time": "",
-      "source_label": "GameWith スマグロレポート",
-      "upcoming": false
-    },
-    {
       "app": "ggene",
       "kind": "news",
       "title": "VIDEO 更新！",
@@ -1102,6 +1172,16 @@
       "upcoming": false
     },
     {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "のスマグロレポート",
+      "url": "https://gamewith.jp/dq-smashgrow/558661",
+      "date": "2026-11-16",
+      "time": "",
+      "source_label": "GameWith スマグロレポート",
+      "upcoming": false
+    },
+    {
       "app": "monst",
       "kind": "news",
       "title": "描き下ろし「コルティーナ＆ウリエル winter ver.」のグッズがモンストアに登場！ グッズ",
@@ -1119,16 +1199,6 @@
       "date": "2026-11-11",
       "time": "15:00",
       "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "#巨人 #松本剛 選手アンケート回答編！ #プロスピA11周年アニバーサリー #プロスピA",
-      "url": "https://www.youtube.com/shorts/pL_ChOPtyWo",
-      "date": "2026-11-11",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
       "upcoming": false
     },
     {
@@ -1153,32 +1223,12 @@
     },
     {
       "app": "prospi",
-      "kind": "youtube",
-      "title": "#巨人 #松本剛 選手 自分についていそうなプロスピAの特殊能力は？ #プロスピA11周年アニバーサリー #プロスピA",
-      "url": "https://www.youtube.com/shorts/ou5C5KeO9ik",
-      "date": "2026-11-06",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
       "kind": "guide",
       "title": "プロスピ道場 11/04 15:00 〜 11/11 14:59",
       "url": "https://game8.jp/prospi_a/37363",
       "date": "2026-11-04",
       "time": "15:00",
       "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "#巨人 #浦田俊輔 選手アンケート回答編！ #プロスピA11周年アニバーサリー #プロスピA",
-      "url": "https://www.youtube.com/shorts/qtGqS7i6P10",
-      "date": "2026-11-04",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
       "upcoming": false
     },
     {
@@ -1202,16 +1252,6 @@
       "upcoming": false
     },
     {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "のスマグロレポート",
-      "url": "https://gamewith.jp/dq-smashgrow/558661",
-      "date": "2026-11-02",
-      "time": "",
-      "source_label": "GameWith スマグロレポート",
-      "upcoming": false
-    },
-    {
       "app": "ggene",
       "kind": "news",
       "title": "TITLES 更新！",
@@ -1229,16 +1269,6 @@
       "date": "2026-10-30",
       "time": "12:00",
       "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "#巨人 #浦田俊輔 選手の達成したい個人記録は？ #プロスピA11周年アニバーサリー #プロスピA",
-      "url": "https://www.youtube.com/shorts/61wCOtAgyU0",
-      "date": "2026-10-30",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
       "upcoming": false
     },
     {
@@ -1342,16 +1372,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "プロスピパーク 10/15 15:00 〜 10/22 12:59",
-      "url": "https://game8.jp/prospi_a/37363",
-      "date": "2026-10-15",
-      "time": "15:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
       "app": "monst",
       "kind": "news",
       "title": "【モンスト×ナムコ】キャンペーン〜Colorful Party in ナムコ〜を10/16より開催！ 【太鼓の達人】コラボキャンペーンも10/21より開催！ タイアップ",
@@ -1442,26 +1462,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "【スピリーグ2026】パ・リーグ リーグ優勝決定戦/プロスピAリーグ #6",
-      "url": "https://www.youtube.com/watch?v=lvFAU6tKjPg",
-      "date": "2026-09-28",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "【スピリーグ2026】グループリーグ パ・リーグB/プロスピAリーグ #5",
-      "url": "https://www.youtube.com/watch?v=G7vFETEKTaY",
-      "date": "2026-09-28",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
       "app": "monst",
       "kind": "news",
       "title": "「天下五剣」獣神化・改を記念した新グッズなどが発売！ グッズ",
@@ -1522,6 +1522,26 @@
       "upcoming": false
     },
     {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "ダルビッシュ選手の選んだ珠玉の12選手が登場！ 2026ダルビッシュセレクション選手発表！【プロスピA】",
+      "url": "https://www.youtube.com/watch?v=-ksz_M8XNRk",
+      "date": "2026-09-07",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "2026ダルビッシュセレクション開催記念特別企画！糸井嘉男の2026ダルセレ勝手に大予想！【プロスピA】",
+      "url": "https://www.youtube.com/watch?v=o-KnNdRT-wI",
+      "date": "2026-09-06",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
       "app": "monst",
       "kind": "news",
       "title": "「モンストア出張所 in 吉備SA（上り線）」が9月17日（木）より期間限定で開催！ イベント 2026.08.20 NEW 追加情報",
@@ -1537,16 +1557,6 @@
       "title": "#009 『ドラゴンクエストスマッシュグロウ』の新情報を「マル」がお届け！「スマグロ マル秘 レポート」",
       "url": "https://www.youtube.com/watch?v=n-96qNgbDdU",
       "date": "2026-08-17",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "youtube",
-      "title": "#008 『ドラゴンクエストスマッシュグロウ』の新情報を「マル」がお届け！「スマグロ マル秘 レポート」",
-      "url": "https://www.youtube.com/watch?v=dN0XujknK9Q",
-      "date": "2026-08-03",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
       "upcoming": false
@@ -1662,7 +1672,7 @@
       "label": "スマグロ / GameWith スマグロレポート",
       "url": "https://gamewith.jp/dq-smashgrow/558661",
       "ok": true,
-      "count": 3,
+      "count": 5,
       "error": ""
     },
     {
@@ -1670,7 +1680,7 @@
       "label": "スマグロ / GameWith イベント一覧",
       "url": "https://gamewith.jp/dq-smashgrow/559152",
       "ok": true,
-      "count": 12,
+      "count": 11,
       "error": ""
     },
     {
@@ -1718,7 +1728,7 @@
       "label": "ジージェネ / GameWith イベントスケジュール",
       "url": "https://gamewith.jp/ggene-eternal/522839",
       "ok": true,
-      "count": 4,
+      "count": 7,
       "error": ""
     },
     {
@@ -1734,7 +1744,7 @@
       "label": "プロスピ / 公式YouTube（最新動画）",
       "url": "https://www.youtube.com/channel/UCWzEh28vj3mQKpe0fzVTOUw",
       "ok": true,
-      "count": 12,
+      "count": 11,
       "error": ""
     },
     {
@@ -1766,7 +1776,7 @@
       "label": "プロスピ / Game8 イベント最新情報",
       "url": "https://game8.jp/prospi_a/37363",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
