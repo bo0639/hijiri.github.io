@@ -326,6 +326,9 @@ def wiki_lookup(titles: list[str], cache: dict, offline=False) -> None:
 
 # ── ジャンル判定 ───────────────────────────────────────────────
 
+OLD_CENTURY_RE = re.compile(r"(\d{1,2})世紀")
+
+
 class Classifier:
     def __init__(self, conf):
         self.ids = [g["id"] for g in conf["genres"]]
@@ -362,6 +365,10 @@ class Classifier:
             before = dict(score)
             self._hits(wiki.get("desc", ""), 3, score)
             for c in wiki.get("cats", []):
+                # 「16世紀日本の政治家」のような歴史上の分類で現代のジャンルに入れない
+                m = OLD_CENTURY_RE.match(c)
+                if m and int(m.group(1)) < 20:
+                    continue
                 self._hits(c, 1, score)
             if score != before:
                 by.append("wikipedia")
@@ -697,8 +704,11 @@ def main():
                 except Exception as e:  # noqa: BLE001
                     errs.append(f"{day}: {type(e).__name__}: {e}"[:120])
                 time.sleep(0.5)
-            status["wiki"] = ({"ok": True, "at": stamp, "n": got} if not errs else
+            # 1日でも取れていれば正常扱い（取れなかった日は次回以降に取り直す）
+            status["wiki"] = ({"ok": True, "at": stamp, "n": got} if got or not errs else
                               {"ok": False, "at": stamp, "error": " / ".join(errs)[:300]})
+            if errs and got:
+                status["wiki"]["warning"] = " / ".join(errs)[:300]
             log(f"wiki: {got} days fetched, errors={errs}")
 
     if args.no_fetch:

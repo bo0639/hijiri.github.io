@@ -457,12 +457,13 @@ function viewGenres(){
 }
 
 /* ---------- 話題の記事 ---------- */
+const artLi = x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><div class="s"><span class="cnt-b">${x.count} users</span>　${esc(x.cat)}・${fmtD(pd(x.date))}</div></li>`;
 function viewArticles(){
   const a=curWeek().articles||{};
   const gs=GENRES.filter(g=>a[g.id]?.length);
   if(!gs.length) return `${weekNotice()}<div class="card"><div class="empty">この週のはてなブックマークの記事はありません</div></div>`;
   return `${weekNotice()}<div class="art-grid">${gs.map(g=>`<section class="card"><h2><span class="gdot" style="background:${gColor(g.id)}"></span>${g.name}<span class="sub">はてブ数順</span></h2>
-    <ul class="news">${a[g.id].map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><div class="s"><span class="cnt-b">${x.count} users</span>　${esc(x.cat)}・${fmtD(pd(x.date))}</div></li>`).join('')}</ul></section>`).join('')}</div>`;
+    <ul class="news">${a[g.id].slice(0,5).map(artLi).join('')}</ul>${a[g.id].length>5?`<details><summary style="font-size:13px;color:var(--accent);cursor:pointer;padding:6px 0">残り${a[g.id].length-5}件を表示</summary><ul class="news">${a[g.id].slice(5).map(artLi).join('')}</ul></details>`:''}</section>`).join('')}</div>`;
 }
 
 /* ---------- 収集状況 ---------- */
