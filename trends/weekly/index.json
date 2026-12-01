@@ -1,0 +1,445 @@
+{
+ "weeks": [
+  {
+   "week": "2026-W41",
+   "range": [
+    "2026-10-05",
+    "2026-10-11"
+   ],
+   "finalized": true,
+   "total": 150,
+   "sources_present": [
+    "wiki"
+   ],
+   "genres": {
+    "news": {
+     "n": 9,
+     "vol": 336
+    },
+    "life": {
+     "n": 1,
+     "vol": 85
+    },
+    "other": {
+     "n": 19,
+     "vol": 579
+    },
+    "ent": {
+     "n": 84,
+     "vol": 2456
+    },
+    "sports": {
+     "n": 18,
+     "vol": 436
+    },
+    "music": {
+     "n": 13,
+     "vol": 319
+    },
+    "anime": {
+     "n": 6,
+     "vol": 151
+    }
+   }
+  },
+  {
+   "week": "2026-W42",
+   "range": [
+    "2026-10-12",
+    "2026-10-18"
+   ],
+   "finalized": true,
+   "total": 150,
+   "sources_present": [
+    "wiki"
+   ],
+   "genres": {
+    "news": {
+     "n": 15,
+     "vol": 438
+    },
+    "life": {
+     "n": 2,
+     "vol": 111
+    },
+    "ent": {
+     "n": 84,
+     "vol": 2573
+    },
+    "sports": {
+     "n": 15,
+     "vol": 409
+    },
+    "music": {
+     "n": 7,
+     "vol": 209
+    },
+    "other": {
+     "n": 14,
+     "vol": 328
+    },
+    "anime": {
+     "n": 12,
+     "vol": 291
+    },
+    "tech": {
+     "n": 1,
+     "vol": 21
+    }
+   }
+  },
+  {
+   "week": "2026-W43",
+   "range": [
+    "2026-10-19",
+    "2026-10-25"
+   ],
+   "finalized": true,
+   "total": 150,
+   "sources_present": [
+    "wiki"
+   ],
+   "genres": {
+    "sports": {
+     "n": 56,
+     "vol": 1946
+    },
+    "ent": {
+     "n": 63,
+     "vol": 2289
+    },
+    "tech": {
+     "n": 2,
+     "vol": 122
+    },
+    "other": {
+     "n": 14,
+     "vol": 478
+    },
+    "news": {
+     "n": 3,
+     "vol": 105
+    },
+    "music": {
+     "n": 9,
+     "vol": 276
+    },
+    "anime": {
+     "n": 2,
+     "vol": 63
+    },
+    "game": {
+     "n": 1,
+     "vol": 21
+    }
+   }
+  },
+  {
+   "week": "2026-W44",
+   "range": [
+    "2026-10-26",
+    "2026-11-01"
+   ],
+   "finalized": true,
+   "total": 150,
+   "sources_present": [
+    "wiki"
+   ],
+   "genres": {
+    "tech": {
+     "n": 3,
+     "vol": 216
+    },
+    "ent": {
+     "n": 54,
+     "vol": 1801
+    },
+    "sports": {
+     "n": 43,
+     "vol": 1245
+    },
+    "news": {
+     "n": 14,
+     "vol": 436
+    },
+    "anime": {
+     "n": 9,
+     "vol": 297
+    },
+    "other": {
+     "n": 16,
+     "vol": 461
+    },
+    "music": {
+     "n": 10,
+     "vol": 234
+    },
+    "life": {
+     "n": 1,
+     "vol": 28
+    }
+   }
+  },
+  {
+   "week": "2026-W45",
+   "range": [
+    "2026-11-02",
+    "2026-11-08"
+   ],
+   "finalized": true,
+   "total": 150,
+   "sources_present": [
+    "wiki"
+   ],
+   "genres": {
+    "tech": {
+     "n": 2,
+     "vol": 164
+    },
+    "ent": {
+     "n": 79,
+     "vol": 2052
+    },
+    "news": {
+     "n": 11,
+     "vol": 288
+    },
+    "music": {
+     "n": 15,
+     "vol": 359
+    },
+    "other": {
+     "n": 15,
+     "vol": 340
+    },
+    "sports": {
+     "n": 22,
+     "vol": 496
+    },
+    "game": {
+     "n": 1,
+     "vol": 36
+    },
+    "anime": {
+     "n": 4,
+     "vol": 77
+    },
+    "life": {
+     "n": 1,
+     "vol": 22
+    }
+   }
+  },
+  {
+   "week": "2026-W46",
+   "range": [
+    "2026-11-09",
+    "2026-11-15"
+   ],
+   "finalized": true,
+   "total": 150,
+   "sources_present": [
+    "wiki"
+   ],
+   "genres": {
+    "tech": {
+     "n": 3,
+     "vol": 186
+    },
+    "ent": {
+     "n": 60,
+     "vol": 1441
+    },
+    "other": {
+     "n": 13,
+     "vol": 326
+    },
+    "sports": {
+     "n": 35,
+     "vol": 809
+    },
+    "news": {
+     "n": 8,
+     "vol": 203
+    },
+    "music": {
+     "n": 24,
+     "vol": 519
+    },
+    "game": {
+     "n": 1,
+     "vol": 32
+    },
+    "anime": {
+     "n": 5,
+     "vol": 97
+    },
+    "life": {
+     "n": 1,
+     "vol": 13
+    }
+   }
+  },
+  {
+   "week": "2026-W47",
+   "range": [
+    "2026-11-16",
+    "2026-11-22"
+   ],
+   "finalized": true,
+   "total": 150,
+   "sources_present": [
+    "wiki"
+   ],
+   "genres": {
+    "news": {
+     "n": 11,
+     "vol": 466
+    },
+    "music": {
+     "n": 18,
+     "vol": 639
+    },
+    "ent": {
+     "n": 62,
+     "vol": 1885
+    },
+    "sports": {
+     "n": 28,
+     "vol": 916
+    },
+    "other": {
+     "n": 21,
+     "vol": 744
+    },
+    "anime": {
+     "n": 6,
+     "vol": 228
+    },
+    "game": {
+     "n": 2,
+     "vol": 117
+    },
+    "tech": {
+     "n": 2,
+     "vol": 50
+    }
+   }
+  },
+  {
+   "week": "2026-W48",
+   "range": [
+    "2026-11-23",
+    "2026-11-29"
+   ],
+   "finalized": true,
+   "total": 150,
+   "sources_present": [
+    "wiki"
+   ],
+   "genres": {
+    "news": {
+     "n": 8,
+     "vol": 342
+    },
+    "anime": {
+     "n": 24,
+     "vol": 616
+    },
+    "sports": {
+     "n": 19,
+     "vol": 632
+    },
+    "ent": {
+     "n": 54,
+     "vol": 1528
+    },
+    "other": {
+     "n": 15,
+     "vol": 567
+    },
+    "tech": {
+     "n": 1,
+     "vol": 60
+    },
+    "music": {
+     "n": 21,
+     "vol": 674
+    },
+    "life": {
+     "n": 5,
+     "vol": 146
+    },
+    "game": {
+     "n": 3,
+     "vol": 109
+    }
+   }
+  },
+  {
+   "week": "2026-W49",
+   "range": [
+    "2026-11-30",
+    "2026-12-06"
+   ],
+   "finalized": false,
+   "total": 105,
+   "sources_present": [
+    "google",
+    "hatena",
+    "wiki"
+   ],
+   "genres": {
+    "ent": {
+     "n": 28,
+     "vol": 1082
+    },
+    "news": {
+     "n": 8,
+     "vol": 371
+    },
+    "music": {
+     "n": 15,
+     "vol": 505
+    },
+    "tech": {
+     "n": 2,
+     "vol": 101
+    },
+    "sports": {
+     "n": 20,
+     "vol": 646
+    },
+    "other": {
+     "n": 30,
+     "vol": 853
+    },
+    "anime": {
+     "n": 2,
+     "vol": 63
+    }
+   }
+  }
+ ],
+ "sources": {
+  "google": {
+   "ok": true,
+   "at": "2026-12-01T23:27:11+09:00",
+   "n": 10,
+   "fail_streak": 0
+  },
+  "hatena": {
+   "ok": true,
+   "at": "2026-12-01T23:27:11+09:00",
+   "n": 240,
+   "fail_streak": 0
+  },
+  "wiki": {
+   "ok": false,
+   "error": "2026-10-09: HTTP 429 / 2026-10-11: HTTP 429 / 2026-10-19: HTTP 429 / 2026-10-20: HTTP 429 / 2026-10-21: HTTP 429 / 2026-10-30: HTTP 404 / 2026-10-31: HTTP 429 / 2026-11-17: HTTP 429 / 2026-11-18: HTTP 429",
+   "tried_at": "2026-12-01T23:27:11+09:00",
+   "fail_streak": 1
+  }
+ },
+ "updated_at": "2026-12-02T00:48:33+09:00"
+}
