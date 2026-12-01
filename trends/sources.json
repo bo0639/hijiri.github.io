@@ -1,0 +1,31 @@
+{
+  "_comment": "週間トレンドまとめの収集設定。scripts/update_trends.py が読む。重み(weight)を変えると集計スコアが変わる",
+  "google": {
+    "enabled": true,
+    "name": "Googleトレンド 急上昇",
+    "url": "https://trends.google.com/trending/rss?geo=JP",
+    "weight": 1.0
+  },
+  "wiki": {
+    "enabled": true,
+    "name": "Wikipedia 閲覧数ランキング",
+    "project": "ja.wikipedia",
+    "top_n": 100,
+    "min_views": 5000,
+    "weight": 0.8,
+    "evergreen_days": 20,
+    "evergreen_window": 28,
+    "stoplist": ["メインページ", "ウィキペディア", "学習", "日本", "アメリカ合衆国", "XVideos", "Xvideos", "Pornhub", "セックス", "性行為", "陰茎", "膣", "乳房", "マスターベーション"],
+    "skip_prefixes": ["特別:", "Wikipedia:", "ファイル:", "Category:", "Help:", "ポータル:", "プロジェクト:", "ノート:", "利用者:", "Template:", "Portal:", "WP:", "Special:", "Mediawiki:", "MediaWiki:", "利用者‐会話:", "Wikipedia‐ノート:"]
+  },
+  "hatena": {
+    "enabled": true,
+    "name": "はてなブックマーク 人気エントリー",
+    "url": "https://b.hatena.ne.jp/hotentry/{cat}.rss",
+    "categories": ["social", "economics", "life", "knowledge", "it", "fun", "entertainment", "game"],
+    "match_bonus": 0.5,
+    "weight": 1.0
+  },
+  "keep_items": 150,
+  "keep_snapshot_weeks": 12
+}

@@ -1,0 +1,58 @@
+name: 週間トレンドの自動収集
+
+on:
+  schedule:
+    # 3時間ごと（JST 0:17, 3:17, 6:17 … 21:17）。毎時0分は混み合うので少しずらす
+    - cron: '17 */3 * * *'
+  push:
+    # 収集ソース・ジャンル辞書・収集ロジックを変えたら、その場で収集し直す
+    branches: [main]
+    paths:
+      - 'trends/sources.json'
+      - 'trends/genres.json'
+      - 'scripts/update_trends.py'
+      - '.github/workflows/update_trends.yml'
+  workflow_dispatch:
+    inputs:
+      backfill_days:
+        description: 'Wikipediaを過去何日分さかのぼるか（0なら通常の収集）'
+        required: false
+        default: '0'
+
+concurrency:
+  group: update-trends
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: リポジトリをチェックアウト
+        uses: actions/checkout@v4
+
+      - name: Python セットアップ
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Googleトレンド・Wikipedia・はてブから収集して週次集計
+        run: python scripts/update_trends.py --backfill-wiki "${{ github.event.inputs.backfill_days || '0' }}"
+
+      - name: 変更をコミット・プッシュ
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add trends/snapshots trends/weekly trends/wiki_cache.json
+          if git diff --cached --quiet; then
+            echo "変更なし。コミットをスキップします。"
+          else
+            git commit -m "🤖 週間トレンドの自動収集: $(TZ=Asia/Tokyo date '+%Y年%m月%d日 %H:%M')"
+            # 他のワークフローの自動コミットと重なっても失敗しないよう取り込んでから送る
+            for i in 1 2 3; do
+              git pull --rebase origin "${GITHUB_REF_NAME}" && git push && break
+              sleep $((i * 10))
+            done
+          fi

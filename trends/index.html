@@ -53,7 +53,6 @@ a{color:var(--accent)}
 header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--border)}
 .hd{display:flex;align-items:center;gap:12px;padding:10px 0 6px}
 .hd h1{font-size:17px;margin:0;font-weight:700;white-space:nowrap}
-.mock-badge{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--surface-2);color:var(--text-2);border:1px solid var(--border);white-space:nowrap}
 .hd .sp{flex:1}
 .icon-btn{border:1px solid var(--border);background:var(--surface);border-radius:8px;height:34px;min-width:34px;padding:0 10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:13px}
 .icon-btn:hover{background:var(--surface-2)}
@@ -203,13 +202,26 @@ main{padding:16px 0 48px}
 #tip{position:fixed;z-index:80;pointer-events:none;background:var(--text);color:var(--bg);font-size:12px;padding:5px 8px;border-radius:6px;white-space:nowrap;opacity:0;transition:opacity .08s;font-variant-numeric:tabular-nums}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--text);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:13px;z-index:90;opacity:0;transition:opacity .2s;pointer-events:none}
 
-@media(max-width:480px){.hide-xs{display:none}.mock-badge{display:none}.hd h1{font-size:16px}.hd{gap:8px}}
+@media(max-width:480px){.hide-xs{display:none}.hd h1{font-size:16px}.hd{gap:8px}}
 @media(max-width:760px){
   .grid2,.grid3{grid-template-columns:1fr}
   .kpis{grid-template-columns:repeat(2,1fr)}
   .rtable .hide-sm{display:none}
   .hbar{grid-template-columns:92px 1fr 62px}
 }
+.news{list-style:none;margin:0;padding:0}
+.news li{padding:7px 0;border-top:1px solid var(--border);font-size:13.5px;line-height:1.45}
+.news li:first-child{border-top:0}
+.news a{color:var(--text);text-decoration:none}
+.news a:hover{text-decoration:underline}
+.news .s{font-size:11.5px;color:var(--text-3);margin-top:2px}
+.desc{font-size:13px;color:var(--text-2);margin:-4px 0 10px}
+.art-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.art-grid>.card{margin:0}
+@media(max-width:760px){.art-grid{grid-template-columns:1fr}}
+.cnt-b{font-size:11px;color:var(--down);font-weight:700;white-space:nowrap}
+.loading{padding:60px 0;text-align:center;color:var(--text-2)}
+.snip{font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:8px 10px;word-break:break-all;margin-top:6px}
 </style>
 </head>
 <body>
@@ -217,26 +229,26 @@ main{padding:16px 0 48px}
   <div class="wrap">
     <div class="hd">
       <h1>週間トレンドまとめ</h1>
-      <span class="mock-badge">モック・架空データ</span>
       <span class="sp"></span>
       <button class="icon-btn" id="btnReport" title="週次レポートをコピー">📋 <span class="hide-xs">レポート</span></button>
       <button class="icon-btn" id="btnTheme" title="ライト／ダーク切り替え" aria-label="ライト／ダーク切り替え"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
     </div>
     <div class="weeknav">
       <button class="icon-btn" id="prevWeek" aria-label="前の週">◀</button>
-      <div class="label"><div class="wk" id="wkLabel"></div><div class="rg" id="wkRange"></div></div>
+      <div class="label"><div class="wk" id="wkLabel">読み込み中…</div><div class="rg" id="wkRange"></div></div>
       <button class="icon-btn" id="nextWeek" aria-label="次の週">▶</button>
     </div>
     <nav class="tabs" role="tablist">
       <button class="tab" role="tab" data-tab="summary">サマリー</button>
       <button class="tab" role="tab" data-tab="ranking">ランキング</button>
       <button class="tab" role="tab" data-tab="genres">ジャンル推移</button>
-      <button class="tab" role="tab" data-tab="settings">収集設定</button>
+      <button class="tab" role="tab" data-tab="articles">話題の記事</button>
+      <button class="tab" role="tab" data-tab="settings">収集状況</button>
     </nav>
   </div>
 </header>
 
-<main class="wrap" id="main"></main>
+<main class="wrap" id="main"><div class="loading">読み込み中…</div></main>
 
 <div class="modal-bg" id="modalBg"><div class="modal" id="modal" role="dialog" aria-modal="true"></div></div>
 <div id="tip"></div>
@@ -244,10 +256,10 @@ main{padding:16px 0 48px}
 
 <script>
 'use strict';
-/* =====================================================================
-   モック用のサンプルデータ（架空）
-   本番では weekly/2026-Wxx.json を fetch して同じ形に変換する
-   ===================================================================== */
+/* データは GitHub Actions（scripts/update_trends.py）が3時間ごとに更新する
+   weekly/index.json … 週の一覧・ジャンル別の量・ソースの取得状況
+   weekly/YYYY-Www.json … その週のランキング */
+const REPO_EDIT = 'https://github.com/bo0639/hijiri.github.io/edit/main/trends/genres.json';
 const GENRES = [
   {id:'ent',   name:'エンタメ',       c:'--g1'},
   {id:'anime', name:'アニメ・マンガ', c:'--g2'},
@@ -260,208 +272,113 @@ const GENRES = [
   {id:'other', name:'その他',         c:'--g9'},
 ];
 const GMAP = Object.fromEntries(GENRES.map(g=>[g.id,g]));
-const SOURCES = [
-  {id:'x',       short:'X',  name:'X トレンド（日本）',        how:'X API v2 /2/trends/by/woeid/23424856', every:'3時間ごと（1日8回）', cost:'約$2.4／月', ok:true,  last:'2026-12-01 12:00', n:50, on:true},
-  {id:'gtrends', short:'G',  name:'Googleトレンド 急上昇',      how:'RSS（geo=JP）',                         every:'3時間ごと',            cost:'無料',      ok:true,  last:'2026-12-01 12:00', n:20, on:true},
-  {id:'hatena',  short:'は', name:'はてなブックマーク 人気',    how:'カテゴリ別 hotentry RSS',               every:'3時間ごと',            cost:'無料',      ok:false, last:'2026-12-01 09:00', n:0,  on:true, err:'12:00 の取得で 503（一時的なエラー）。次回に再試行します'},
-  {id:'youtube', short:'YT', name:'YouTube 人気動画（Phase 2）',how:'YouTube Data API v3 mostPopular',       every:'1日2回',               cost:'無料',      ok:true,  last:'—',                n:0,  on:false},
-];
-const SMAP = Object.fromEntries(SOURCES.map(s=>[s.id,s]));
+const SOURCES = {
+  google:{short:'G',  name:'Googleトレンド 急上昇',        every:'3時間ごと', how:'RSS（日本）'},
+  wiki:  {short:'W',  name:'Wikipedia 閲覧数ランキング',   every:'1日1回（前日分）', how:'Wikimedia REST API（日本語版）'},
+  hatena:{short:'は', name:'はてなブックマーク 人気エントリー', every:'3時間ごと', how:'カテゴリ別 RSS'},
+};
+const GENRE_BY = {wikipedia:'Wikipediaの説明・カテゴリ', news:'関連ニュース', hatena:'はてブのカテゴリ', dictionary:'辞書', manual:'手動で指定', none:'判定できず'};
+const STATUS = {new:'新規',rising:'急上昇',steady:'継続',falling:'下降'};
+const DOW = ['月','火','水','木','金','土','日'];
 
-// 週: 2026-W41 〜 2026-W48（月曜始まり）
-const WEEKS = [];
-(function(){
-  const base = new Date(2026,9,5); // 2026-10-05(月) = W41
-  for(let i=0;i<8;i++){
-    const s = new Date(base); s.setDate(base.getDate()+i*7);
-    const e = new Date(s); e.setDate(s.getDate()+6);
-    WEEKS.push({no:41+i, start:s, end:e, id:`2026-W${41+i}`});
-  }
-})();
-const CUR = WEEKS.length-1;
-
-// [キーワード, ジャンル, ピーク週(0-7, 8以上は来週), 広がり, 強さ, ソース, 話題の理由, 関連ワード, 曜日の山(0=月)]
-const POOL = [
-  ['M-1準決勝','ent',7,0.55,100,'x,gtrends,hatena','準決勝の結果発表で決勝進出組に注目が集まった（サンプル）','決勝進出,敗者復活,ネタ順',5],
-  ['紅白出場歌手発表','ent',6.6,0.7,88,'x,gtrends,hatena','出場歌手の発表で初出場組・落選組の話題が続いた（サンプル）','初出場,司会,曲目',2],
-  ['年末特番','ent',8.2,1.1,60,'x,gtrends','年末の特番編成が出そろい始めた（サンプル）','大晦日,番組表',4],
-  ['#金曜ロードショー','ent',3,3,42,'x','毎週金曜の放送中に実況で上位に入る定番トレンド（サンプル）','実況,地上波初',4],
-  ['流行語大賞ノミネート','ent',6.2,0.9,70,'x,gtrends,hatena','ノミネート語の顔ぶれと「聞いたことがない」論争（サンプル）','年間大賞,トップ10',1],
-  ['ドラマ最終回','ent',7.4,0.8,58,'x','秋ドラマが最終回シーズンに入り考察が増えた（サンプル）','考察,続編,ロス',3],
-
-  ['#冬アニメ2027','anime',7.8,1.2,76,'x,hatena','来期の放送ラインアップと配信先がまとまって発表された（サンプル）','PV解禁,放送日,配信',5],
-  ['劇場版 興収100億','anime',5.5,1.6,64,'x,gtrends,hatena','公開中のアニメ映画が大台を突破（サンプル）','舞台挨拶,入場者特典',6],
-  ['ジャンプ新連載','anime',7,0.5,40,'x','新連載第1話の反応がトレンド入り（サンプル）','1話,巻頭カラー',0],
-  ['#アニメ最終回','anime',8.4,0.9,44,'x','秋アニメの最終話が近づき感想投稿が増えはじめた（サンプル）','2期決定,感想',6],
-  ['声優 結婚発表','anime',4,0.5,52,'x,gtrends','人気声優の発表がSNSで広く拡散（サンプル）','おめでとう',2],
-
-  ['新作RPG発売','game',7.2,0.8,86,'x,gtrends,hatena','大型タイトルの発売日で、初日の感想と売り切れ情報が拡散（サンプル）','初日,DL版,攻略',3],
-  ['大型アップデート','game',6.9,0.6,48,'x','人気アプリゲームの年末アプデ内容が発表（サンプル）','新キャラ,メンテ延長',2],
-  ['#ゲーム大賞','game',5,0.7,46,'x,hatena','年間ゲーム賞のノミネート作品発表（サンプル）','ノミネート,GOTY',3],
-  ['年末セール','game',8.3,1,50,'x,gtrends','各ストアのウィンターセール開始予告（サンプル）','半額,PS Store,Steam',4],
-  ['メンテ延長','game',2,2.5,30,'x','定期メンテの延長が週ごとにトレンド入り（サンプル）','お詫び,石',2],
-
-  ['Jリーグ最終節','sports',7.6,0.6,72,'x,gtrends','優勝・残留争いが最終節までもつれた（サンプル）','優勝,J2降格,残留',6],
-  ['フィギュアNHK杯','sports',6,0.6,68,'x,gtrends','グランプリシリーズの日本大会（サンプル）','SP,フリー,表彰台',5],
-  ['大相撲九州場所','sports',5.8,0.9,55,'x,gtrends','千秋楽の優勝決定戦が話題（サンプル）','千秋楽,優勝決定戦',6],
-  ['入団会見','sports',7,1,38,'x','ドラフト指名選手の入団会見が各球団で続いた（サンプル）','背番号,ドラフト1位',1],
-  ['箱根駅伝エントリー','sports',8.6,1.1,40,'x,gtrends','16人のエントリー発表が近づき予想が活発に（サンプル）','区間予想,シード',3],
-
-  ['新曲MV公開','music',7,0.6,62,'x,gtrends','人気グループの新曲MVが公開され再生数が急伸（サンプル）','再生回数,振付',4],
-  ['ドームツアー発表','music',7.5,0.7,57,'x,hatena','来春のドームツアー日程が発表され当落情報が拡散（サンプル）','先行抽選,日程',0],
-  ['年間チャート','music',8.3,0.8,45,'x,gtrends','各配信サービスの年間ランキング発表（サンプル）','年間1位,再生数',1],
-  ['#音楽番組','music',3.5,3,34,'x','毎週の音楽番組の放送中に上位に入る定番トレンド（サンプル）','出演者,生歌',4],
-
-  ['ブラックフライデー','life',7,0.55,92,'x,gtrends,hatena','セール本番の金曜を中心に買い物報告と注意喚起が拡散（サンプル）','セール,ポイント,サイバーマンデー',4],
-  ['クリスマスコフレ','life',6.3,1.2,54,'x,gtrends','限定コスメの予約・発売が相次いだ（サンプル）','予約,完売,限定色',1],
-  ['冬限定スイーツ','life',6.8,1.5,44,'x,hatena','コンビニ各社の冬限定商品が話題（サンプル）','新作,コンビニ',2],
-  ['イルミネーション','life',7.9,1.3,48,'x,gtrends','各地のイルミネーション点灯が始まった（サンプル）','点灯式,デート',5],
-  ['福袋予約','life',8.5,1,42,'gtrends,hatena','2027年福袋の予約開始（サンプル）','中身,予約開始',0],
-  ['鍋の素','life',6,2.2,30,'gtrends,hatena','寒くなりレシピ検索が増加（サンプル）','レシピ,新味',6],
-
-  ['生成AI新モデル','tech',6.8,0.6,66,'x,gtrends,hatena','大手各社の新モデル発表が相次いだ（サンプル）','ベンチマーク,無料枠',1],
-  ['大規模障害','tech',7,0.35,80,'x,gtrends,hatena','大手クラウドの障害で複数サービスが一時停止（サンプル）','復旧,つながらない',2],
-  ['新型スマホ発売','tech',5.2,0.8,58,'x,gtrends','秋の新機種の発売と品薄情報（サンプル）','予約,在庫',4],
-  ['ポイント還元改定','tech',7.3,0.8,40,'hatena,gtrends','キャッシュレス決済の還元ルール変更（サンプル）','改悪,12月から',0],
-
-  ['初雪','news',7.1,0.5,60,'x,gtrends','各地で初雪・初冠雪の観測（サンプル）','初冠雪,寒波,積雪',3],
-  ['インフルエンザ流行','news',7,1.6,56,'x,gtrends,hatena','流行入りの発表と学級閉鎖の増加（サンプル）','学級閉鎖,ワクチン',2],
-  ['年末調整','news',6.4,1.4,36,'gtrends,hatena','提出期限が近づき書き方の検索が増加（サンプル）','書き方,控除',1],
-  ['ボーナス支給日','news',8.6,1,40,'x,gtrends','冬のボーナス支給額の報道（サンプル）','平均額,使い道',4],
-  ['衆院予算委員会','news',5,0.9,46,'x,hatena','国会審議の中継が話題に（サンプル）','中継,質疑',2],
-
-  ['ハロウィン','life',0.8,0.6,90,'x,gtrends,hatena','仮装・限定商品・混雑の話題（サンプル）','仮装,渋谷',5],
-  ['日本シリーズ','sports',1.6,0.6,96,'x,gtrends,hatena','プロ野球日本一決定戦（サンプル）','日本一,MVP',5],
-  ['ドラフト会議','sports',0.4,0.5,90,'x,gtrends','指名結果の発表（サンプル）','1位指名,くじ',3],
-  ['秋アニメ','anime',0,1,70,'x,hatena','秋アニメの放送開始（サンプル）','1話,神作画',5],
-  ['ゲームショウ','game',0.2,0.6,74,'x,gtrends','新作発表が相次いだ（サンプル）','新作発表,試遊',4],
-  ['ノーベル賞','news',0.5,0.4,84,'x,gtrends,hatena','受賞者の発表（サンプル）','受賞,日本人',2],
-  ['紅葉見頃','life',4,1.4,46,'gtrends,hatena','各地の紅葉が見頃に（サンプル）','ライトアップ,名所',5],
-  ['新OS配信','tech',1.2,0.8,62,'x,gtrends,hatena','スマホの新OS配信と不具合情報（サンプル）','アップデート,不具合',1],
-  ['ストライキ','news',3.2,0.5,50,'x,gtrends','交通機関のストライキ予告（サンプル）','運休,影響',3],
-  ['新アルバム','music',2.4,0.7,60,'x,gtrends','人気アーティストのアルバム発売（サンプル）','初週,特典',2],
-  ['VTuber卒業','other',4.6,0.5,58,'x','人気VTuberの活動終了発表（サンプル）','配信,感謝',6],
-  ['#推し活','other',4,3,30,'x','推し活関連の投稿がコンスタントにトレンド入り（サンプル）','グッズ,遠征',5],
-  ['謎の数字','other',7,0.3,34,'x','意味不明の言葉が一時的にトレンド入り（サンプル）','なにこれ',2],
-];
-
-/* 擬似乱数（同じ入力なら同じ値。モックの見た目を固定するため） */
-function hash(s){let h=2166136261;for(const ch of s){h^=ch.codePointAt(0);h=Math.imul(h,16777619)}return h>>>0}
-function rng(seed){let a=seed;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
-
-const ITEMS = POOL.map(([kw,genre,peak,width,base,src,why,rel,dayPeak])=>{
-  const r = rng(hash(kw));
-  const raw = WEEKS.map((w,i)=>{
-    const z=(i-peak)/width;
-    const v=base*Math.exp(-z*z/2)*(0.85+0.3*r());
-    return v<6?0:v;
-  });
-  return {id:'t'+hash(kw).toString(36), kw, genre, raw, sources:src.split(','), why, related:rel.split(','), dayPeak};
-});
-// 週ごとに1位=100の指数へ
-const WEEK_MAX = WEEKS.map((_,i)=>Math.max(...ITEMS.map(it=>it.raw[i])));
-ITEMS.forEach(it=>{ it.hist = it.raw.map((v,i)=>v?Math.max(1,Math.round(v/WEEK_MAX[i]*100)):0); });
-
-function weekData(wi){
-  const rows = ITEMS.filter(it=>it.hist[wi]>0).map(it=>{
-    const score=it.hist[wi], prev=wi>0?it.hist[wi-1]:0;
-    let status='steady';
-    if(!prev) status='new'; else if(score>=prev*1.5) status='rising'; else if(score<=prev*0.7) status='falling';
-    let streak=0; for(let i=wi;i>=0&&it.hist[i]>=8;i--) streak++;
-    // 日別（7日）: 曜日の山を中心に、来週へ向かう勢いで傾ける
-    const r=rng(hash(it.kw+wi)), trend=(it.hist[wi+1]??score)-(prev||0);
-    const daily=[...Array(7)].map((_,d)=>{
-      const dz=(d-it.dayPeak)/1.6;
-      const shape=0.35+0.65*Math.exp(-dz*dz/2);
-      const tilt=1+(trend/Math.max(score,1))*0.25*((d-3)/3);
-      return Math.max(1,100*shape*tilt*(0.8+0.4*r()));
-    });
-    const dm=Math.max(...daily);
-    const best={};
-    it.sources.forEach((s,k)=>{ best[s]=Math.max(1,Math.round((101-score)/2.2*(1+k*0.6)*(0.7+0.6*r()))) });
-    return {...it, score, prev, status, streak, daily:daily.map(v=>Math.round(v/dm*100)), best};
-  }).sort((a,b)=>b.score-a.score);
-  rows.forEach((r,i)=>r.rank=i+1);
-  return rows;
-}
-const WD = WEEKS.map((_,i)=>weekData(i));
-
-/* =====================================================================
-   画面
-   ===================================================================== */
-const S = {week:CUR, tab:'summary', genre:'all', source:'all', status:'all', q:'', sort:'score', overrides:{}};
-try{ const t=localStorage.getItem('trends.tab'); if(t) S.tab=t; }catch(e){}
+const S = {wi:-1, tab:'summary', genre:'all', source:'all', status:'all', q:'', sort:'score'};
+try{ const t=localStorage.getItem('trends.tab'); if(t&&['summary','ranking','genres','articles','settings'].includes(t)) S.tab=t; }catch(e){}
+let INDEX=null, GCONF=null;
+const WEEK={};   // week id -> data
 
 const $ = s=>document.querySelector(s);
-const esc = s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const gOf = it=>S.overrides[it.id]||it.genre;
-const gColor = id=>`var(${GMAP[id].c})`;
+const esc = s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gColor = id=>`var(${(GMAP[id]||GMAP.other).c})`;
+const gName = id=>(GMAP[id]||GMAP.other).name;
+const pd = s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const fmtD = d=>`${d.getMonth()+1}/${d.getDate()}`;
-const DOW = ['月','火','水','木','金','土','日'];
-const STATUS = {new:'新規',rising:'急上昇',steady:'継続',falling:'下降'};
+const wkNo = w=>+w.split('-W')[1];
+const fmtTime = iso=>{ if(!iso) return '—'; const d=new Date(iso); return `${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`; };
 
+async function getJSON(path){
+  const r=await fetch(`${path}?t=${Date.now()}`,{cache:'no-store'});
+  if(!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+  return r.json();
+}
+async function loadWeek(i){
+  const w=INDEX.weeks[i].week;
+  if(!WEEK[w]) WEEK[w]=await getJSON(`weekly/${w}.json`);
+  return WEEK[w];
+}
+const curWeek = ()=>INDEX&&S.wi>=0?WEEK[INDEX.weeks[S.wi].week]:null;
+const rows = ()=>curWeek()?.items||[];
+
+/* ---------- 部品 ---------- */
 function deltaHtml(it){
-  if(!it.prev) return '<span class="delta flat">—</span>';
-  const p=Math.round((it.score-it.prev)/it.prev*100);
+  if(!it.prev_score) return '<span class="delta flat">—</span>';
+  const p=Math.round((it.score-it.prev_score)/it.prev_score*100);
   const cls=p>=5?'up':p<=-5?'down':'flat';
   return `<span class="delta ${cls} num">${p>0?'▲':p<0?'▼':''}${Math.abs(p)}%</span>`;
 }
 const badge = it=>`<span class="badge ${it.status}">${it.status==='rising'?'↑ ':it.status==='falling'?'↓ ':it.status==='new'?'★ ':''}${STATUS[it.status]}</span>`;
-const gtag = id=>`<span class="gtag"><span class="gdot" style="background:${gColor(id)}"></span>${GMAP[id].name}</span>`;
-const srcBadges = it=>`<span class="srcs">${it.sources.map(s=>`<span class="src" data-tip="${esc(SMAP[s].name)}・最高${it.best[s]}位">${SMAP[s].short}</span>`).join('')}</span>`;
+const gtag = id=>`<span class="gtag"><span class="gdot" style="background:${gColor(id)}"></span>${gName(id)}</span>`;
+function srcTip(it,s){
+  const b=it.best||{};
+  if(s==='google') return `Googleトレンド：検索数 ${b.google||'—'}（${it.sources.google}日）`;
+  if(s==='wiki') return `Wikipedia：最高${b.wiki}位・${(b.wiki_views||0).toLocaleString()}閲覧（${it.sources.wiki}日）`;
+  return `はてブ：関連記事 ${it.sources.hatena}件`;
+}
+const srcBadges = it=>`<span class="srcs">${Object.keys(SOURCES).filter(s=>it.sources[s]).map(s=>`<span class="src" data-tip="${esc(srcTip(it,s))}">${SOURCES[s].short}</span>`).join('')}</span>`;
 function spark(vals,w=84,h=24){
-  const n=vals.length, pts=vals.map((v,i)=>[2+i*(w-4)/(n-1), h-3-(v/100)*(h-6)]);
+  const n=vals.length, mx=Math.max(...vals,1), pts=vals.map((v,i)=>[2+i*(w-4)/(n-1), h-3-(v/mx)*(h-6)]);
   const last=pts[n-1];
   return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><polyline points="${pts.map(p=>p.map(x=>x.toFixed(1)).join(',')).join(' ')}"/><circle cx="${last[0]}" cy="${last[1]}" r="2.2"/></svg>`;
 }
 function li(it,opts={}){
-  return `<li data-id="${it.id}"><span class="rk num">${opts.rank??it.rank}</span><span class="gdot" style="background:${gColor(gOf(it))}" title="${GMAP[gOf(it)].name}"></span><span class="kw">${esc(it.kw)}</span>${opts.badge===false?'':badge(it)}${opts.delta===false?'':deltaHtml(it)}<span class="sc num">${it.score}</span></li>`;
+  return `<li data-id="${it.id}"><span class="rk num">${opts.rank??it.rank}</span><span class="gdot" style="background:${gColor(it.genre)}" title="${gName(it.genre)}"></span><span class="kw">${esc(it.keyword)}</span>${opts.badge===false?'':badge(it)}${deltaHtml(it)}<span class="sc num">${it.score}</span></li>`;
+}
+function genreStats(items){
+  return GENRES.map(g=>{ const its=items.filter(r=>r.genre===g.id); return {g,n:its.length,vol:its.reduce((a,b)=>a+b.score,0),items:its}; });
 }
 
+/* ---------- ヘッダー ---------- */
 function renderHeader(){
-  const w=WEEKS[S.week];
-  $('#wkLabel').textContent=`2026年 第${w.no}週${S.week===CUR?'（最新・確定）':''}`;
-  $('#wkRange').textContent=`${w.start.getFullYear()}/${fmtD(w.start)}(月) 〜 ${fmtD(w.end)}(日)　・${WD[S.week].length}件`;
-  $('#prevWeek').disabled=S.week===0;
-  $('#nextWeek').disabled=S.week===CUR;
   document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.tab===S.tab));
+  if(!INDEX||S.wi<0) return;
+  const w=INDEX.weeks[S.wi], s=pd(w.range[0]), e=pd(w.range[1]);
+  $('#wkLabel').textContent=`${s.getFullYear()}年 第${wkNo(w.week)}週 ${w.finalized?'（確定）':'（集計中・速報）'}`;
+  $('#wkRange').textContent=`${fmtD(s)}(月) 〜 ${fmtD(e)}(日)　・${w.total}件`;
+  $('#prevWeek').disabled=S.wi===0;
+  $('#nextWeek').disabled=S.wi===INDEX.weeks.length-1;
+}
+function weekNotice(){
+  const w=INDEX.weeks[S.wi], d=curWeek();
+  const notes=[];
+  if(!w.finalized) notes.push(`<b>集計中の速報</b>です。3時間ごとに更新され、翌週の火曜 0:00 に確定します（Wikipediaは前日分までの反映）。`);
+  if(!w.sources_present.includes('google')) notes.push(`この週は<b>運用開始前</b>のため、Wikipedia の閲覧数だけで集計しています（Googleトレンド・はてブなし）。`);
+  return notes.length?`<div class="notice">${notes.join('<br>')}<span style="color:var(--text-3)">　最終更新 ${fmtTime(d.generated_at)}</span></div>`:'';
 }
 
-function genreStats(wi){
-  const rows=WD[wi];
-  return GENRES.map(g=>{
-    const its=rows.filter(r=>gOf(r)===g.id);
-    return {g, n:its.length, vol:its.reduce((a,b)=>a+b.score,0), items:its};
-  });
-}
-
+/* ---------- サマリー ---------- */
 function viewSummary(){
-  const rows=WD[S.week], prevRows=S.week>0?WD[S.week-1]:[];
-  const cnt=(arr,f)=>arr.filter(f).length;
+  const d=curWeek(), items=d.items, sm=d.summary;
+  const pw=S.wi>0?INDEX.weeks[S.wi-1]:null;
   const k=[
-    ['トレンド数',rows.length,prevRows.length?`前週 ${prevRows.length}件`:''],
-    ['新規',cnt(rows,r=>r.status==='new'),'今週はじめて登場'],
-    ['急上昇',cnt(rows,r=>r.status==='rising'),'前週比 +50%以上'],
-    ['長期トレンド',cnt(rows,r=>r.streak>=3),'3週以上継続'],
+    ['トレンド数',sm.total,pw?`前週 ${pw.total}件`:''],
+    ['新規',sm.new,'今週はじめて登場'],
+    ['急上昇',sm.rising,'前週比 +50%以上'],
+    ['長期トレンド',sm.long_running,'3週以上継続'],
   ];
-  const top=rows.slice(0,10);
-  const rising=rows.filter(r=>r.status==='rising'||r.status==='new').sort((a,b)=>(b.score-b.prev)-(a.score-a.prev)).slice(0,5);
-  const gs=genreStats(S.week), gsPrev=S.week>0?genreStats(S.week-1):null;
+  const top=items.slice(0,10);
+  const rising=items.filter(r=>r.status==='rising'||r.status==='new').sort((a,b)=>(b.score-b.prev_score)-(a.score-a.prev_score)).slice(0,5);
+  const gs=genreStats(items);
   const maxVol=Math.max(...gs.map(x=>x.vol),1);
-  const sortedGs=[...gs].sort((a,b)=>b.vol-a.vol);
-
-  return `
-  ${S.week===CUR?`<div class="notice"><b>今週（第49週・12/1時点）は集計中</b>です。12/7(月) 6:00 に確定します。表示中の第48週は確定済み。</div>`:''}
+  return `${weekNotice()}
   <div class="kpis">${k.map(([a,b,c])=>`<div class="kpi"><div class="k">${a}</div><div class="v num">${b}</div><div class="d">${c}</div></div>`).join('')}</div>
   <div class="grid2" style="margin-bottom:14px">
-    <section class="card"><h2>総合トップ10<span class="sub">週スコア（1位=100）</span></h2><ul class="tl">${top.map(it=>li(it)).join('')}</ul></section>
+    <section class="card"><h2>総合トップ10<span class="sub">週スコア（1位=100）</span></h2><ul class="tl">${top.map(it=>li(it)).join('')||'<div class="empty">データがありません</div>'}</ul></section>
     <div style="display:flex;flex-direction:column;gap:14px;min-width:0">
       <section class="card" style="margin:0"><h2>勢いのあるワード<span class="sub">前週からの伸びが大きい順</span></h2><ul class="tl">${rising.map((it,i)=>li(it,{rank:i+1})).join('')||'<div class="empty">なし</div>'}</ul></section>
       <section class="card" style="margin:0"><h2>ジャンル別の話題量<span class="sub">スコア合計・前週比</span></h2>
-        <div class="hbars">${sortedGs.map(x=>{
-          const pv=gsPrev?gsPrev.find(y=>y.g.id===x.g.id).vol:0;
-          const d=pv?Math.round((x.vol-pv)/pv*100):null;
-          return `<div class="hbar" data-tip="${x.g.name}：${x.n}件・スコア計${x.vol}${d==null?'':`（前週比 ${d>0?'+':''}${d}%）`}"><span class="nm"><span class="gdot" style="background:${gColor(x.g.id)}"></span>${x.g.name}</span><span class="track"><span class="fill" style="display:block;width:${x.vol/maxVol*100}%;background:${gColor(x.g.id)}"></span></span><span class="val num"><b>${x.vol}</b> ${d==null?'':`<span class="${d>=5?'delta up':d<=-5?'delta down':'delta flat'}" style="width:auto">${d>0?'+':''}${d}%</span>`}</span></div>`;
+        <div class="hbars">${[...gs].sort((a,b)=>b.vol-a.vol).map(x=>{
+          const pv=pw?.genres?.[x.g.id]?.vol||0;
+          const dd=pv?Math.round((x.vol-pv)/pv*100):null;
+          return `<div class="hbar" data-tip="${x.g.name}：${x.n}件・スコア計${x.vol}${dd==null?'':`（前週比 ${dd>0?'+':''}${dd}%）`}"><span class="nm"><span class="gdot" style="background:${gColor(x.g.id)}"></span>${x.g.name}</span><span class="track"><span class="fill" style="display:block;width:${x.vol/maxVol*100}%;background:${gColor(x.g.id)}"></span></span><span class="val num"><b>${x.vol}</b> ${dd==null?'':`<span class="${dd>=5?'delta up':dd<=-5?'delta down':'delta flat'}" style="width:auto">${dd>0?'+':''}${dd}%</span>`}</span></div>`;
         }).join('')}</div>
       </section>
     </div>
@@ -473,36 +390,40 @@ function viewSummary(){
   </div>`;
 }
 
+/* ---------- ランキング ---------- */
 function filteredRows(){
-  let rows=WD[S.week].filter(r=>
-    (S.genre==='all'||gOf(r)===S.genre)&&
-    (S.source==='all'||r.sources.includes(S.source))&&
+  const q=S.q.toLowerCase();
+  const list=rows().filter(r=>
+    (S.genre==='all'||r.genre===S.genre)&&
+    (S.source==='all'||r.sources[S.source])&&
     (S.status==='all'||(S.status==='long'?r.streak>=3:r.status===S.status))&&
-    (!S.q||r.kw.toLowerCase().includes(S.q.toLowerCase())||r.related.some(x=>x.includes(S.q))));
-  const by={score:(a,b)=>b.score-a.score, delta:(a,b)=>((b.prev?(b.score-b.prev)/b.prev:9)-(a.prev?(a.score-a.prev)/a.prev:9)), streak:(a,b)=>b.streak-a.streak||b.score-a.score};
-  return rows.sort(by[S.sort]);
+    (!q||r.keyword.toLowerCase().includes(q)||(r.desc||'').toLowerCase().includes(q)||r.news.some(n=>n.title.toLowerCase().includes(q))));
+  const rel=r=>r.prev_score?(r.score-r.prev_score)/r.prev_score:9;
+  const by={score:(a,b)=>b.score-a.score, delta:(a,b)=>rel(b)-rel(a)||b.score-a.score, streak:(a,b)=>b.streak-a.streak||b.score-a.score};
+  return list.sort(by[S.sort]);
 }
 function viewRanking(){
-  const gs=genreStats(S.week);
-  return `
-  <div class="chips">${[{g:{id:'all',name:'すべて'},n:WD[S.week].length},...gs.filter(x=>x.n)].map(x=>`<button class="chip" data-genre="${x.g.id}" aria-pressed="${S.genre===x.g.id}">${x.g.id!=='all'?`<span class="gdot" style="background:${gColor(x.g.id)}"></span>`:''}${x.g.name}<span class="num" style="opacity:.6">${x.n}</span></button>`).join('')}</div>
+  const gs=genreStats(rows());
+  return `${weekNotice()}
+  <div class="chips">${[{g:{id:'all',name:'すべて'},n:rows().length},...gs.filter(x=>x.n)].map(x=>`<button class="chip" data-genre="${x.g.id}" aria-pressed="${S.genre===x.g.id}">${x.g.id!=='all'?`<span class="gdot" style="background:${gColor(x.g.id)}"></span>`:''}${x.g.name}<span class="num" style="opacity:.6">${x.n}</span></button>`).join('')}</div>
   <div class="filters">
-    <input type="search" id="q" placeholder="キーワード・関連ワードで検索" value="${esc(S.q)}">
-    <select id="fSource"><option value="all">ソース：すべて</option>${SOURCES.filter(s=>s.on).map(s=>`<option value="${s.id}" ${S.source===s.id?'selected':''}>${s.name}</option>`).join('')}</select>
+    <input type="search" id="q" placeholder="キーワード・説明・ニュース見出しで検索" value="${esc(S.q)}">
+    <select id="fSource"><option value="all">ソース：すべて</option>${Object.entries(SOURCES).map(([id,s])=>`<option value="${id}" ${S.source===id?'selected':''}>${s.name}</option>`).join('')}</select>
     <select id="fStatus">${[['all','状態：すべて'],['new','新規'],['rising','急上昇'],['steady','継続'],['falling','下降'],['long','長期（3週以上）']].map(([v,l])=>`<option value="${v}" ${S.status===v?'selected':''}>${l}</option>`).join('')}</select>
   </div>
   <section class="card" style="padding:8px 8px 4px"><div id="rtable"></div></section>`;
 }
 function renderTable(){
-  const rows=filteredRows();
+  const list=filteredRows();
   const arrow=k=>S.sort===k?' ▾':'';
-  $('#rtable').innerHTML=`<div class="count-line" style="padding:4px 8px 0">${rows.length}件</div>`+(rows.length?`<table class="rtable"><thead><tr>
+  $('#rtable').innerHTML=`<div class="count-line" style="padding:4px 8px 0">${list.length}件</div>`+(list.length?`<table class="rtable"><thead><tr>
     <th class="r">#</th><th>キーワード</th><th class="hide-sm">ジャンル</th><th class="hide-sm">ソース</th><th class="hide-sm">7日間</th>
     <th class="r sortable" data-sort="score">スコア${arrow('score')}</th><th class="r sortable" data-sort="delta">前週比${arrow('delta')}</th><th class="r sortable hide-sm" data-sort="streak">継続${arrow('streak')}</th></tr></thead><tbody>
-    ${rows.map(it=>`<tr class="row" data-id="${it.id}">
+    ${list.map(it=>`<tr class="row" data-id="${it.id}">
       <td class="r num" style="color:var(--text-2);font-weight:700">${it.rank}</td>
-      <td><div style="font-weight:600;display:flex;align-items:center;gap:6px"><span class="gdot" style="background:${gColor(gOf(it))}" title="${GMAP[gOf(it)].name}"></span>${esc(it.kw)}</div><div style="display:flex;gap:6px;margin-top:2px;align-items:center">${badge(it)}</div></td>
-      <td class="hide-sm">${gtag(gOf(it))}</td>
+      <td><div style="font-weight:600;display:flex;align-items:center;gap:6px"><span class="gdot" style="background:${gColor(it.genre)}" title="${gName(it.genre)}"></span>${esc(it.keyword)}</div>
+        <div style="display:flex;gap:6px;margin-top:2px;align-items:center;min-width:0">${badge(it)}<span style="font-size:11.5px;color:var(--text-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:260px">${esc(it.desc||it.news[0]?.title||'')}</span></div></td>
+      <td class="hide-sm">${gtag(it.genre)}</td>
       <td class="hide-sm">${srcBadges(it)}</td>
       <td class="hide-sm">${spark(it.daily)}</td>
       <td class="r num" style="font-weight:700">${it.score}</td>
@@ -511,79 +432,102 @@ function renderTable(){
   </tbody></table>`:'<div class="empty">条件に合うトレンドはありません</div>');
 }
 
+/* ---------- ジャンル推移 ---------- */
 function viewGenres(){
-  const gs=WEEKS.map((_,i)=>genreStats(i));
-  const all=gs.flat().map(x=>x.vol), mx=Math.max(...all,1);
+  const ws=INDEX.weeks.slice(Math.max(0,S.wi-7),S.wi+1);
+  const off=Math.max(0,S.wi-7);
+  const mx=Math.max(1,...ws.flatMap(w=>GENRES.map(g=>w.genres?.[g.id]?.vol||0)));
   const step=v=>v<=0?0:Math.min(6,1+Math.floor(v/mx*6));
-  const cols=`110px repeat(${WEEKS.length},minmax(30px,1fr))`;
-  const long=WD[S.week].filter(r=>r.streak>=3).sort((a,b)=>b.streak-a.streak||b.score-a.score);
+  const cols=`110px repeat(${ws.length},minmax(30px,1fr))`;
+  const long=rows().filter(r=>r.streak>=3).sort((a,b)=>b.streak-a.streak||b.score-a.score);
   return `
   <section class="card"><h2>ジャンル × 週の話題量<span class="sub">スコア合計（濃いほど多い）</span></h2>
-    <div style="overflow-x:auto"><div class="heat" style="grid-template-columns:${cols};min-width:420px">
-      <div></div>${WEEKS.map((w,i)=>`<div class="hh ${i===S.week?'cur':''}">W${w.no}<br>${fmtD(w.start)}</div>`).join('')}
-      ${GENRES.map(g=>`<div class="hl"><span class="gdot" style="background:${gColor(g.id)}"></span>${g.name}</div>${WEEKS.map((w,i)=>{
-        const x=gs[i].find(y=>y.g.id===g.id), st=step(x.vol);
-        return `<div class="hc ${i===S.week?'cur':''}" style="background:var(--seq-${st});color:${st>=4?'var(--seq-ink-hi)':'var(--seq-ink-lo)'}" data-tip="${g.name}・第${w.no}週：${x.n}件／スコア計${x.vol}" data-week="${i}">${x.vol||''}</div>`;
+    <div style="overflow-x:auto"><div class="heat" style="grid-template-columns:${cols};min-width:${110+ws.length*40}px">
+      <div></div>${ws.map((w,j)=>`<div class="hh ${off+j===S.wi?'cur':''}">W${wkNo(w.week)}<br>${fmtD(pd(w.range[0]))}${w.sources_present.includes('google')?'':'<span title="Wikipediaのみ">*</span>'}</div>`).join('')}
+      ${GENRES.map(g=>`<div class="hl"><span class="gdot" style="background:${gColor(g.id)}"></span>${g.name}</div>${ws.map((w,j)=>{
+        const x=w.genres?.[g.id]||{n:0,vol:0}, st=step(x.vol);
+        return `<div class="hc ${off+j===S.wi?'cur':''}" style="background:var(--seq-${st});color:${st>=4?'var(--seq-ink-hi)':'var(--seq-ink-lo)'}" data-tip="${g.name}・第${wkNo(w.week)}週：${x.n}件／スコア計${x.vol}" data-week="${off+j}">${x.vol||''}</div>`;
       }).join('')}`).join('')}
     </div></div>
-    <div class="legend-seq">少ない ${[0,1,2,3,4,5,6].map(i=>`<span class="sw" style="background:var(--seq-${i})"></span>`).join('')} 多い　<span style="margin-left:8px">セルを押すとその週へ移動</span></div>
+    <div class="legend-seq">少ない ${[0,1,2,3,4,5,6].map(i=>`<span class="sw" style="background:var(--seq-${i})"></span>`).join('')} 多い　<span style="margin-left:8px">セルを押すとその週へ移動。* は Wikipedia のみの週</span></div>
   </section>
-  <section class="card"><h2>長期トレンド<span class="sub">第${WEEKS[S.week].no}週時点で3週以上続いている言葉</span></h2>
-    ${long.length?`<table class="rtable"><thead><tr><th>キーワード</th><th class="hide-sm">ジャンル</th><th>過去8週</th><th class="r">継続</th></tr></thead><tbody>${long.map(it=>`<tr class="row" data-id="${it.id}"><td style="font-weight:600">${esc(it.kw)}</td><td class="hide-sm">${gtag(gOf(it))}</td><td>${spark(it.hist.map(v=>v),110,24)}</td><td class="r num">${it.streak}週</td></tr>`).join('')}</tbody></table>`:'<div class="empty">この週の長期トレンドはありません</div>'}
+  <section class="card"><h2>長期トレンド<span class="sub">第${wkNo(INDEX.weeks[S.wi].week)}週時点で3週以上続いている言葉</span></h2>
+    ${long.length?`<table class="rtable"><thead><tr><th>キーワード</th><th class="hide-sm">ジャンル</th><th>過去8週</th><th class="r">継続</th></tr></thead><tbody>${long.map(it=>`<tr class="row" data-id="${it.id}"><td style="font-weight:600">${esc(it.keyword)}</td><td class="hide-sm">${gtag(it.genre)}</td><td>${spark(it.history,110,24)}</td><td class="r num">${it.streak}週</td></tr>`).join('')}</tbody></table>`:'<div class="empty">この週の長期トレンドはありません（集計を始めて3週たつと出てきます）</div>'}
   </section>`;
 }
 
+/* ---------- 話題の記事 ---------- */
+function viewArticles(){
+  const a=curWeek().articles||{};
+  const gs=GENRES.filter(g=>a[g.id]?.length);
+  if(!gs.length) return `${weekNotice()}<div class="card"><div class="empty">この週のはてなブックマークの記事はありません</div></div>`;
+  return `${weekNotice()}<div class="art-grid">${gs.map(g=>`<section class="card"><h2><span class="gdot" style="background:${gColor(g.id)}"></span>${g.name}<span class="sub">はてブ数順</span></h2>
+    <ul class="news">${a[g.id].map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><div class="s"><span class="cnt-b">${x.count} users</span>　${esc(x.cat)}・${fmtD(pd(x.date))}</div></li>`).join('')}</ul></section>`).join('')}</div>`;
+}
+
+/* ---------- 収集状況 ---------- */
 function viewSettings(){
-  const reqs=8*30;
+  const src=INDEX.sources||{};
   return `
-  <section class="card"><h2>収集ソース<span class="sp"></span><span class="sub">最終実行 2026-12-01 12:00</span></h2>
-    ${SOURCES.map(s=>`<div class="srow">
-      <span class="src" style="width:28px;height:24px">${s.short}</span>
-      <div><div class="nm">${s.name}</div>
-        <div class="meta">${esc(s.how)}・${s.every}・${s.cost}</div>
-        <div class="meta">${!s.on?'<span style="color:var(--text-3)">停止中（Phase 2 で有効化）</span>':s.ok?`<span class="st-ok">✓ 正常</span>　最終取得 ${s.last}・${s.n}件`:`<span class="st-ng">⚠ エラー</span>　${esc(s.err)}（前回成功 ${s.last}）`}</div></div>
-      <label class="toggle" title="ON/OFF（モックでは保存されません）"><input type="checkbox" ${s.on?'checked':''} data-src="${s.id}"><span></span></label>
-    </div>`).join('')}
+  <section class="card"><h2>収集ソース<span class="sp"></span><span class="sub">最終更新 ${fmtTime(INDEX.updated_at)}</span></h2>
+    ${Object.entries(SOURCES).map(([id,s])=>{ const st=src[id]||{};
+      const state=!st.at&&!st.tried_at?'<span style="color:var(--text-3)">まだ取得していません</span>'
+        :st.ok?`<span class="st-ok">✓ 正常</span>　最終取得 ${fmtTime(st.at)}・${st.n??0}${id==='wiki'?'日分':'件'}${st.warning?`<br><span class="st-ng">一部失敗：${esc(st.warning)}</span>`:''}`
+        :`<span class="st-ng">⚠ エラー${st.fail_streak>=3?`（${st.fail_streak}回連続）`:''}</span>　${esc(st.error)}<br>前回成功 ${fmtTime(st.at)}`;
+      return `<div class="srow"><span class="src" style="width:28px;height:24px">${s.short}</span>
+      <div><div class="nm">${s.name}</div><div class="meta">${esc(s.how)}・${s.every}・無料</div><div class="meta">${state}</div></div><span></span></div>`;}).join('')}
   </section>
   <div class="grid2" style="margin-bottom:14px">
-    <section class="card"><h2>実行スケジュール</h2>
+    <section class="card"><h2>しくみ</h2>
       <dl class="kv">
-        <dt>収集</dt><dd>3時間ごと（0・3・6・9・12・15・18・21時）</dd>
-        <dt>週次確定</dt><dd>毎週月曜 6:00（前週分）</dd>
+        <dt>収集</dt><dd>3時間ごと（GitHub Actions）</dd>
+        <dt>週の区切り</dt><dd>月曜〜日曜（日本時間）</dd>
+        <dt>確定</dt><dd>翌週の火曜 0:00</dd>
+        <dt>スコア</dt><dd>検索数・閲覧数を対数で点数化して日ごとに合計。その週の1位を100とする</dd>
         <dt>保存</dt><dd>週次集計は無期限／生データは12週</dd>
-        <dt>実行環境</dt><dd>GitHub Actions → JSONをコミット → GitHub Pages</dd>
       </dl>
     </section>
-    <section class="card"><h2>月額費用の目安</h2>
-      <dl class="kv">
-        <dt>X API</dt><dd class="num">$0.010 × ${reqs}回 ≒ <b>$${(reqs*0.01).toFixed(1)}</b></dd>
-        <dt>Google・はてブ</dt><dd>無料（RSS）</dd>
-        <dt>YouTube</dt><dd>無料（1日1万ユニット内）</dd>
-        <dt>LLM分類</dt><dd>Phase 2（月数十〜数百円）</dd>
-      </dl>
+    <section class="card"><h2>ジャンルの決め方</h2>
+      <ol style="margin:0;padding-left:20px;font-size:13px;line-height:1.7">
+        <li>genres.json の <code>overrides</code>（手動指定）</li>
+        <li>Wikipedia の説明文・カテゴリ（例：「日本のプロ野球選手」→スポーツ）</li>
+        <li>関連ニュースの見出しと URL</li>
+        <li>下の辞書</li>
+      </ol>
+      <p style="font-size:12.5px;color:var(--text-2);margin:8px 0 0">間違いはトレンド詳細の「ジャンルを修正」から直せます。</p>
     </section>
   </div>
-  <section class="card"><h2>ジャンル辞書<span class="sub">キーワードに含まれていればそのジャンルに分類（genres.json）</span></h2>
-    ${[['ent','テレビ,ドラマ,映画,M-1,紅白,芸人,特番,金曜ロードショー'],['anime','アニメ,声優,劇場版,ジャンプ,原作,2期'],['game','ゲーム,アプデ,ガチャ,メンテ,RPG,Switch,Steam'],['sports','リーグ,杯,場所,駅伝,ドラフト,日本シリーズ,W杯'],['music','新曲,MV,ツアー,アルバム,チャート,ライブ'],['life','セール,コフレ,スイーツ,福袋,イルミネーション,レシピ'],['tech','AI,スマホ,障害,OS,アップデート,還元'],['news','雪,地震,台風,国会,インフル,年末調整,ボーナス']].map(([g,ws])=>`
-      <div style="display:grid;grid-template-columns:120px 1fr;gap:8px;padding:6px 0;border-top:1px solid var(--border)">${gtag(g)}<div class="dict">${ws.split(',').map(w=>`<span class="w">${esc(w)}</span>`).join('')}</div></div>`).join('')}
-    <p style="font-size:12.5px;color:var(--text-2);margin:10px 0 0">辞書で決まらない言葉は「その他」になります。トレンド詳細の「ジャンルを修正」で直すと、次回以降もその分類を使います（Phase 2 で GitHub 同期）。</p>
+  <section class="card"><h2>ジャンル辞書<span class="sub">genres.json の rules</span></h2>
+    ${GCONF?GENRES.filter(g=>GCONF.rules?.[g.id]?.length).map(g=>`
+      <div style="display:grid;grid-template-columns:120px 1fr;gap:8px;padding:6px 0;border-top:1px solid var(--border)">${gtag(g.id)}<div class="dict">${GCONF.rules[g.id].map(w=>`<span class="w">${esc(w.replace(/\\b/g,''))}</span>`).join('')}</div></div>`).join('')
+      +(Object.keys(GCONF.overrides||{}).length?`<h3 style="font-size:13px;margin:12px 0 4px">手動指定</h3><div class="dict">${Object.entries(GCONF.overrides).map(([k,v])=>`<span class="w">${esc(k)} → ${gName(v)}</span>`).join('')}</div>`:'')
+      :'<div class="empty">読み込み中…</div>'}
   </section>`;
 }
 
+/* ---------- 描画 ---------- */
 function render(){
   renderHeader();
+  if(!INDEX) return;
   const m=$('#main');
-  m.innerHTML = S.tab==='summary'?viewSummary(): S.tab==='ranking'?viewRanking(): S.tab==='genres'?viewGenres(): viewSettings();
+  if(!INDEX.weeks.length){ m.innerHTML='<div class="card"><div class="empty">まだ集計データがありません。GitHub Actions の初回実行をお待ちください。</div></div>'; return; }
+  if(!curWeek()){ m.innerHTML='<div class="loading">読み込み中…</div>'; return; }
+  m.innerHTML = S.tab==='summary'?viewSummary(): S.tab==='ranking'?viewRanking(): S.tab==='genres'?viewGenres(): S.tab==='articles'?viewArticles(): viewSettings();
   if(S.tab==='ranking') renderTable();
   try{ localStorage.setItem('trends.tab',S.tab); }catch(e){}
 }
+async function gotoWeek(i){
+  S.wi=i; renderHeader();
+  try{ await loadWeek(i); }catch(e){ $('#main').innerHTML=`<div class="card"><div class="empty">読み込みに失敗しました：${esc(e.message)}</div></div>`; return; }
+  if(S.wi===i) render();
+}
 
-/* ---------- 詳細モーダル ---------- */
+/* ---------- 詳細 ---------- */
 function barChart(vals,labels,tipFn,hl){
-  const W=560,H=150,pl=28,pb=22,pt=8,n=vals.length,bw=(W-pl)/n, mx=100;
+  const W=560,H=150,pl=28,pb=22,pt=8,n=vals.length,bw=(W-pl)/n, mx=Math.max(100,...vals);
   const y=v=>pt+(H-pt-pb)*(1-v/mx);
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`;
-  [0,50,100].forEach(v=>{s+=`<line class="grid" x1="${pl}" x2="${W}" y1="${y(v)}" y2="${y(v)}"/><text class="ax" x="${pl-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`});
+  [0,mx/2,mx].forEach(v=>{s+=`<line class="grid" x1="${pl}" x2="${W}" y1="${y(v)}" y2="${y(v)}"/><text class="ax" x="${pl-6}" y="${y(v)+4}" text-anchor="end">${Math.round(v)}</text>`});
   vals.forEach((v,i)=>{
     const x=pl+i*bw+bw*0.18, w=bw*0.64, top=y(v), h=Math.max(0,y(0)-top);
     const r=Math.min(4,w/2,h);
@@ -594,45 +538,50 @@ function barChart(vals,labels,tipFn,hl){
   return s+'</svg>';
 }
 function openDetail(id){
-  const it=WD[S.week].find(r=>r.id===id)||ITEMS.find(r=>r.id===id);
-  if(!it) return;
-  const w=WEEKS[S.week];
-  const dl=[...Array(7)].map((_,d)=>{const x=new Date(w.start);x.setDate(x.getDate()+d);return `${fmtD(x)}(${DOW[d]})`});
-  const g=gOf(it);
+  const it=rows().find(r=>r.id===id); if(!it) return;
+  const w=INDEX.weeks[S.wi], s=pd(w.range[0]);
+  const dl=[...Array(7)].map((_,d)=>{const x=new Date(s);x.setDate(x.getDate()+d);return `${fmtD(x)}(${DOW[d]})`});
+  const hw=[...Array(it.history.length)].map((_,k)=>{const x=new Date(s);x.setDate(x.getDate()-7*(it.history.length-1-k));return x});
+  const peak=it.daily.indexOf(Math.max(...it.daily));
   $('#modal').innerHTML=`
-    <div class="mh"><h2>${esc(it.kw)}</h2><button class="icon-btn" data-close aria-label="閉じる">✕</button></div>
-    <div class="meta">${gtag(g)}${badge(it)}<span class="num">第${w.no}週 ${it.rank}位・スコア ${it.score}</span>${deltaHtml(it)}</div>
-    <div class="why">${esc(it.why)}<div class="by">要約：LLMによる自動生成（Phase 2）</div></div>
-    <h3>日別の盛り上がり（第${w.no}週・週内最大=100）</h3>
-    <div class="chart">${barChart(it.daily,dl.map(s=>s.replace(/\(.\)/,'')),(i,v)=>`${dl[i]}：${v}`,it.daily.indexOf(100))}</div>
-    <h3>週ごとの推移（過去8週・各週1位=100）</h3>
-    <div class="chart">${barChart(it.hist,WEEKS.map(x=>'W'+x.no),(i,v)=>`第${WEEKS[i].no}週（${fmtD(WEEKS[i].start)}〜）：${v||'圏外'}`,S.week)}</div>
+    <div class="mh"><h2>${esc(it.keyword)}</h2><button class="icon-btn" data-close aria-label="閉じる">✕</button></div>
+    <div class="meta">${gtag(it.genre)}${badge(it)}<span class="num">第${wkNo(w.week)}週 ${it.rank}位・スコア ${it.score}</span>${deltaHtml(it)}</div>
+    ${it.desc?`<div class="why">${esc(it.desc)}<div class="by">Wikipedia の説明${it.wiki?`（<a href="https://ja.wikipedia.org/wiki/${encodeURIComponent(it.wiki)}" target="_blank" rel="noopener">${esc(it.wiki)}</a>）`:''}</div></div>`:''}
+    ${it.news.length?`<h3>関連ニュース（Googleトレンド）</h3><ul class="news">${it.news.map(n=>`<li><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a><div class="s">${esc(n.source)}</div></li>`).join('')}</ul>`:''}
+    <h3>日別の盛り上がり（週内最大=100）</h3>
+    <div class="chart">${barChart(it.daily,dl.map(x=>x.replace(/\(.\)/,'')),(i,v)=>`${dl[i]}：${v}`,peak)}</div>
+    <h3>週ごとの推移（過去${it.history.length}週・各週1位=100）</h3>
+    <div class="chart">${barChart(it.history,hw.map(x=>fmtD(x)+'〜'),(k,v)=>`${fmtD(hw[k])}〜の週：${v||'圏外'}`,it.history.length-1)}</div>
     <h3>どこで話題か</h3>
-    <div class="minis">${it.sources.map(s=>`<div><span>${SMAP[s].name}</span><b class="num">最高 ${it.best[s]}位</b></div>`).join('')}<div><span>継続週数</span><b class="num">${it.streak}週</b></div><div><span>前週スコア</span><b class="num">${it.prev||'圏外'}</b></div></div>
-    <h3>関連ワード</h3>
-    <div class="rel">${it.related.map(r=>`<span>${esc(r)}</span>`).join('')}</div>
+    <div class="minis">${Object.keys(SOURCES).filter(x=>it.sources[x]).map(x=>`<div><span>${SOURCES[x].name}</span><b class="num">${x==='google'?`検索 ${esc(it.best.google)}`:x==='wiki'?`最高 ${it.best.wiki}位`:`${it.sources.hatena}件`}</b></div>`).join('')}<div><span>継続週数</span><b class="num">${it.streak}週</b></div><div><span>前週スコア</span><b class="num">${it.prev_score||'圏外'}</b></div></div>
+    ${it.articles.length?`<h3>はてブの関連記事</h3><ul class="news">${it.articles.map(a=>`<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a><div class="s"><span class="cnt-b">${a.count} users</span></div></li>`).join('')}</ul>`:''}
     <h3>ジャンルを修正</h3>
-    <div class="fix"><select id="fixGenre">${GENRES.map(x=>`<option value="${x.id}" ${x.id===g?'selected':''}>${x.name}</option>`).join('')}</select><span style="color:var(--text-2);font-size:12px">${S.overrides[it.id]?'手動で修正済み':'自動分類（辞書）'}</span></div>
+    <div class="fix"><select id="fixGenre">${GENRES.map(x=>`<option value="${x.id}" ${x.id===it.genre?'selected':''}>${x.name}</option>`).join('')}</select><span style="color:var(--text-2);font-size:12px">判定：${GENRE_BY[it.genre_by]||esc(it.genre_by.split('+').map(b=>GENRE_BY[b]||b).join('＋'))}</span></div>
+    <div id="fixOut"></div>
     <div class="links">
-      <a href="https://x.com/search?q=${encodeURIComponent(it.kw)}" target="_blank" rel="noopener">X で検索 ↗</a>
-      <a href="https://www.google.com/search?q=${encodeURIComponent(it.kw)}" target="_blank" rel="noopener">Google で検索 ↗</a>
-      <a href="https://trends.google.co.jp/trends/explore?geo=JP&q=${encodeURIComponent(it.kw)}" target="_blank" rel="noopener">Googleトレンド ↗</a>
+      <a href="https://x.com/search?q=${encodeURIComponent(it.keyword)}" target="_blank" rel="noopener">X で検索 ↗</a>
+      <a href="https://www.google.com/search?q=${encodeURIComponent(it.keyword)}" target="_blank" rel="noopener">Google で検索 ↗</a>
+      <a href="https://trends.google.co.jp/trends/explore?geo=JP&date=today%203-m&q=${encodeURIComponent(it.keyword)}" target="_blank" rel="noopener">Googleトレンド ↗</a>
     </div>`;
   $('#modalBg').classList.add('open'); hideTip();
-  $('#fixGenre').onchange=e=>{ S.overrides[it.id]=e.target.value; toast(`「${it.kw}」を ${GMAP[e.target.value].name} に変更しました（モック：保存されません）`); render(); openDetail(id); };
+  $('#fixGenre').onchange=e=>{
+    const g=e.target.value, line=`"${it.keyword}": "${g}"`;
+    $('#fixOut').innerHTML=`<p style="font-size:12.5px;color:var(--text-2);margin:8px 0 0">genres.json の <code>overrides</code> に次の1行を追加すると、次回の集計から${gName(g)}になります。</p><div class="snip">${esc(line)}</div><div class="links" style="margin-top:8px"><a href="#" id="copyFix">コピー</a><a href="${REPO_EDIT}" target="_blank" rel="noopener">GitHub で genres.json を編集 ↗</a></div>`;
+    $('#copyFix').onclick=ev=>{ev.preventDefault(); navigator.clipboard?.writeText(line).then(()=>toast('コピーしました'),()=>toast('コピーできませんでした'));};
+  };
 }
 function closeDetail(){ $('#modalBg').classList.remove('open'); hideTip(); }
 
 /* ---------- レポート ---------- */
 function reportMd(){
-  const w=WEEKS[S.week], rows=WD[S.week];
-  let s=`# 週間トレンド 2026年第${w.no}週（${fmtD(w.start)}〜${fmtD(w.end)}）\n\n## 総合トップ10\n`;
-  rows.slice(0,10).forEach(r=>{ s+=`${r.rank}. ${r.kw}（${GMAP[gOf(r)].name}・${r.score}・${STATUS[r.status]}）\n`; });
-  s+=`\n## ジャンル別トップ3\n`;
-  genreStats(S.week).filter(x=>x.n).forEach(x=>{ s+=`- **${x.g.name}**：${x.items.slice(0,3).map(r=>r.kw).join('、')}\n`; });
-  const nw=rows.filter(r=>r.status==='new').slice(0,5);
-  if(nw.length) s+=`\n## 今週の新顔\n${nw.map(r=>`- ${r.kw}：${r.why.replace('（サンプル）','')}`).join('\n')}\n`;
-  return s;
+  const w=INDEX.weeks[S.wi], s=pd(w.range[0]), e=pd(w.range[1]), items=rows();
+  let t=`# 週間トレンド ${s.getFullYear()}年第${wkNo(w.week)}週（${fmtD(s)}〜${fmtD(e)}）${w.finalized?'':'【速報】'}\n\n## 総合トップ10\n`;
+  items.slice(0,10).forEach(r=>{ t+=`${r.rank}. ${r.keyword}（${gName(r.genre)}・${r.score}・${STATUS[r.status]}）${r.desc?` … ${r.desc}`:''}\n`; });
+  t+=`\n## ジャンル別トップ3\n`;
+  genreStats(items).filter(x=>x.n).forEach(x=>{ t+=`- **${x.g.name}**：${x.items.slice(0,3).map(r=>r.keyword).join('、')}\n`; });
+  const nw=items.filter(r=>r.status==='new').slice(0,5);
+  if(nw.length) t+=`\n## 今週の新顔\n${nw.map(r=>`- ${r.keyword}${r.news[0]?`：${r.news[0].title}`:r.desc?`：${r.desc}`:''}`).join('\n')}\n`;
+  return t;
 }
 
 /* ---------- 共通UI ---------- */
@@ -645,22 +594,23 @@ let toastT; function toast(m){ const t=$('#toast'); t.textContent=m; t.style.opa
 document.addEventListener('click',e=>{
   const tab=e.target.closest('.tab'); if(tab){ S.tab=tab.dataset.tab; render(); scrollTo(0,0); return; }
   if(e.target.closest('[data-close]')||e.target.id==='modalBg'){ closeDetail(); return; }
+  if(e.target.closest('#modal')) return;
   const gg=e.target.closest('[data-goto-genre]'); if(gg){ S.genre=gg.dataset.gotoGenre; S.tab='ranking'; render(); scrollTo(0,0); return; }
   const chip=e.target.closest('[data-genre]'); if(chip){ S.genre=chip.dataset.genre; render(); return; }
   const th=e.target.closest('[data-sort]'); if(th){ S.sort=th.dataset.sort; renderTable(); return; }
-  const hc=e.target.closest('.hc[data-week]'); if(hc){ S.week=+hc.dataset.week; render(); return; }
-  const row=e.target.closest('[data-id]'); if(row&&!e.target.closest('#modal')){ openDetail(row.dataset.id); return; }
+  const hc=e.target.closest('.hc[data-week]'); if(hc){ gotoWeek(+hc.dataset.week); return; }
+  const row=e.target.closest('[data-id]'); if(row){ openDetail(row.dataset.id); return; }
 });
 document.addEventListener('input',e=>{ if(e.target.id==='q'){ S.q=e.target.value; renderTable(); } });
 document.addEventListener('change',e=>{
   if(e.target.id==='fSource'){ S.source=e.target.value; renderTable(); }
   if(e.target.id==='fStatus'){ S.status=e.target.value; renderTable(); }
-  if(e.target.dataset.src){ toast('モックのため設定は保存されません'); }
 });
 document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeDetail(); });
-$('#prevWeek').onclick=()=>{ if(S.week>0){S.week--;render();} };
-$('#nextWeek').onclick=()=>{ if(S.week<CUR){S.week++;render();} };
+$('#prevWeek').onclick=()=>{ if(S.wi>0) gotoWeek(S.wi-1); };
+$('#nextWeek').onclick=()=>{ if(INDEX&&S.wi<INDEX.weeks.length-1) gotoWeek(S.wi+1); };
 $('#btnReport').onclick=async()=>{
+  if(!curWeek()) return;
   const md=reportMd();
   try{ await navigator.clipboard.writeText(md); toast('週次レポート（Markdown）をコピーしました'); }
   catch(err){ $('#modal').innerHTML=`<div class="mh"><h2>週次レポート</h2><button class="icon-btn" data-close>✕</button></div><textarea style="width:100%;height:50vh;font:13px/1.5 monospace;background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:10px">${esc(md)}</textarea>`; $('#modalBg').classList.add('open'); }
@@ -672,7 +622,26 @@ $('#btnTheme').onclick=()=>{
 };
 try{ const th=localStorage.getItem('trends.theme'); if(th) document.documentElement.dataset.theme=th; }catch(e){}
 
-render();
+/* ---------- 起動・更新 ---------- */
+async function refresh(first){
+  try{
+    const idx=await getJSON('weekly/index.json');
+    const changed=!INDEX||idx.updated_at!==INDEX.updated_at;
+    const keepLatest=!INDEX||S.wi===INDEX.weeks.length-1;
+    INDEX=idx;
+    if(changed){ for(const k in WEEK) delete WEEK[k]; }
+    if(first||changed){
+      const i=keepLatest?INDEX.weeks.length-1:Math.min(S.wi,INDEX.weeks.length-1);
+      if(INDEX.weeks.length) await gotoWeek(i); else render();
+    }
+  }catch(e){
+    if(first) $('#main').innerHTML=`<div class="card"><div class="empty">データを読み込めませんでした：${esc(e.message)}</div></div>`;
+  }
+}
+getJSON('genres.json').then(g=>{GCONF=g; if(S.tab==='settings') render();}).catch(()=>{});
+refresh(true);
+document.addEventListener('visibilitychange',()=>{ if(!document.hidden) refresh(false); });
+setInterval(()=>{ if(!document.hidden) refresh(false); },30*60*1000);
 </script>
 </body>
 </html>

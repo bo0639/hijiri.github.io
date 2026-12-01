@@ -1,0 +1,46 @@
+{
+  "_comment": "ジャンル定義と判定ルール。rules は正規表現。Wikipediaの説明文に一致すると3点、カテゴリ・ニュース見出し・キーワード・はてブのタグに一致すると1点ずつ加算し、最も点の高いジャンルにする。overrides に「キーワード: ジャンルID」を書くとその結果を最優先する",
+  "genres": [
+    {"id": "ent",    "name": "エンタメ"},
+    {"id": "anime",  "name": "アニメ・マンガ"},
+    {"id": "game",   "name": "ゲーム"},
+    {"id": "sports", "name": "スポーツ"},
+    {"id": "music",  "name": "音楽"},
+    {"id": "life",   "name": "ライフ"},
+    {"id": "tech",   "name": "テック"},
+    {"id": "news",   "name": "ニュース・社会"},
+    {"id": "other",  "name": "その他"}
+  ],
+  "rules": {
+    "ent":    ["俳優", "女優", "男優", "タレント", "お笑い", "芸人", "漫才", "コント", "テレビドラマ", "テレビ番組", "ドラマ", "映画", "司会者", "アナウンサー", "ファッションモデル", "芸能", "YouTuber", "特撮", "ミュージカル", "劇団", "バラエティ", "大河", "朝ドラ", "連続テレビ小説", "M-1", "紅白", "金曜ロードショー"],
+    "anime":  ["声優", "アニメ", "漫画", "マンガ", "ライトノベル", "コミック", "少年ジャンプ", "ジャンプ", "劇場版", "原作"],
+    "game":   ["ゲーム", "ゲームソフト", "eスポーツ", "プロゲーマー", "任天堂", "Nintendo", "Switch", "PlayStation", "Steam", "ポケモン", "ガチャ", "アップデート配信", "メンテナンス"],
+    "sports": ["野球", "サッカー", "スケート", "力士", "相撲", "陸上競技", "競走馬", "騎手", "競馬", "プロレス", "ボクシング", "格闘", "ラグビー", "バスケットボール", "バレーボール", "テニス", "ゴルフ", "スポーツ", "オリンピック", "駅伝", "マラソン", "卓球", "競輪", "競艇", "F1", "NPB", "MLB", "Jリーグ", "W杯", "ワールドカップ", "ドラフト", "大谷翔平"],
+    "music":  ["歌手", "ミュージシャン", "バンド", "アイドル", "音楽グループ", "音楽ユニット", "楽曲", "シングル", "アルバム", "作曲家", "編曲家", "ギタリスト", "ラッパー", "歌声合成", "VOCALOID", "ガール・グループ", "ボーイ・バンド", "ボーイズグループ", "ガールズグループ", "ダンスボーカル", "紅白歌合戦出演者", "ライブ", "ツアー", "新曲", "MV"],
+    "life":   ["料理", "食品", "菓子", "スイーツ", "飲料", "レストラン", "ファッション", "ブランド", "化粧品", "コスメ", "祝日", "年中行事", "祭り", "観光", "テーマパーク", "コンビニ", "セール", "福袋", "クリスマス", "イルミネーション", "レシピ", "グルメ", "旅行", "ポイント"],
+    "tech":   ["ソフトウェア", "インターネット", "ウェブサイト", "コンピュータ", "人工知能", "\\bAI\\b", "生成AI", "スマートフォン", "携帯電話", "iPhone", "Android", "半導体", "プログラミング", "アプリ", "SNS", "IT企業", "通信障害", "システム障害", "サイバー", "OpenAI", "Google", "Apple", "Microsoft"],
+    "news":   ["政治家", "議員", "大臣", "首相", "総理", "内閣", "事件", "事故", "災害", "地震", "津波", "台風", "大雨", "大雪", "火山", "噴火", "選挙", "裁判", "判決", "逮捕", "容疑", "気象", "天気", "戦争", "外交", "経済", "株価", "円安", "円高", "日経平均", "列島", "警報", "政府", "国会", "知事"],
+    "other":  []
+  },
+  "url_hints": {
+    "ent":    ["/geinou/", "/entertainment/", "/ent/", "/showbiz/", "natalie\\.mu/owarai", "natalie\\.mu/eiga", "oricon\\.co\\.jp/news", "modelpress", "/drama/"],
+    "anime":  ["/anime/", "/comic/", "natalie\\.mu/comic", "animeanime\\.jp", "anime\\.eiga", "mantan-web"],
+    "game":   ["/game/", "/games/", "4gamer\\.net", "famitsu\\.com", "automaton-media", "gamewith", "game8", "inside-games"],
+    "sports": ["/sports/", "/baseball/", "/soccer/", "/football/", "/sumo/", "/figure/", "/keiba/", "/golf/", "/tennis/", "/rugby/", "/basketball/", "/f1/", "sportiva", "number\\.bunshun", "full-count", "soccerking", "gekisaka", "baseballking", "netkeiba"],
+    "music":  ["/music/", "natalie\\.mu/music", "barks\\.jp", "rockinon", "billboard-japan", "musicman"],
+    "life":   ["/life/", "/gourmet/", "/food/", "/fashion/", "/beauty/", "/lifestyle/", "/travel/"],
+    "tech":   ["/it/", "/tech/", "/technology/", "itmedia", "impress\\.co\\.jp", "gigazine", "gizmodo", "engadget", "ascii\\.jp", "publickey", "zdnet"],
+    "news":   ["/politics/", "/national/", "/society/", "/economy/", "/business/", "/world/", "/international/", "/weather/", "/disaster/", "/domestic/", "/affairs/", "tenki\\.jp", "weathernews"]
+  },
+  "hatena_categories": {
+    "social":        {"name": "世の中",       "genre": "news"},
+    "economics":     {"name": "政治と経済",   "genre": "news"},
+    "life":          {"name": "暮らし",       "genre": "life"},
+    "knowledge":     {"name": "学び",         "genre": "other"},
+    "it":            {"name": "テクノロジー", "genre": "tech"},
+    "fun":           {"name": "おもしろ",     "genre": "other"},
+    "entertainment": {"name": "エンタメ",     "genre": "ent"},
+    "game":          {"name": "アニメとゲーム", "genre": "anime"}
+  },
+  "overrides": {}
+}
