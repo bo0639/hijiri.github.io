@@ -20,7 +20,7 @@ trends/genres.json の辞書から判定する。
 使い方:
   python scripts/update_trends.py                   # 収集して、今週と先週を集計
   python scripts/update_trends.py --backfill-wiki 56  # Wikipediaを過去56日分さかのぼって集計
-  python scripts/update_trends.py --no-fetch          # 収集せずに集計だけやり直す
+  python scripts/update_trends.py --no-fetch          # 収集せずに全週を集計し直す
 
 GitHub Actions（.github/workflows/update_trends.yml）から3時間ごとに実行される。
 取得に失敗したソースは index.json の sources に理由を残し、他のソースは続行する。
@@ -334,6 +334,17 @@ class Classifier:
                           for g in self.ids}
         self.hatena = conf.get("hatena_categories", {})
         self.overrides = {norm(k): v for k, v in conf.get("overrides", {}).items()}
+        ex = conf.get("exclude", [])
+        self.exclude = re.compile("|".join(ex), re.I) if ex else None
+
+    def excluded(self, kw, wiki=None) -> bool:
+        """成人向けなど、ランキングに出さない言葉。"""
+        if not self.exclude:
+            return False
+        texts = [kw]
+        if wiki and not wiki.get("missing"):
+            texts += [wiki.get("desc", "")] + wiki.get("cats", [])
+        return any(self.exclude.search(t or "") for t in texts)
 
     def _hits(self, text, w, score):
         if not text:
@@ -480,11 +491,14 @@ def aggregate(wid: str, sources, classifier: Classifier, cache: dict, offline=Fa
             if a["date"] in didx:
                 e["daily"][didx[a["date"]]] += bonus
 
+    keep = sources.get("keep_items", 150)
     ranked = sorted(entries.values(), key=lambda e: -sum(e["daily"]))
-    ranked = [e for e in ranked if sum(e["daily"]) > 0][:sources.get("keep_items", 150)]
-
-    # ジャンル判定用に Wikipedia を引く（Googleの言葉は記事名として試す）
+    # 除外で減る分を見込んで多めに候補をとり、ジャンル判定用に Wikipedia を引く
+    # （Googleの言葉は記事名として試す）
+    ranked = [e for e in ranked if sum(e["daily"]) > 0][:keep * 2]
     wiki_lookup([e["wiki"] or e["kw"] for e in ranked], cache, offline=offline)
+    ranked = [e for e in ranked
+              if not classifier.excluded(e["kw"], cache.get(e["wiki"] or e["kw"]))][:keep]
 
     # 過去の週次集計（推移・継続週数）
     past = []
@@ -608,7 +622,8 @@ def prune_snapshots(keep_weeks, now):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--backfill-wiki", type=int, default=0, help="Wikipediaを過去N日分さかのぼる")
-    ap.add_argument("--no-fetch", action="store_true", help="収集せずに集計だけやり直す")
+    ap.add_argument("--no-fetch", action="store_true",
+                    help="収集せずに、保存済みの全週を古い順に集計し直す")
     args = ap.parse_args()
 
     sources = load_json(os.path.join(TDIR, "sources.json"), {})
@@ -686,9 +701,13 @@ def main():
                               {"ok": False, "at": stamp, "error": " / ".join(errs)[:300]})
             log(f"wiki: {got} days fetched, errors={errs}")
 
+    if args.no_fetch:
+        touched = {m.group(1) for fn in os.listdir(SNAP_DIR)
+                   if (m := re.match(r"(\d{4}-W\d{2})\.json$", fn))}
     for wid in sorted(touched):
         if os.path.exists(snap_path(wid)):
-            aggregate(wid, sources, classifier, cache, offline=args.no_fetch, now=now)
+            aggregate(wid, sources, classifier, cache, now=now)
+            save_json(CACHE_PATH, cache)  # 途中で止まっても引いた分は残す
     save_json(CACHE_PATH, {k: v for k, v in cache.items()
                            if dt.date.fromisoformat(v["at"]) > today - dt.timedelta(days=120)})
     update_index(status or None, now)
