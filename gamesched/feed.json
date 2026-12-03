@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-01T08:10:51+09:00",
+  "generated_at": "2026-12-03T21:21:05+09:00",
   "items": [
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "第08MS小隊イベント 【 開催期間 】 2026/3/13(金)12:00 〜 2026/4/1(水)11:59",
+      "url": "https://game8.jp/ggene-eternal/684154",
+      "date": "2027-03-13",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "guide",
+      "title": "対決カーニバル",
+      "url": "https://game8.jp/prospi_a/754177",
+      "date": "2027-03-12",
+      "time": "",
+      "source_label": "Game8 イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "guide",
+      "title": "2013・2017・2023侍ジャパンガチャ リアタイピックアップガチャ",
+      "url": "https://game8.jp/prospi_a/754178",
+      "date": "2027-03-12",
+      "time": "",
+      "source_label": "Game8 ガチャスケジュール",
+      "upcoming": false
+    },
     {
       "app": "ggene",
       "kind": "guide",
@@ -284,7 +314,7 @@
     {
       "app": "ggene",
       "kind": "guide",
-      "title": "機動戦士ガンダム外伝 ミッシングリンク 【開催期間】 ~12/23(水)10:59",
+      "title": "機動戦士ガンダム外伝 ミッシングリンク 【開催期間】 ~12/23(水)10:59 ユニット報酬 ペイルライダー(空間戦仕様) キャラ報酬 クロエ",
       "url": "https://gamewith.jp/ggene-eternal/522839",
       "date": "2026-12-23",
       "time": "10:59",
@@ -302,6 +332,16 @@
       "upcoming": false
     },
     {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "Gジェネエターナルの新たなストーリーイベント「機動戦士ガンダム外伝 ミッシングリンク」が、12/23(水)までの期間限定で開催中です。",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2026-12-23",
+      "time": "",
+      "source_label": "GameWith イベントスケジュール",
+      "upcoming": false
+    },
+    {
       "app": "prospi",
       "kind": "guide",
       "title": "俺の球場飯 2023年 12/22 15:00 〜 12/29 14:59",
@@ -314,10 +354,20 @@
     {
       "app": "ggene",
       "kind": "guide",
-      "title": "強敵襲来 【開催期間】 ~12/17(木)11:59",
+      "title": "強敵襲来 【開催期間】 ~12/17(木)11:59 ユニット報酬 デスティニーインパルスR",
       "url": "https://gamewith.jp/ggene-eternal/522839",
       "date": "2026-12-17",
       "time": "11:59",
+      "source_label": "GameWith イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "Gジェネエターナルの強敵襲来が、12/17(木)までの期間限定で開催中です。今回の開催からは、新たに「デスティニーインパルスR」が追加されているので、攻略を進めて最大強化まで進めておきましょう。",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2026-12-17",
+      "time": "",
       "source_label": "GameWith イベントスケジュール",
       "upcoming": false
     },
@@ -402,6 +452,26 @@
       "upcoming": false
     },
     {
+      "app": "monst",
+      "kind": "guide",
+      "title": "次回ニュース日 12/10(木)16:00〜",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-10",
+      "time": "16:00",
+      "source_label": "GameWith モンストニュース速報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "次回のモンストニュースの配信日時は12/10(木)16:00〜モンスト公式YouTubeにて配信が決定しています。",
+      "url": "https://game8.jp/monst/110254",
+      "date": "2026-12-10",
+      "time": "16:00",
+      "source_label": "Game8 モンストニュース速報",
+      "upcoming": false
+    },
+    {
       "app": "ggene",
       "kind": "guide",
       "title": "大規模攻略戦イベントvol.1 【 開催期間 】 2025/12/08(月)12:00 〜 12/24(水)11:59",
@@ -424,41 +494,371 @@
     {
       "app": "monst",
       "kind": "guide",
-      "title": "次回ニュース日 12/3(木)16:00〜",
+      "title": "事前DL 12月4日配信予定！HoYoverse初のスローライフゲーム『プチプラネット』の事前DLが開始！",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
-      "date": "2026-12-03",
-      "time": "16:00",
+      "date": "2026-12-04",
+      "time": "",
       "source_label": "GameWith モンストニュース速報",
       "upcoming": false
     },
     {
       "app": "monst",
       "kind": "guide",
-      "title": "次回のモンストニュースの配信日時は12/3(木)16:00〜モンスト公式YouTubeにて配信が決定しています。",
+      "title": "事前DL 12月4日配信予定！HoYoverse初のスローライフゲーム『プチプラネット』の事前DLが開始！",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
+      "date": "2026-12-04",
+      "time": "",
+      "source_label": "GameWith モンスト特番",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "事前DL 12月4日配信予定！HoYoverse初のスローライフゲーム『プチプラネット』の事前DLが開始！",
+      "url": "https://gamewith.jp/dq-smashgrow/558661",
+      "date": "2026-12-04",
+      "time": "",
+      "source_label": "GameWith スマグロレポート",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "事前DL 12月4日配信予定！HoYoverse初のスローライフゲーム『プチプラネット』の事前DLが開始！",
+      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "date": "2026-12-04",
+      "time": "",
+      "source_label": "GameWith イベント一覧",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "事前DL 12月4日配信予定！HoYoverse初のスローライフゲーム『プチプラネット』の事前DLが開始！",
+      "url": "https://gamewith.jp/ggene-eternal/519980",
+      "date": "2026-12-04",
+      "time": "",
+      "source_label": "GameWith 生放送まとめ",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "事前DL 12月4日配信予定！HoYoverse初のスローライフゲーム『プチプラネット』の事前DLが開始！",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2026-12-04",
+      "time": "",
+      "source_label": "GameWith イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "【新超究極キャラ】無明 登場！ダウンポジションキラーの効果が乗る「ハイエナジーサークル」と「超絶拡大爆破弾」が強力！アクセラレータ状態になるSSはサポート性能抜群！【新キャラ使ってみた｜モンスト公式】",
+      "url": "https://www.youtube.com/watch?v=h7dYnHTdmhg",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "[12/3]超究極「サンタテーゼ」登場！超究極・兵「無明」降臨！「覇者の塔」で「高難度挑戦トリプルミッション」開催！#とにかくみじかくモンストニュース",
+      "url": "https://www.youtube.com/shorts/OUyDq8T6d5Q",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "モンストニュース[12/3]モンストの最新情報をお届けします！【モンスト公式】",
+      "url": "https://www.youtube.com/watch?v=GI3xC9WsfSI",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "超究極・兵クエスト（無明）が12/11より期間限定で出現！",
+      "url": "https://www.monster-strike.com/news/20261203_3.html",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "「曹操」の獣神化・改が12/8に解禁！",
+      "url": "https://www.monster-strike.com/news/20261203_4.html",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "「覇者の塔」「覇者の塔シーズンズ」12/7 12時より期間限定で登場！ミッションクリアで「★6確定ガチャ」も！",
+      "url": "https://www.monster-strike.com/news/20261203_2.html",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "ガチャ「水の遊宴」12/4より開催！10連ガチャ値引き券対象！",
+      "url": "https://www.monster-strike.com/news/20261203_1.html",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "モンストア オンラインくじ 〜ルシファーCollection〜が登場！ グッズ",
+      "url": "https://www.monster-strike.com/entertainment-news/20261203_1.html",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "エンタメ情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "のモンストニュース内容はこちら",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "GameWith モンストニュース速報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "の注目ニュース",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "GameWith モンストニュース速報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "のニュース内容",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "GameWith モンストニュース速報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "モンストニュース速報まとめ【12/3(木)更新】 2",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "GameWith モンストニュース速報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "のモンストニュース内容はこちら",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "GameWith モンスト特番",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "モンストニュース速報まとめ【12/3(木)更新】 2",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "GameWith モンスト特番",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "のモンストニュース最新情報",
       "url": "https://game8.jp/monst/110254",
       "date": "2026-12-03",
-      "time": "16:00",
+      "time": "",
       "source_label": "Game8 モンストニュース速報",
       "upcoming": false
     },
     {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "たけやりへい 開催期間 12/1(火) 11:59 まで 弱点 氷 主な報酬 たけやりへい",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
-      "date": "2026-12-01",
-      "time": "11:59",
-      "source_label": "GameWith イベント一覧",
+      "app": "prospi",
+      "kind": "news",
+      "title": "Ver.23.1.0公開と強制アップデート実施について(12月2日15:00追記)",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9119&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "source_label": "お知らせ",
       "upcoming": false
     },
     {
-      "app": "smagro",
+      "app": "prospi",
       "kind": "guide",
-      "title": "キラーマシン軍 開催期間 12/1(火) 11:59 まで 弱点 氷 雷 主な報酬 キラーマシン軍",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "title": "プロスピヒーローズ 12/02 15:00 〜 12/09 14:59",
+      "url": "https://game8.jp/prospi_a/37363",
+      "date": "2026-12-02",
+      "time": "15:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「SランクOB契約書(第3弾)」を狙え！「超合体プロスピヒーローズ」開催！12月9日(水)14:59まで！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9132&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-02",
+      "time": "14:59",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "【モンストクリスマス2026】リリネーヴェとルルネーヴェがモンストクリスマス2026を引いて生で使ってみた！ゲストにナウ・ピロさんとぼた餅さんも登場！【モンスト公式】",
+      "url": "https://www.youtube.com/watch?v=2hcz6WGSsCM",
+      "date": "2026-12-02",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "ガチャ「オリエンタル・トラベラーズ」12/3より開催！10連ガチャ値引き券対象！",
+      "url": "https://www.monster-strike.com/news/20261202_1.html",
+      "date": "2026-12-02",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "【一括配布完了】「リアルタイム対戦 ダルビッシュジェネレーションカップ 2026シーズン オンライン予選」ランキング報酬配布に関するお知らせ",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9118&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-02",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「2026 OB第3弾」新登場！期間限定で配出中！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9099&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-02",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「2026 Series2」選手が新登場！追加ポジションはSランク【中継ぎ】＆ Aランク【一塁手】！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9113&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-02",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「2026 OB第3弾」GETのチャンス！「OBセレクション」開催中！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9124&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-02",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "自チーム新選手GETの大チャンス！「自チーム新選手一本釣りスカウト」開催中！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9107&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-02",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "期間限定パワスピ・ポイントクラブコラボ「エナジー販売キャンペーン」実施中！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9144&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-02",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「特訓成功率1.5倍キャンペーン」実施中！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9080&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-02",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "guide",
+      "title": "OBセレクション 新選手一本釣りスカウト",
+      "url": "https://game8.jp/prospi_a/754178",
+      "date": "2026-12-02",
+      "time": "",
+      "source_label": "Game8 ガチャスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "2026年12月度「マンスリーパス」開催中！2027年1月1日(金)14:59まで！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9090&dpid=&user_id1=&user_id2=&user_id3=",
       "date": "2026-12-01",
-      "time": "11:59",
-      "source_label": "GameWith イベント一覧",
+      "time": "14:59",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "「破界の星墓」に新クエスト追加！本日より開催のクエストはこちら！",
+      "url": "https://www.youtube.com/shorts/roRADH7QLmg",
+      "date": "2026-12-01",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "モンストWebショップで使えるVクーポンを12/1より配布！三井住友カードをご利用でVポイント最大+10％還元！ Webショップ",
+      "url": "https://www.monster-strike.com/news/20261201_1.html",
+      "date": "2026-12-01",
+      "time": "",
+      "source_label": "ゲーム情報",
       "upcoming": false
     },
     {
@@ -482,26 +882,6 @@
       "upcoming": false
     },
     {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "事前DL 『三國志 戦棋版』の事前ダウンロードが開始！12月1日には『FFT』コラボも控えるSRPG",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
-      "date": "2026-12-01",
-      "time": "",
-      "source_label": "GameWith イベント一覧",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "guide",
-      "title": "事前DL 『三國志 戦棋版』の事前ダウンロードが開始！12月1日には『FFT』コラボも控えるSRPG",
-      "url": "https://gamewith.jp/ggene-eternal/522839",
-      "date": "2026-12-01",
-      "time": "",
-      "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
-    },
-    {
       "app": "ggene",
       "kind": "guide",
       "title": "▶︎ミッシングリンクイベントの攻略 【開催期間：2026/11/30(月)12:00〜12/23(水)10:59】",
@@ -519,26 +899,6 @@
       "date": "2026-11-30",
       "time": "12:00",
       "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "guide",
-      "title": "Gジェネエターナルの新イベント「新機動戦記ガンダムW デュアルストーリー G-UNIT」が、11/30(月)10:59までの期間限定で開催中です。イベント報酬でSSRユニットやキャラが入手できるので、忘れずに回収しておきましょう。",
-      "url": "https://gamewith.jp/ggene-eternal/522839",
-      "date": "2026-11-30",
-      "time": "10:59",
-      "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "guide",
-      "title": "GENERATION TOWER SOUTH 【開催期間】 ~11/30(月)10:59 キャラ報酬 オードリー",
-      "url": "https://gamewith.jp/ggene-eternal/522839",
-      "date": "2026-11-30",
-      "time": "10:59",
-      "source_label": "GameWith イベントスケジュール",
       "upcoming": false
     },
     {
@@ -564,51 +924,11 @@
     {
       "app": "ggene",
       "kind": "guide",
-      "title": "機動戦士ガンダム外伝 ミッシングリンク 【開催予定日】 11/30(月)~ 【イベント内容】 ・ストーリーイベント",
-      "url": "https://gamewith.jp/ggene-eternal/522839",
-      "date": "2026-11-30",
-      "time": "",
-      "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "guide",
-      "title": "強敵襲来 【開催予定日】 11/30(月)~ 【イベント内容】 ・「デスティニーインパルスR」新登場",
-      "url": "https://gamewith.jp/ggene-eternal/522839",
-      "date": "2026-11-30",
-      "time": "",
-      "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "guide",
       "title": "ミッシングリンクイベントが開催",
       "url": "https://game8.jp/ggene-eternal/684154",
       "date": "2026-11-30",
       "time": "",
       "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "guide",
-      "title": "強敵襲来イベントが開催",
-      "url": "https://game8.jp/ggene-eternal/684154",
-      "date": "2026-11-30",
-      "time": "",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "Sランク限界突破コーチつきスカウト 11/29 15:00 〜 12/2 14:59",
-      "url": "https://game8.jp/prospi_a/754178",
-      "date": "2026-11-29",
-      "time": "15:00",
-      "source_label": "Game8 ガチャスケジュール",
       "upcoming": false
     },
     {
@@ -649,46 +969,6 @@
       "date": "2026-11-29",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "お1人様1回限り！「Sランク限界突破コーチつき10連スカウト」開催中！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9078&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-29",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "Sランク限界突破コーチつきスカウト",
-      "url": "https://game8.jp/prospi_a/754178",
-      "date": "2026-11-29",
-      "time": "",
-      "source_label": "Game8 ガチャスケジュール",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "プロスピヒーローズ 11/28 15:00 〜 12/05 14:59",
-      "url": "https://game8.jp/prospi_a/37363",
-      "date": "2026-11-28",
-      "time": "15:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「プロスピA リーグ」2026シーズン セ・リーグ グループリーグ＆リーグ優勝決定戦が11月28日(土)14:00〜開幕！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9115&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-28",
-      "time": "14:00",
-      "source_label": "お知らせ",
       "upcoming": false
     },
     {
@@ -804,16 +1084,6 @@
     {
       "app": "monst",
       "kind": "youtube",
-      "title": "【モンストクリスマス2026】リリネーヴェとルルネーヴェがモンストクリスマス2026を引いて生で使ってみた！ゲストも登場！【モンスト公式】",
-      "url": "https://www.youtube.com/watch?v=2hcz6WGSsCM",
-      "date": "2026-11-26",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
       "title": "モンストニュース[11/26]「無職転生」コラボにミッションが登場！「モンストクリスマス2026」開催！「破界の星墓」に新クエストが追加！真獣神化などモンストの最新情報をお届けします！【モンスト公式】",
       "url": "https://www.youtube.com/watch?v=vJ_1yg4b0GE",
       "date": "2026-11-26",
@@ -824,7 +1094,7 @@
     {
       "app": "monst",
       "kind": "news",
-      "title": "期間限定イベント「モンストクリスマス2026」がスタート！",
+      "title": "期間限定イベント「モンストクリスマス2026」がスタート！ イベント 2026.11.26 NEW 追加情報",
       "url": "https://www.monster-strike.com/news/20261126_4.html",
       "date": "2026-11-26",
       "time": "",
@@ -882,26 +1152,6 @@
       "upcoming": false
     },
     {
-      "app": "monst",
-      "kind": "guide",
-      "title": "の注目ニュース",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
-      "date": "2026-11-26",
-      "time": "",
-      "source_label": "GameWith モンストニュース速報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "guide",
-      "title": "のモンストニュース最新情報",
-      "url": "https://game8.jp/monst/110254",
-      "date": "2026-11-26",
-      "time": "",
-      "source_label": "Game8 モンストニュース速報",
-      "upcoming": false
-    },
-    {
       "app": "prospi",
       "kind": "guide",
       "title": "プロスピ野球盤 11/25 15:00 〜 12/2 14:59",
@@ -912,96 +1162,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "news",
-      "title": "ひとりで楽しめる野球盤！イベント「プロスピ野球盤」開催！12月2日(水)14:59まで！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9094&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-25",
-      "time": "14:59",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「ミキサー」開催中！2027年3月25日(木)8:59まで！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9092&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-25",
-      "time": "08:59",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「スノボーログインボーナス」実施中！12月8日(火)2:59まで",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9098&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-25",
-      "time": "02:59",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "【報酬配布開始】「リアルタイム対戦 ダルビッシュジェネレーションカップ 2026シーズン オンライン予選」ランキング報酬配布に関するお知らせ",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9117&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-25",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "Sランク 大谷(打者)、山本が期間限定で登場！「ワールドスターセレクション」開催中！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9097&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-25",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "Sランク 大谷(打者)、山本が期間限定で登場！ワールドスター選手を狙え！「ワールドスタードラフトスカウト」開催中！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9079&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-25",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「2026 Series2」にSランク【一塁手】＆ Aランク【先発】新登場！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9085&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-25",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "新選手を狙え！「戦力強化スカウト」開催中！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9084&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-11-25",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "プロスピ野球盤",
-      "url": "https://game8.jp/prospi_a/754177",
-      "date": "2026-11-25",
-      "time": "",
-      "source_label": "Game8 イベントスケジュール",
-      "upcoming": false
-    },
-    {
       "app": "smagro",
       "kind": "guide",
       "title": "デスピサロ軍 2026/11/24(火)12:00〜12/15(火)11:59",
@@ -1009,106 +1169,6 @@
       "date": "2026-11-24",
       "time": "12:00",
       "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "「絶級トーナメント」が11/26 12時より期間限定で登場！",
-      "url": "https://www.monster-strike.com/news/20261124_2.html",
-      "date": "2026-11-24",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "ガチャ「モンコレDX」11/25より開催！",
-      "url": "https://www.monster-strike.com/news/20261124_1.html",
-      "date": "2026-11-24",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "超究極「マナタイトヒュドラ」登場！ 【TVアニメ「無職転生 ～異世界行ったら本気だす～」×モンスト】",
-      "url": "https://www.youtube.com/shorts/4d4K51go_SY",
-      "date": "2026-11-20",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "魔術詠唱で神引きを狙え！ガチャ前に本気で魔術詠唱してみた結果…　#モンスト #無職転生 #無職転生3期",
-      "url": "https://www.youtube.com/shorts/0JhQZFKn5DE",
-      "date": "2026-11-20",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "メンテナンスの実施について",
-      "url": "https://www.monster-strike.com/news/20261120_3.html",
-      "date": "2026-11-20",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "ガチャ「RED STARS」11/23より開催！",
-      "url": "https://www.monster-strike.com/news/20261120_2.html",
-      "date": "2026-11-20",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "ガチャ「水の遊宴」11/21より開催！",
-      "url": "https://www.monster-strike.com/news/20261120_1.html",
-      "date": "2026-11-20",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "[11/19]「無職転生」コラボ追加情報！超究極「マナタイトヒュドラ」降臨！期間限定クエストが復刻！お久しぶり「こんきつね」が出現するぞ！#とにかくみじかくモンストニュース",
-      "url": "https://www.youtube.com/shorts/WDw_TtYGrHk",
-      "date": "2026-11-19",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "モンストニュース[11/19]「無職転生」コラボ追加情報！超究極「マナタイトヒュドラ」登場！こんきつねや獣神化・改などモンストの最新情報をお届けします！【モンスト公式】",
-      "url": "https://www.youtube.com/watch?v=pcA_8Q8uQgk",
-      "date": "2026-11-19",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "「禁忌の獄」「禁忌の獄〜深淵〜」が11/21 12時より登場！ミッションクリアで「★6確定ガチャ」も！",
-      "url": "https://www.monster-strike.com/news/20261119_1.html",
-      "date": "2026-11-19",
-      "time": "",
-      "source_label": "ゲーム情報",
       "upcoming": false
     },
     {
@@ -1474,16 +1534,6 @@
     {
       "app": "monst",
       "kind": "news",
-      "title": "「モンスト13周年 TikTokコンテスト」を10/1から開催！ その他 2026.09.27 NEW 追記",
-      "url": "https://www.monster-strike.com/entertainment-news/20260927_2.html",
-      "date": "2026-09-27",
-      "time": "",
-      "source_label": "エンタメ情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
       "title": "「超・アツマリナ祭！モンスト巡業2026」が10/3より開催！",
       "url": "https://www.monster-strike.com/entertainment-news/20260926_2.html",
       "date": "2026-09-26",
@@ -1608,7 +1658,7 @@
       "label": "モンスト / GameWith モンストニュース速報",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "ok": true,
-      "count": 3,
+      "count": 7,
       "error": ""
     },
     {
@@ -1616,7 +1666,7 @@
       "label": "モンスト / GameWith モンスト特番",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
       "ok": true,
-      "count": 0,
+      "count": 3,
       "error": ""
     },
     {
@@ -1672,7 +1722,7 @@
       "label": "スマグロ / GameWith スマグロレポート",
       "url": "https://gamewith.jp/dq-smashgrow/558661",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -1680,7 +1730,7 @@
       "label": "スマグロ / GameWith イベント一覧",
       "url": "https://gamewith.jp/dq-smashgrow/559152",
       "ok": true,
-      "count": 11,
+      "count": 9,
       "error": ""
     },
     {
@@ -1720,7 +1770,7 @@
       "label": "ジージェネ / GameWith 生放送まとめ",
       "url": "https://gamewith.jp/ggene-eternal/519980",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -1728,7 +1778,7 @@
       "label": "ジージェネ / GameWith イベントスケジュール",
       "url": "https://gamewith.jp/ggene-eternal/522839",
       "ok": true,
-      "count": 7,
+      "count": 5,
       "error": ""
     },
     {
