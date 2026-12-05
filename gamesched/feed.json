@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:48:34+09:00",
+  "generated_at": "2026-12-06T03:40:31+09:00",
   "items": [
     {
       "app": "prospi",
@@ -279,6 +279,16 @@
       "date": "2027-01-09",
       "time": "",
       "source_label": "Game8 ガチャスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "アニメ「メラ×デス 死神と僕の異常な恋」2027年1月5日放送開始！ アニメ",
+      "url": "https://xfl.ag/4yhbhjB",
+      "date": "2027-01-05",
+      "time": "",
+      "source_label": "エンタメ情報",
       "upcoming": false
     },
     {
@@ -1487,16 +1497,6 @@
       "title": "プロテイン「MY ROUTINE」とモンストのコラボ商品が発売開始！ タイアップ 2026.10.01 NEW 追記",
       "url": "https://www.monster-strike.com/entertainment-news/20261001_1.html",
       "date": "2026-10-01",
-      "time": "",
-      "source_label": "エンタメ情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "「天下五剣」獣神化・改を記念した新グッズなどが発売！ グッズ",
-      "url": "https://www.monster-strike.com/entertainment-news/20260927_3.html",
-      "date": "2026-09-27",
       "time": "",
       "source_label": "エンタメ情報",
       "upcoming": false
