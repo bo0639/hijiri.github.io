@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:40:31+09:00",
+  "generated_at": "2026-12-08T08:39:20+09:00",
   "items": [
     {
       "app": "prospi",
@@ -344,16 +344,6 @@
     {
       "app": "ggene",
       "kind": "guide",
-      "title": "機動戦士ガンダム外伝 ミッシングリンク 【開催期間】 ~12/23(水)10:59 ユニット報酬 ペイルライダー(空間戦仕様) キャラ報酬 クロエ",
-      "url": "https://gamewith.jp/ggene-eternal/522839",
-      "date": "2026-12-23",
-      "time": "10:59",
-      "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "guide",
       "title": "次回予想 12月下旬 ※去年は12/23に放送",
       "url": "https://gamewith.jp/ggene-eternal/519980",
       "date": "2026-12-23",
@@ -389,6 +379,16 @@
       "date": "2026-12-18",
       "time": "12:00",
       "source_label": "GameWith イベント一覧",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "シーズン7 ステージ③ 12/18(金)12:00〜",
+      "url": "https://game8.jp/dqsmashgrow/729660",
+      "date": "2026-12-18",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
       "upcoming": false
     },
     {
@@ -502,6 +502,16 @@
       "upcoming": false
     },
     {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "シーズン7 ステージ② 12/11(金)12:00〜",
+      "url": "https://game8.jp/dqsmashgrow/729660",
+      "date": "2026-12-11",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
       "app": "ggene",
       "kind": "guide",
       "title": "大規模攻略戦Vol.3 【開催予定日】 12/11(金)~ 【イベント内容】 ・マップイベント",
@@ -542,6 +552,36 @@
       "upcoming": false
     },
     {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「編み物ログインスタンプ」実施中！12月15日(火)2:59まで",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9083&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-08",
+      "time": "02:59",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「リアルタイム対戦」第19回勝ち星ランキング開始！12月21日(月)14:59まで！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9031&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-07",
+      "time": "14:59",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "ストーリーイベント「ミッシングリンク（後半）」が開催しました。後半のイベントでも開発ユニットとキャラが登場するため、期間中に撮り逃しの内容にイベントを進めましょう。",
+      "url": "https://game8.jp/ggene-eternal/684154",
+      "date": "2026-12-07",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
       "app": "ggene",
       "kind": "guide",
       "title": "「 ミッシングリンク 」イベント（前半）が開催",
@@ -554,11 +594,41 @@
     {
       "app": "smagro",
       "kind": "guide",
+      "title": "スーパーまものラッシュ7 2026/12/4(金)〜10/29(火)23:59",
+      "url": "https://game8.jp/dqsmashgrow/729660",
+      "date": "2026-12-04",
+      "time": "23:59",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
       "title": "ステージ① 12/4(金) 12:00~",
       "url": "https://gamewith.jp/dq-smashgrow/559152",
       "date": "2026-12-04",
       "time": "12:00",
       "source_label": "GameWith イベント一覧",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "スーパーまものラッシュのシーズン7が開催されます。期間中にハイスコアを目指してメダルを集め、交換所で報酬と交換しましょう。",
+      "url": "https://game8.jp/dqsmashgrow/729660",
+      "date": "2026-12-04",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "シーズン7 ステージ① 12/4(金)12:00〜",
+      "url": "https://game8.jp/dqsmashgrow/729660",
+      "date": "2026-12-04",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
       "upcoming": false
     },
     {
@@ -684,16 +754,6 @@
     {
       "app": "monst",
       "kind": "guide",
-      "title": "のモンストニュース内容はこちら",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
-      "date": "2026-12-03",
-      "time": "",
-      "source_label": "GameWith モンストニュース速報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "guide",
       "title": "の注目ニュース",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "date": "2026-12-03",
@@ -709,16 +769,6 @@
       "date": "2026-12-03",
       "time": "",
       "source_label": "GameWith モンストニュース速報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "guide",
-      "title": "のモンストニュース内容はこちら",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
-      "date": "2026-12-03",
-      "time": "",
-      "source_label": "GameWith モンスト特番",
       "upcoming": false
     },
     {
@@ -842,26 +892,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「特訓成功率1.5倍キャンペーン」実施中！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9080&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-02",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "2026年12月度「マンスリーパス」開催中！2027年1月1日(金)14:59まで！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9090&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-01",
-      "time": "14:59",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
       "app": "monst",
       "kind": "youtube",
       "title": "「破界の星墓」に新クエスト追加！本日より開催のクエストはこちら！",
@@ -902,19 +932,19 @@
       "upcoming": false
     },
     {
-      "app": "ggene",
+      "app": "smagro",
       "kind": "guide",
-      "title": "▶︎ミッシングリンクイベントの攻略 【開催期間：2026/11/30(月)12:00〜12/23(水)10:59】",
-      "url": "https://game8.jp/ggene-eternal/684154",
-      "date": "2026-11-30",
-      "time": "12:00",
+      "title": "、「夜想シリーズガチャ」が開催されます。今回新登場の「夜想の聖杖」は光属性の杖で、必殺技による広範囲光属性ダメージと冒険スキルのスパイクが強力です。",
+      "url": "https://game8.jp/dqsmashgrow/729660",
+      "date": "2026-12-01",
+      "time": "",
       "source_label": "Game8 イベント最新情報",
       "upcoming": false
     },
     {
       "app": "ggene",
       "kind": "guide",
-      "title": "ストーリーイベント「ミッシングリンク」が開催します。今回のイベントは前半と後半に内容が分かれており、後半は12/7(月)12:00より開催となります。",
+      "title": "▶︎ミッシングリンクイベントの攻略 【開催期間：2026/11/30(月)12:00〜12/23(水)10:59】",
       "url": "https://game8.jp/ggene-eternal/684154",
       "date": "2026-11-30",
       "time": "12:00",
@@ -1174,16 +1204,6 @@
     {
       "app": "smagro",
       "kind": "guide",
-      "title": "シーズン6 ステージ④ 11/17(火)12:00〜",
-      "url": "https://game8.jp/dqsmashgrow/729660",
-      "date": "2026-11-17",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
       "title": "デスピサロ 2026/11/17(火)12:00〜12/15(火)11:59",
       "url": "https://game8.jp/dqsmashgrow/729660",
       "date": "2026-11-17",
@@ -1252,16 +1272,6 @@
       "upcoming": false
     },
     {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "シーズン6 ステージ③ 11/6(金)12:00〜",
-      "url": "https://game8.jp/dqsmashgrow/729660",
-      "date": "2026-11-06",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
       "app": "prospi",
       "kind": "guide",
       "title": "プロスピ道場 11/04 15:00 〜 11/11 14:59",
@@ -1302,16 +1312,6 @@
       "upcoming": false
     },
     {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "シーズン6 ステージ② 10/30(金)12:00〜",
-      "url": "https://game8.jp/dqsmashgrow/729660",
-      "date": "2026-10-30",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
       "app": "prospi",
       "kind": "guide",
       "title": "対決カーニバル 10/29 15:00 〜 11/04 14:59",
@@ -1337,46 +1337,6 @@
       "title": "キングレオ軍 2026/10/27(火)12:00〜12/15(火)11:59",
       "url": "https://game8.jp/dqsmashgrow/729660",
       "date": "2026-10-27",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "スーパーまものラッシュのシーズン6が開催されます。期間中にハイスコアを目指してメダルを集め、交換所で報酬と交換しましょう。",
-      "url": "https://game8.jp/dqsmashgrow/729660",
-      "date": "2026-10-23",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "シーズン6 ステージ① 10/23(金)12:00〜",
-      "url": "https://game8.jp/dqsmashgrow/729660",
-      "date": "2026-10-23",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "スターロード 10/22 15:00 〜 10/29 14:59",
-      "url": "https://game8.jp/prospi_a/37363",
-      "date": "2026-10-22",
-      "time": "15:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "▶︎ドラゴンクエスト4イベントの攻略情報 開催期間：2026/10/21(火)12:00〜12/15(火)11:59",
-      "url": "https://game8.jp/dqsmashgrow/729660",
-      "date": "2026-10-21",
       "time": "12:00",
       "source_label": "Game8 イベント最新情報",
       "upcoming": false
@@ -1628,7 +1588,7 @@
       "label": "モンスト / GameWith モンストニュース速報",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -1636,7 +1596,7 @@
       "label": "モンスト / GameWith モンスト特番",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -1748,7 +1708,7 @@
       "label": "ジージェネ / GameWith イベントスケジュール",
       "url": "https://gamewith.jp/ggene-eternal/522839",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -1796,7 +1756,7 @@
       "label": "プロスピ / Game8 イベント最新情報",
       "url": "https://game8.jp/prospi_a/37363",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": ""
     },
     {
