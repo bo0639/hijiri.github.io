@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-13T10:52:19+09:00",
+  "generated_at": "2026-12-15T16:25:44+09:00",
   "items": [
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "1周年イベント 【 開催期間 】 2026/3/25(水)12:00 〜 2026/4/30(木)11:59",
+      "url": "https://game8.jp/ggene-eternal/684154",
+      "date": "2027-03-25",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
     {
       "app": "prospi",
       "kind": "guide",
@@ -312,6 +322,16 @@
       "upcoming": false
     },
     {
+      "app": "prospi",
+      "kind": "guide",
+      "title": "カレンダー見たらスタミナ1/2メンテで1日延長なった分記載されてない 重要な事例だし書きなよ",
+      "url": "https://game8.jp/prospi_a/37363",
+      "date": "2027-01-02",
+      "time": "",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
       "app": "ggene",
       "kind": "guide",
       "title": "ガンタンクの日イベント 【 開催期間 】 2026/1/1(木)0:00 〜 2026/1/9(金)11:59",
@@ -359,6 +379,16 @@
       "date": "2026-12-31",
       "time": "",
       "source_label": "GameWith イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "▲新春キャラは毎年12月28日に発表されている。",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-28",
+      "time": "",
+      "source_label": "GameWith モンストニュース速報",
       "upcoming": false
     },
     {
@@ -484,6 +514,36 @@
     {
       "app": "smagro",
       "kind": "guide",
+      "title": "▶︎黒衣の紡ぎ手と想いのドレスイベントの攻略情報 開催期間：2026/12/15(火)12:00〜2027/1/19(火)11:59",
+      "url": "https://game8.jp/dqsmashgrow/729660",
+      "date": "2026-12-15",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "黒衣の紡ぎ手 2026/12/15(火)12:00〜2027/1/19(火)11:59",
+      "url": "https://game8.jp/dqsmashgrow/729660",
+      "date": "2026-12-15",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "ユニコーン 2026/12/15(火)12:00〜2027/1/19(火)11:59",
+      "url": "https://game8.jp/dqsmashgrow/729660",
+      "date": "2026-12-15",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
       "title": "ピサロのてさき 開催期間 12/15(火) 11:59 まで 弱点 風 主な報酬 ピサロのてさき",
       "url": "https://gamewith.jp/dq-smashgrow/559152",
       "date": "2026-12-15",
@@ -552,6 +612,16 @@
       "upcoming": false
     },
     {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「雪だるまログインボーナス」実施中！12月20日(日)2:59まで",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9146&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-15",
+      "time": "02:59",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
       "app": "smagro",
       "kind": "guide",
       "title": "ドラクエ4コラボ 開催期間 12/15(火) まで 主な報酬 おおめだま いたずらもぐら ライアン アリーナ クリフト ブライ トルネコ ミネア マーニャ ソロ ピサロナイト",
@@ -559,6 +629,36 @@
       "date": "2026-12-15",
       "time": "",
       "source_label": "GameWith イベント一覧",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "引退・退団・移籍にともなう対応について：12月28日(月)予定",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9166&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-15",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "youtube",
+      "title": "#017『ドラゴンクエストスマッシュグロウ』の新情報を「マル」がお届け！「スマグロ マル秘 レポート」",
+      "url": "https://www.youtube.com/watch?v=yJkOlb2qt4M",
+      "date": "2026-12-14",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「第64回 最強決定戦 ～セ・リーグ限定リーグ&パ・リーグ限定リーグ&コスト730リーグ～」開催中！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9136&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-14",
+      "time": "",
+      "source_label": "お知らせ",
       "upcoming": false
     },
     {
@@ -603,26 +703,6 @@
     },
     {
       "app": "monst",
-      "kind": "youtube",
-      "title": "【激・獣神祭】新限定キャラクター「スカーレット」登場！【モンスト公式】",
-      "url": "https://www.youtube.com/shorts/6QQKRm315jI",
-      "date": "2026-12-11",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "【激・獣神祭登場！】スカーレット SPECIAL MOVIE【モンスト公式】",
-      "url": "https://www.youtube.com/watch?v=a0fBod2CmKo",
-      "date": "2026-12-11",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
       "kind": "news",
       "title": "ガチャ「RED STARS」12/14より開催！10連ガチャ値引き券対象！",
       "url": "https://www.monster-strike.com/news/20261211_1.html",
@@ -642,6 +722,28 @@
       "upcoming": false
     },
     {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "【激・獣神祭】新限定キャラクター「スカーレット」登場！【モンスト公式】",
+      "url": "https://www.youtube.com/shorts/6QQKRm315jI",
+      "date": "2026-12-11",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false,
+      "stale": true
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "【激・獣神祭登場！】スカーレット SPECIAL MOVIE【モンスト公式】",
+      "url": "https://www.youtube.com/watch?v=a0fBod2CmKo",
+      "date": "2026-12-11",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false,
+      "stale": true
+    },
+    {
       "app": "prospi",
       "kind": "news",
       "title": "【予告】「プロスピA チャンピオンシップ 2026シーズン オンライン予選」2027年1月10日(日)15:00より開催！！",
@@ -659,56 +761,6 @@
       "date": "2026-12-10",
       "time": "15:00",
       "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "【激・獣神祭新限定キャラ】「鮮血」の魔砲少女 スカーレット 使ってみた！【新キャラ使ってみた #Shorts｜モンスト公式】",
-      "url": "https://www.youtube.com/shorts/EvH6XiKN1ng",
-      "date": "2026-12-10",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "【激・獣神祭新限定キャラ】「誓い」の魔砲少女 スカーレット 使ってみた！【新キャラ使ってみた #Shorts｜モンスト公式】",
-      "url": "https://www.youtube.com/shorts/clluj4EMqL8",
-      "date": "2026-12-10",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "【激・獣神祭新限定キャラ】スカーレット 使ってみた！破界の星墓「コキュートスの星墓」で活躍！リンネ以来2体目の「ハイアタッチレイ 6」を所持！【新キャラ使ってみた｜モンスト公式】",
-      "url": "https://www.youtube.com/watch?v=HgUopNlzNaE",
-      "date": "2026-12-10",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "[12/10]激・獣神祭 新限定キャラ「スカーレット」登場！強化画面がリニューアルされるアップデート情報にも注目！守護獣「こんぴら狗」も！#とにかくみじかくモンストニュース",
-      "url": "https://www.youtube.com/shorts/N-A5H30A66M",
-      "date": "2026-12-10",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "モンストニュース[12/10]「激・獣神祭」新限定キャラクター「スカーレット」登場！Ver.33.2アップデート情報や獣神化・改など、モンストの最新情報をお届けします！【モンスト公式】",
-      "url": "https://www.youtube.com/watch?v=Be62Cdcaanw",
-      "date": "2026-12-10",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
       "upcoming": false
     },
     {
@@ -794,6 +846,16 @@
     {
       "app": "monst",
       "kind": "guide",
+      "title": "▼12/10(木)のニュース内容",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-10",
+      "time": "",
+      "source_label": "GameWith モンストニュース速報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
       "title": "の注目ニュース",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "date": "2026-12-10",
@@ -822,14 +884,59 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「第64回 最強決定戦 ～セ・リーグ限定リーグ&パ・リーグ限定リーグ&コスト730リーグ～」事前エントリー受付中！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9135&dpid=&user_id1=&user_id2=&user_id3=",
+      "app": "monst",
+      "kind": "youtube",
+      "title": "【激・獣神祭新限定キャラ】「鮮血」の魔砲少女 スカーレット 使ってみた！【新キャラ使ってみた #Shorts｜モンスト公式】",
+      "url": "https://www.youtube.com/shorts/EvH6XiKN1ng",
       "date": "2026-12-10",
       "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false,
+      "stale": true
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "【激・獣神祭新限定キャラ】「誓い」の魔砲少女 スカーレット 使ってみた！【新キャラ使ってみた #Shorts｜モンスト公式】",
+      "url": "https://www.youtube.com/shorts/clluj4EMqL8",
+      "date": "2026-12-10",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false,
+      "stale": true
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "【激・獣神祭新限定キャラ】スカーレット 使ってみた！破界の星墓「コキュートスの星墓」で活躍！リンネ以来2体目の「ハイアタッチレイ 6」を所持！【新キャラ使ってみた｜モンスト公式】",
+      "url": "https://www.youtube.com/watch?v=HgUopNlzNaE",
+      "date": "2026-12-10",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false,
+      "stale": true
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "[12/10]激・獣神祭 新限定キャラ「スカーレット」登場！強化画面がリニューアルされるアップデート情報にも注目！守護獣「こんぴら狗」も！#とにかくみじかくモンストニュース",
+      "url": "https://www.youtube.com/shorts/N-A5H30A66M",
+      "date": "2026-12-10",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false,
+      "stale": true
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "モンストニュース[12/10]「激・獣神祭」新限定キャラクター「スカーレット」登場！Ver.33.2アップデート情報や獣神化・改など、モンストの最新情報をお届けします！【モンスト公式】",
+      "url": "https://www.youtube.com/watch?v=Be62Cdcaanw",
+      "date": "2026-12-10",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "prospi",
@@ -839,16 +946,6 @@
       "date": "2026-12-09",
       "time": "15:00",
       "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "球界一のオーナーを目指せ！イベント「稼げ！調子くんのオーナーライフ」開催！12月16日(水)14:59まで！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9091&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-09",
-      "time": "14:59",
-      "source_label": "お知らせ",
       "upcoming": false
     },
     {
@@ -922,16 +1019,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「編み物ログインスタンプ」実施中！12月15日(火)2:59まで",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9083&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-08",
-      "time": "02:59",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
       "app": "monst",
       "kind": "news",
       "title": "ガチャ「モンストジェネレーション」12/9より開催！ 10連ガチャ値引き券対象！",
@@ -942,19 +1029,9 @@
       "upcoming": false
     },
     {
-      "app": "ggene",
-      "kind": "guide",
-      "title": "ストーリーイベント「ミッシングリンク（後半）」が開催しました。後半のイベントでも開発ユニットとキャラが登場するため、期間中に撮り逃しの内容にイベントを進めましょう。",
-      "url": "https://game8.jp/ggene-eternal/684154",
-      "date": "2026-12-07",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
       "app": "smagro",
       "kind": "guide",
-      "title": "スーパーまものラッシュ7 2026/12/4(金)〜10/29(火)23:59",
+      "title": "スーパーまものラッシュ7 2026/12/4(金)〜12/27(日)23:59",
       "url": "https://game8.jp/dqsmashgrow/729660",
       "date": "2026-12-04",
       "time": "23:59",
@@ -1003,13 +1080,24 @@
     },
     {
       "app": "monst",
+      "kind": "news",
+      "title": "モンストア オンラインくじ 〜ルシファーCollection〜が登場！ グッズ",
+      "url": "https://www.monster-strike.com/entertainment-news/20261203_1.html",
+      "date": "2026-12-03",
+      "time": "",
+      "source_label": "エンタメ情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
       "kind": "youtube",
       "title": "【新超究極キャラ】無明 登場！ダウンポジションキラーの効果が乗る「ハイエナジーサークル」と「超絶拡大爆破弾」が強力！アクセラレータ状態になるSSはサポート性能抜群！【新キャラ使ってみた｜モンスト公式】",
       "url": "https://www.youtube.com/watch?v=h7dYnHTdmhg",
       "date": "2026-12-03",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "monst",
@@ -1019,7 +1107,8 @@
       "date": "2026-12-03",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "monst",
@@ -1029,17 +1118,8 @@
       "date": "2026-12-03",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "モンストア オンラインくじ 〜ルシファーCollection〜が登場！ グッズ",
-      "url": "https://www.monster-strike.com/entertainment-news/20261203_1.html",
-      "date": "2026-12-03",
-      "time": "",
-      "source_label": "エンタメ情報",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "prospi",
@@ -1059,7 +1139,8 @@
       "date": "2026-12-02",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "monst",
@@ -1069,37 +1150,8 @@
       "date": "2026-12-01",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "スマグロレポートで最新のアップデート情報が公開されました。12/1(火)のアップデートでメインストーリー第7章が公開され、新ほこらクエスト「めいふのばんにん」や夜想シリーズ装備も登場します。",
-      "url": "https://gamewith.jp/dq-smashgrow/558661",
-      "date": "2026-12-01",
-      "time": "",
-      "source_label": "GameWith スマグロレポート",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "、メインストーリーの第7章「古戦場」が追加されます。新たなモンスターたちも登場し、 第7章公開記念として職業経験値獲得量UPのキャンペーンも開催されます。",
-      "url": "https://gamewith.jp/dq-smashgrow/558661",
-      "date": "2026-12-01",
-      "time": "",
-      "source_label": "GameWith スマグロレポート",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "、「夜想シリーズガチャ」が開催されます。今回新登場の「夜想の聖杖」は光属性の杖で、必殺技による広範囲光属性ダメージと冒険スキルのスパイクが強力です。",
-      "url": "https://game8.jp/dqsmashgrow/729660",
-      "date": "2026-12-01",
-      "time": "",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "smagro",
@@ -1112,6 +1164,16 @@
       "upcoming": false
     },
     {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "のスマグロレポート",
+      "url": "https://gamewith.jp/dq-smashgrow/558661",
+      "date": "2026-11-30",
+      "time": "",
+      "source_label": "GameWith スマグロレポート",
+      "upcoming": false
+    },
+    {
       "app": "prospi",
       "kind": "youtube",
       "title": "【スピリーグ2026】パ・リーグ リーグ優勝決定戦/プロスピAリーグ #6",
@@ -1119,7 +1181,8 @@
       "date": "2026-11-29",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "prospi",
@@ -1129,7 +1192,8 @@
       "date": "2026-11-29",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "prospi",
@@ -1139,7 +1203,8 @@
       "date": "2026-11-29",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "prospi",
@@ -1149,7 +1214,8 @@
       "date": "2026-11-28",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "prospi",
@@ -1159,7 +1225,8 @@
       "date": "2026-11-28",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "prospi",
@@ -1169,7 +1236,8 @@
       "date": "2026-11-28",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "monst",
@@ -1262,16 +1330,6 @@
       "upcoming": false
     },
     {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "のスマグロレポート",
-      "url": "https://gamewith.jp/dq-smashgrow/558661",
-      "date": "2026-11-16",
-      "time": "",
-      "source_label": "GameWith スマグロレポート",
-      "upcoming": false
-    },
-    {
       "app": "monst",
       "kind": "news",
       "title": "描き下ろし「コルティーナ＆ウリエル winter ver.」のグッズがモンストアに登場！ グッズ",
@@ -1343,43 +1401,14 @@
     },
     {
       "app": "prospi",
-      "kind": "guide",
-      "title": "対決カーニバル 10/29 15:00 〜 11/04 14:59",
-      "url": "https://game8.jp/prospi_a/37363",
-      "date": "2026-10-29",
-      "time": "15:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "ベロリンマン 2026/10/27(火)12:00〜12/15(火)11:59",
-      "url": "https://game8.jp/dqsmashgrow/729660",
-      "date": "2026-10-27",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "キングレオ軍 2026/10/27(火)12:00〜12/15(火)11:59",
-      "url": "https://game8.jp/dqsmashgrow/729660",
-      "date": "2026-10-27",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
       "kind": "youtube",
       "title": "【イチロー・ダルビッシュ・大谷登場！】11周年特別スカウト選手先行公開！イチローも驚愕したプロ野球レジェンドたちの偉業とは？【プロスピA】",
       "url": "https://www.youtube.com/watch?v=3AY1DVYgAX0",
       "date": "2026-10-21",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "smagro",
@@ -1399,13 +1428,14 @@
       "date": "2026-10-18",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "monst",
       "kind": "news",
-      "title": "【モンスト×ナムコ】キャンペーン〜Colorful Party in ナムコ〜を10/16より開催！ 【太鼓の達人】コラボキャンペーンも10/21より開催！ タイアップ",
-      "url": "https://www.monster-strike.com/entertainment-news/20261015_1.html",
+      "title": "第5回「ファンと創るモンストグッズ」アクリルスタンドが10/15より販売開始！ グッズ",
+      "url": "https://www.monster-strike.com/entertainment-news/20261015_2.html",
       "date": "2026-10-15",
       "time": "",
       "source_label": "エンタメ情報",
@@ -1414,8 +1444,8 @@
     {
       "app": "monst",
       "kind": "news",
-      "title": "第5回「ファンと創るモンストグッズ」アクリルスタンドが10/15より販売開始！ グッズ",
-      "url": "https://www.monster-strike.com/entertainment-news/20261015_2.html",
+      "title": "【モンスト×ナムコ】キャンペーン〜Colorful Party in ナムコ〜を10/16より開催！ 【太鼓の達人】コラボキャンペーンも10/21より開催！ タイアップ",
+      "url": "https://www.monster-strike.com/entertainment-news/20261015_1.html",
       "date": "2026-10-15",
       "time": "",
       "source_label": "エンタメ情報",
@@ -1469,7 +1499,8 @@
       "date": "2026-10-08",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "smagro",
@@ -1529,7 +1560,8 @@
       "date": "2026-09-07",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "prospi",
@@ -1539,7 +1571,8 @@
       "date": "2026-09-06",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "monst",
@@ -1550,16 +1583,6 @@
       "time": "",
       "source_label": "イベント",
       "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "youtube",
-      "title": "#009 『ドラゴンクエストスマッシュグロウ』の新情報を「マル」がお届け！「スマグロ マル秘 レポート」",
-      "url": "https://www.youtube.com/watch?v=n-96qNgbDdU",
-      "date": "2026-08-17",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
     }
   ],
   "status": [
@@ -1567,9 +1590,10 @@
       "app": "monst",
       "label": "モンスト / 公式YouTube（最新動画）",
       "url": "https://www.youtube.com/channel/UCd9BXPj-KcMTh0HiB-Vlb8A",
-      "ok": true,
-      "count": 12,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable / 前回の結果を表示中",
+      "kept": 12
     },
     {
       "app": "monst",
@@ -1608,7 +1632,7 @@
       "label": "モンスト / GameWith モンストニュース速報",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "ok": true,
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
@@ -1624,7 +1648,7 @@
       "label": "モンスト / Game8 モンストニュース速報",
       "url": "https://game8.jp/monst/110254",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
@@ -1672,7 +1696,7 @@
       "label": "スマグロ / GameWith スマグロレポート",
       "url": "https://gamewith.jp/dq-smashgrow/558661",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
@@ -1695,9 +1719,9 @@
       "app": "ggene",
       "label": "ジージェネ / 公式YouTube（最新動画）",
       "url": "https://www.youtube.com/channel/UC7wu64jFsV02bbu6UHUd7JA",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": ""
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "app": "ggene",
@@ -1743,9 +1767,10 @@
       "app": "prospi",
       "label": "プロスピ / 公式YouTube（最新動画）",
       "url": "https://www.youtube.com/channel/UCWzEh28vj3mQKpe0fzVTOUw",
-      "ok": true,
-      "count": 11,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable / 前回の結果を表示中",
+      "kept": 11
     },
     {
       "app": "prospi",
