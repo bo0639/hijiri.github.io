@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:06:05+09:00",
+  "generated_at": "2026-12-20T00:23:54+09:00",
   "items": [
     {
       "app": "monst",
@@ -269,6 +269,16 @@
       "date": "2027-01-23",
       "time": "",
       "source_label": "Game8 ガチャスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "ユニコーン 開催期間 1/19(火) 11:59 まで 弱点 闇 風 光 主な報酬 ユニコーン",
+      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "date": "2027-01-19",
+      "time": "11:59",
+      "source_label": "GameWith イベント一覧",
       "upcoming": false
     },
     {
@@ -874,16 +884,6 @@
     {
       "app": "monst",
       "kind": "guide",
-      "title": "のモンストニュース内容はこちら",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "GameWith モンストニュース速報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "guide",
       "title": "の注目ニュース",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "date": "2026-12-17",
@@ -899,16 +899,6 @@
       "date": "2026-12-17",
       "time": "",
       "source_label": "GameWith モンストニュース速報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "guide",
-      "title": "のモンストニュース内容はこちら",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "GameWith モンスト特番",
       "upcoming": false
     },
     {
@@ -1064,56 +1054,6 @@
     {
       "app": "smagro",
       "kind": "guide",
-      "title": "ピサロのてさき 開催期間 12/15(火) 11:59 まで 弱点 風 主な報酬 ピサロのてさき",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
-      "date": "2026-12-15",
-      "time": "11:59",
-      "source_label": "GameWith イベント一覧",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "ベロリンマン 開催期間 12/15(火) 11:59 まで 弱点 氷 風 主な報酬 ベロリンマン",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
-      "date": "2026-12-15",
-      "time": "11:59",
-      "source_label": "GameWith イベント一覧",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "バルザック 開催期間 12/15(火) 11:59 まで 弱点 炎 氷 主な報酬 バルザック",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
-      "date": "2026-12-15",
-      "time": "11:59",
-      "source_label": "GameWith イベント一覧",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "防衛線キングレオ軍 開催期間 12/15(火) 11:59 まで 弱点 氷 主な報酬 キングレオ軍",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
-      "date": "2026-12-15",
-      "time": "11:59",
-      "source_label": "GameWith イベント一覧",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
-      "title": "デスピサロ軍 開催期間 12/15(火) 11:59 まで 弱点 炎 風 主な報酬 デスピサロ軍",
-      "url": "https://gamewith.jp/dq-smashgrow/559152",
-      "date": "2026-12-15",
-      "time": "11:59",
-      "source_label": "GameWith イベント一覧",
-      "upcoming": false
-    },
-    {
-      "app": "smagro",
-      "kind": "guide",
       "title": "期間 2026年12/15(火)～2027年1/19(火)",
       "url": "https://gamewith.jp/dq-smashgrow/559152",
       "date": "2026-12-15",
@@ -1154,6 +1094,16 @@
     {
       "app": "smagro",
       "kind": "guide",
+      "title": "ステージ② 12/11(金) 12:00~",
+      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "date": "2026-12-11",
+      "time": "12:00",
+      "source_label": "GameWith イベント一覧",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
       "title": "シーズン7 ステージ② 12/11(金)12:00〜",
       "url": "https://game8.jp/dqsmashgrow/729660",
       "date": "2026-12-11",
@@ -1189,6 +1139,16 @@
       "date": "2026-12-04",
       "time": "23:59",
       "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "smagro",
+      "kind": "guide",
+      "title": "ステージ① 12/4(金) 12:00~",
+      "url": "https://gamewith.jp/dq-smashgrow/559152",
+      "date": "2026-12-04",
+      "time": "12:00",
+      "source_label": "GameWith イベント一覧",
       "upcoming": false
     },
     {
@@ -1418,16 +1378,6 @@
       "url": "https://game8.jp/dqsmashgrow/729660",
       "date": "2026-11-10",
       "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "プロスピ道場 11/04 15:00 〜 11/11 14:59",
-      "url": "https://game8.jp/prospi_a/37363",
-      "date": "2026-11-04",
-      "time": "15:00",
       "source_label": "Game8 イベント最新情報",
       "upcoming": false
     },
@@ -1678,7 +1628,7 @@
       "label": "モンスト / GameWith モンストニュース速報",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
@@ -1686,7 +1636,7 @@
       "label": "モンスト / GameWith モンスト特番",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -1750,7 +1700,7 @@
       "label": "スマグロ / GameWith イベント一覧",
       "url": "https://gamewith.jp/dq-smashgrow/559152",
       "ok": true,
-      "count": 12,
+      "count": 10,
       "error": ""
     },
     {
@@ -1846,7 +1796,7 @@
       "label": "プロスピ / Game8 イベント最新情報",
       "url": "https://game8.jp/prospi_a/37363",
       "ok": true,
-      "count": 11,
+      "count": 10,
       "error": ""
     },
     {
