@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:23:54+09:00",
+  "generated_at": "2026-12-22T04:42:30+09:00",
   "items": [
     {
       "app": "monst",
@@ -64,16 +64,6 @@
     {
       "app": "prospi",
       "kind": "guide",
-      "title": "対決カーニバル",
-      "url": "https://game8.jp/prospi_a/754177",
-      "date": "2027-03-12",
-      "time": "",
-      "source_label": "Game8 イベントスケジュール",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
       "title": "2013・2017・2023侍ジャパンガチャ リアタイピックアップガチャ",
       "url": "https://game8.jp/prospi_a/754178",
       "date": "2027-03-12",
@@ -89,16 +79,6 @@
       "date": "2027-03-09",
       "time": "12:00",
       "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "ドリームキャラバン",
-      "url": "https://game8.jp/prospi_a/754177",
-      "date": "2027-03-05",
-      "time": "",
-      "source_label": "Game8 イベントスケジュール",
       "upcoming": false
     },
     {
@@ -179,16 +159,6 @@
       "date": "2027-02-16",
       "time": "",
       "source_label": "Game8 ガチャスケジュール",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "プロスピコロシアム",
-      "url": "https://game8.jp/prospi_a/754177",
-      "date": "2027-02-13",
-      "time": "",
-      "source_label": "Game8 イベントスケジュール",
       "upcoming": false
     },
     {
@@ -372,16 +342,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "カレンダー見たらスタミナ1/2メンテで1日延長なった分記載されてない 重要な事例だし書きなよ",
-      "url": "https://game8.jp/prospi_a/37363",
-      "date": "2027-01-02",
-      "time": "",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
       "app": "ggene",
       "kind": "guide",
       "title": "ガンタンクの日イベント 【 開催期間 】 2026/1/1(木)0:00 〜 2026/1/9(金)11:59",
@@ -524,6 +484,26 @@
     {
       "app": "prospi",
       "kind": "guide",
+      "title": "プロスピコロシアム 12/22 15:00 〜 12/28 14:59",
+      "url": "https://game8.jp/prospi_a/754177",
+      "date": "2026-12-22",
+      "time": "15:00",
+      "source_label": "Game8 イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "guide",
+      "title": "プロスピコロシアム 12/22 15:00 〜 12/28 12:59",
+      "url": "https://game8.jp/prospi_a/37363",
+      "date": "2026-12-22",
+      "time": "15:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "guide",
       "title": "俺の球場飯 2023年 12/22 15:00 〜 12/29 14:59",
       "url": "https://game8.jp/prospi_a/37363",
       "date": "2026-12-22",
@@ -579,6 +559,96 @@
       "date": "2026-12-22",
       "time": "",
       "source_label": "GameWith 生放送まとめ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "guide",
+      "title": "プロスピコロシアム",
+      "url": "https://game8.jp/prospi_a/754177",
+      "date": "2026-12-22",
+      "time": "",
+      "source_label": "Game8 イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「リアルタイム対戦」第20回勝ち星ランキング開始！2027年1月4日(月)14:59まで！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9032&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-21",
+      "time": "14:59",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "メンテナンス実施：12月22日(火)13:00～14:59予定",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9194&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-21",
+      "time": "13:00",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "ガチャ「STARLIGHT MIRAGE」12/22より開催！",
+      "url": "https://www.monster-strike.com/news/20261221_1.html",
+      "date": "2026-12-21",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "Google Play Games対応のお知らせ",
+      "url": "https://www.monster-strike.com/news/20261221_2.html",
+      "date": "2026-12-21",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "Ver.23.2.0公開と強制アップデート実施について",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9193&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-21",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "今回は安打編！イベント「プロスピコロシアム」事前エントリー受付中！事前エントリーは12月22日(火)12:59まで！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9160&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-20",
+      "time": "12:59",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「プロスピA ファンフェスタ in 大阪 カウントダウンログインボーナス」実施中！12月27日(日)2:59まで",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9112&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-20",
+      "time": "02:59",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "プロスピAマンスリー感謝祭：『毎日「Sランク確率10%契約書」プレゼント』開催中！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9147&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-20",
+      "time": "",
+      "source_label": "お知らせ",
       "upcoming": false
     },
     {
@@ -864,16 +934,6 @@
     {
       "app": "monst",
       "kind": "news",
-      "title": "【みんなの銀行】期間限定 年末年始キャンペーンを12/17より開催！ Webショップ",
-      "url": "https://www.monster-strike.com/news/20261217_1.html",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
       "title": "描き下ろし「MONST MEN'S COLLECTION」のグッズがモンストアに登場！ グッズ",
       "url": "https://www.monster-strike.com/entertainment-news/20261217_1.html",
       "date": "2026-12-17",
@@ -923,42 +983,12 @@
     },
     {
       "app": "prospi",
-      "kind": "news",
-      "title": "Ver.23.1.0公開と強制アップデート実施について(12月16日15:00追記)",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9119&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-16",
-      "time": "15:00",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
       "kind": "guide",
       "title": "エージェントA 12/16 15:00 〜 12/22 12:59",
       "url": "https://game8.jp/prospi_a/37363",
       "date": "2026-12-16",
       "time": "15:00",
       "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「エージェントA」開催！12月22日(火)12:59まで！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=8988&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-16",
-      "time": "12:59",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "プライバシーポリシー改定のお知らせ（改定日：2026/12/16）",
-      "url": "https://www.monster-strike.com/news/20261211_2.html",
-      "date": "2026-12-16",
-      "time": "",
-      "source_label": "ゲーム情報",
       "upcoming": false
     },
     {
@@ -976,46 +1006,6 @@
       "kind": "news",
       "title": "「2026 Series2」にSランク【先発】＆ Aランク【野手】新登場！",
       "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9145&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-16",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「2026 ジュニアトーナメントプレイヤー」GETのチャンス！「NPBジュニアトーナメントセレクション」開催中！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9139&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-16",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「10連球団別スカウト」（パ・リーグ）開催中！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9127&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-16",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「10連球団別スカウト」（セ・リーグ）開催中！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9129&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-16",
-      "time": "",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "新選手を狙え！「戦力強化スカウト」開催中！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9111&dpid=&user_id1=&user_id2=&user_id3=",
       "date": "2026-12-16",
       "time": "",
       "source_label": "お知らせ",
@@ -1114,7 +1104,7 @@
     {
       "app": "monst",
       "kind": "news",
-      "title": "『モンストカウントダウン 2026⇒2027 -ENCORE-』開催！",
+      "title": "『モンストカウントダウン 2026⇒2027 -ENCORE-』開催！ イベント 2026.12.10 NEW 追記",
       "url": "https://www.monster-strike.com/entertainment-news/20261210_1.html",
       "date": "2026-12-10",
       "time": "",
@@ -1644,7 +1634,7 @@
       "label": "モンスト / Game8 モンストニュース速報",
       "url": "https://game8.jp/monst/110254",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
