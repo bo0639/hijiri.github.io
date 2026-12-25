@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-24T02:04:50+09:00",
+  "generated_at": "2026-12-26T02:07:22+09:00",
   "items": [
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "制圧戦 【開催期間】 ~3/31(水)10:59 ユニット報酬 ユニコーンガンダム(光の結晶体)",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2027-03-31",
+      "time": "10:59",
+      "source_label": "GameWith イベントスケジュール",
+      "upcoming": false
+    },
     {
       "app": "monst",
       "kind": "guide",
@@ -364,7 +374,27 @@
     {
       "app": "ggene",
       "kind": "guide",
+      "title": "ジオニックフロント 機動戦士ガンダム0079 【開催予定日】 1/12(火)12:00~",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2027-01-12",
+      "time": "12:00",
+      "source_label": "GameWith イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
       "title": "特務モード 【開催期間】 ~1/12(火)11:59",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2027-01-12",
+      "time": "11:59",
+      "source_label": "GameWith イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "選んでキープ無料10連ガチャ 【開催期間】 ~1/12(火)11:59 ・ 無料のURユニット確定ガチャ ・最大で9回まで試せる ・キープした結果を入手(10連分)",
       "url": "https://gamewith.jp/ggene-eternal/522839",
       "date": "2027-01-12",
       "time": "11:59",
@@ -454,6 +484,16 @@
     {
       "app": "ggene",
       "kind": "guide",
+      "title": "強敵襲来 【開催予定日】 12/31(木)12:00~",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2026-12-31",
+      "time": "12:00",
+      "source_label": "GameWith イベントスケジュール",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
       "title": "教官からの試練 【 開催期間 】 2025/12/31(水)12:00 〜 常設",
       "url": "https://game8.jp/ggene-eternal/684154",
       "date": "2026-12-31",
@@ -512,13 +552,143 @@
       "upcoming": false
     },
     {
+      "app": "prospi",
+      "kind": "news",
+      "title": "無料でエナジーを手に入れよう！公式サイトをチェック！(12月25日 16:50追記)",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9204&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-25",
+      "time": "16:50",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「プロスピA ファンフェスタ 2026シーズン in 大阪」12月26日(土)10:00〜配信！プロスピAニュースも配信決定！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9210&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-25",
+      "time": "10:00",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
       "app": "monst",
-      "kind": "guide",
-      "title": "次回ニュース日 12/24(木)16:00〜",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
-      "date": "2026-12-24",
-      "time": "16:00",
-      "source_label": "GameWith モンストニュース速報",
+      "kind": "youtube",
+      "title": "12/28(月）モンストニュース出演のあの人たちからメッセージが届きました！＃モンスト #モンストニュース",
+      "url": "https://www.youtube.com/shorts/lA_FhWD1wpw",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "「破界の星墓」が12/27より期間限定で登場！",
+      "url": "https://www.monster-strike.com/news/20261225_2.html",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "ガチャ「モンコレDX」12/26より開催！",
+      "url": "https://www.monster-strike.com/news/20261225_1.html",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "news",
+      "title": "VIDEO 更新！",
+      "url": "https://gget.ggame.jp/jp/video/",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "ニュース",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 マリーンズの部 あまとり 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/I8Ld3J_eEYU",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 ファイターズの部 のがみだ 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/76J1RKk4OFk",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 ライオンズの部 ぬこつ 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/fJ9lr7xdoJ0",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 ソフトバンクの部 れんくん 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/m2CxM9PTadI",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 バファローズの部 すこっち 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/TtYCUG1_puE",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 イーグルスの部 将軍 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/uLrOPxtHvAg",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "「NPBジュニアトーナメント KONAMI CUP 2026」が12月26日に開幕！",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9133&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "年末年始のお問い合わせについて",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9220&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-25",
+      "time": "",
+      "source_label": "お知らせ",
       "upcoming": false
     },
     {
@@ -543,6 +713,86 @@
     },
     {
       "app": "monst",
+      "kind": "youtube",
+      "title": "【『五等分の花嫁』×モンスト】中野家の五つ子 登場！降臨キャラでは貴重で高火力なSSに注目！友情ブーストLの効果が乗る「爆絶全属性ホーミング 25」が強力！【新キャラ使ってみた｜モンスト公式】",
+      "url": "https://www.youtube.com/watch?v=HojYc7BZ3bo",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "[12/24]『五等分の花嫁』コラボに超究極「中野家の五つ子」登場！「津田さんのグッジョブ」配布！期間限定クエスト「ねこまつ」降臨！年末年始のキャンペーン情報も！#とにかくみじかくモンストニュース",
+      "url": "https://www.youtube.com/shorts/uZDjUr-QKhQ",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "モンストニュース[12/24]『五等分の花嫁』コラボ開催中！超究極「中野家の五つ子」登場！「モンスト年越し＆お正月イベント」第1弾や獣神化・改など、モンストの最新情報をお届けします！【モンスト公式】",
+      "url": "https://www.youtube.com/watch?v=Unycb2BB6J0",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "【真獣神化】妲己 使ってみた！【新キャラ使ってみた #Shorts｜モンスト公式】",
+      "url": "https://www.youtube.com/shorts/cj7gUCBsMUw",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "【新キャラ】妲己 真獣神化！破界の星墓「ラルガメンテの星墓」で活躍！敵を毒状態にするSSと毒キラーMの組み合わせによる高火力に注目！【新キャラ使ってみた｜モンスト公式】",
+      "url": "https://www.youtube.com/watch?v=eptckBh9KCY",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "「絶級トーナメント」が12/26 12時より期間限定で登場！",
+      "url": "https://www.monster-strike.com/news/20261224_5.html",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "【年末年始キャンペーン'26-'27】年越し＆お正月イベント第1弾！",
+      "url": "https://www.monster-strike.com/news/20261224_4.html",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "news",
+      "title": "「小野妹子」の獣神化・改が12/29に解禁！",
+      "url": "https://www.monster-strike.com/news/20261224_3.html",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
       "kind": "news",
       "title": "本日（12/24）0時より真獣神化解禁の「妲己」排出対象のガチャ「モンストジェネレーション2015〜妲己編〜」を開催！",
       "url": "https://www.monster-strike.com/news/20261224_2.html",
@@ -554,11 +804,31 @@
     {
       "app": "monst",
       "kind": "news",
-      "title": "「妲己」の真獣神化が今夜（12/24）0時に解禁！クリスマス仕様の真獣神化も！",
+      "title": "「妲己」の真獣神化が今夜（12/24）0時に解禁！クリスマス仕様の真獣神化も！ アップデート 2026.12.24 NEW 追記",
       "url": "https://www.monster-strike.com/news/20261224_1.html",
       "date": "2026-12-24",
       "time": "",
       "source_label": "ゲーム情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "のモンストニュース内容はこちら",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "GameWith モンストニュース速報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "の注目ニュース",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "GameWith モンストニュース速報",
       "upcoming": false
     },
     {
@@ -574,7 +844,7 @@
     {
       "app": "monst",
       "kind": "guide",
-      "title": "モンストニュース速報まとめ【12/24(木)更新】 3",
+      "title": "のニュース内容",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "date": "2026-12-24",
       "time": "",
@@ -584,7 +854,7 @@
     {
       "app": "monst",
       "kind": "guide",
-      "title": "モンストニュース速報まとめ【12/24(木)更新】 3",
+      "title": "のモンストニュース内容はこちら",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
       "date": "2026-12-24",
       "time": "",
@@ -594,11 +864,151 @@
     {
       "app": "monst",
       "kind": "guide",
-      "title": "モンストニュースの概要欄、もしくは公式Xに記載されたURLからモンストWebショップにログインすると、オーブ1個を入手できる。 配布期間はニュース終了後〜12/23(水)23:59までの間となる。",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
-      "date": "2026-12-23",
-      "time": "23:59",
-      "source_label": "GameWith モンストニュース速報",
+      "title": "のモンストニュース最新情報",
+      "url": "https://game8.jp/monst/110254",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "Game8 モンストニュース速報",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "youtube",
+      "title": "『Gのレコンギスタ』ジージェネエターナル PLAY to WATCH‼【SDガンダム ジージェネレーション エターナル】",
+      "url": "https://www.youtube.com/watch?v=WnJN1KSS9Gw",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "youtube",
+      "title": "ジージェネエターナル「Gのレコンギスタ」追加CM 30秒_年末年始版",
+      "url": "https://www.youtube.com/watch?v=Ev7wU3DaPHg",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "youtube",
+      "title": "ジージェネエターナル「Gのレコンギスタ」追加CM 30秒_年始版",
+      "url": "https://www.youtube.com/watch?v=bwjbUM2wSkI",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "youtube",
+      "title": "ジージェネエターナル「憎悪の螺旋」CM 15秒",
+      "url": "https://www.youtube.com/watch?v=Am3OEI_JMS0",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "youtube",
+      "title": "ジージェネエターナル「憎悪の螺旋」CM 30秒",
+      "url": "https://www.youtube.com/watch?v=5TK-nwBfUxc",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "youtube",
+      "title": "ジージェネエターナル「Gのレコンギスタ」追加CM 15秒_年末年始版",
+      "url": "https://www.youtube.com/watch?v=I6Aa4mffYqk",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "youtube",
+      "title": "ジージェネエターナル「Gのレコンギスタ」追加CM 15秒_定常",
+      "url": "https://www.youtube.com/watch?v=iTTy3GdfgZE",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "ggene",
+      "kind": "youtube",
+      "title": "ジージェネエターナル「Gのレコンギスタ」メインステージ追加PV",
+      "url": "https://www.youtube.com/watch?v=kTZdMAQF_-k",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 ジャイアンツの部 とものりお 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/yocC-eWE1x0",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 ドラゴンズの部 たいてぃ 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/q1TIDJ2NUkk",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 カープの部 ぱせり 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/K2NEHgEtJH4",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 スワローズの部 いかぽ 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/O4CMD-HzUEY",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 ベイスターズの部の部 sak 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/xCnhwvN03gs",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "【スピリーグ2026】 タイガースの部 さくら 球団統一オーダー解説  #プロスピa #野球",
+      "url": "https://www.youtube.com/shorts/CBMayZoh3eA",
+      "date": "2026-12-24",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
       "upcoming": false
     },
     {
@@ -609,16 +1019,6 @@
       "date": "2026-12-23",
       "time": "20:00",
       "source_label": "GameWith 生放送まとめ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「プロスピA ファンフェスタ 2026シーズン in 大阪」12月26日(土)10:00〜配信！プロスピAニュースも配信決定！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9210&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-23",
-      "time": "10:00",
-      "source_label": "お知らせ",
       "upcoming": false
     },
     {
@@ -703,16 +1103,6 @@
     },
     {
       "app": "prospi",
-      "kind": "news",
-      "title": "【重要】「iOS 27/iPadOS 27」対応についてのお知らせ(12月22日15:00更新)",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=8763&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-22",
-      "time": "15:00",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
       "kind": "guide",
       "title": "プロスピコロシアム 12/22 15:00 〜 12/28 12:59",
       "url": "https://game8.jp/prospi_a/37363",
@@ -769,16 +1159,6 @@
       "date": "2026-12-22",
       "time": "",
       "source_label": "GameWith イベント一覧",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "youtube",
-      "title": "【SD ガンダム ジージェネレーション エターナル】ロードマップ発表生配信",
-      "url": "https://www.youtube.com/watch?v=1vZxysaNo98",
-      "date": "2026-12-22",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
       "upcoming": false
     },
     {
@@ -842,16 +1222,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "news",
-      "title": "「リアルタイム対戦」第20回勝ち星ランキング開始！2027年1月4日(月)14:59まで！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9032&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-21",
-      "time": "14:59",
-      "source_label": "お知らせ",
-      "upcoming": false
-    },
-    {
       "app": "monst",
       "kind": "news",
       "title": "ガチャ「STARLIGHT MIRAGE」12/22より開催！",
@@ -869,16 +1239,6 @@
       "date": "2026-12-21",
       "time": "",
       "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "Ver.23.2.0公開と強制アップデート実施について",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9193&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-21",
-      "time": "",
-      "source_label": "お知らせ",
       "upcoming": false
     },
     {
@@ -923,26 +1283,6 @@
     },
     {
       "app": "monst",
-      "kind": "youtube",
-      "title": "12/18（金）12時よりコラボ開催！【『五等分の花嫁』×モンスト】",
-      "url": "https://www.youtube.com/shorts/KAn4zIFtgIU",
-      "date": "2026-12-18",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "『五等分の花嫁』コラボCM【モンスト公式】",
-      "url": "https://www.youtube.com/watch?v=gYpIkmlKG0w",
-      "date": "2026-12-18",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
       "kind": "news",
       "title": "6種類の「復刻モンストクリスマス」が12/22より開催！期間限定クエストも再登場！",
       "url": "https://www.monster-strike.com/news/20261218_3.html",
@@ -973,132 +1313,12 @@
     },
     {
       "app": "monst",
-      "kind": "youtube",
-      "title": "【『五等分の花嫁』×モンスト】中野家の五つ子 登場！破界の星墓「シャンバラの星墓」に行ける！サポート性能が高いSSに注目！【新キャラ使ってみた｜モンスト公式】",
-      "url": "https://www.youtube.com/watch?v=6dJP7R_bJOg",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "【『五等分の花嫁』×モンスト】中野五月α 使ってみた！【新キャラ使ってみた #Shorts｜モンスト公式】",
-      "url": "https://www.youtube.com/shorts/pLGJ0zQZ-dY",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "【『五等分の花嫁』×モンスト】中野四葉α 使ってみた！【新キャラ使ってみた #Shorts｜モンスト公式】",
-      "url": "https://www.youtube.com/shorts/nvwfBGatMvQ",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "【『五等分の花嫁』×モンスト】中野三玖α 使ってみた！【新キャラ使ってみた #Shorts｜モンスト公式】",
-      "url": "https://www.youtube.com/shorts/8IfkuAJZH3s",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "新黎絶クエスト（アンビリデ）が12/26より初登場！M4のライブ配信も！",
-      "url": "https://www.monster-strike.com/news/20261217_6.html",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "モンストと『五等分の花嫁』とのクリスマス仕様のコラボイベント開催記念キャンペーンを実施！",
-      "url": "https://www.monster-strike.com/news/20261217_3.html",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "モンストWebショップで「ソフトバンク・ワイモバイルまとめて支払い」が利用可能に！ Webショップ",
-      "url": "https://www.monster-strike.com/news/20261217_8.html",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "「ジュリエット」の真獣神化が12/22に解禁！クリスマス仕様の真獣神化も！",
-      "url": "https://www.monster-strike.com/news/20261217_7.html",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "news",
-      "title": "【もうすぐ年末年始キャンペーン】「かならず当たる！超・獣神くじ」や各種キャンペーン開催！",
-      "url": "https://www.monster-strike.com/news/20261217_5.html",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "ゲーム情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
       "kind": "news",
       "title": "描き下ろし「MONST MEN'S COLLECTION」のグッズがモンストアに登場！ グッズ",
       "url": "https://www.monster-strike.com/entertainment-news/20261217_1.html",
       "date": "2026-12-17",
       "time": "",
       "source_label": "エンタメ情報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "guide",
-      "title": "の注目ニュース",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "GameWith モンストニュース速報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "guide",
-      "title": "のニュース内容",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "GameWith モンストニュース速報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "guide",
-      "title": "のモンストニュース最新情報",
-      "url": "https://game8.jp/monst/110254",
-      "date": "2026-12-17",
-      "time": "",
-      "source_label": "Game8 モンストニュース速報",
       "upcoming": false
     },
     {
@@ -1149,16 +1369,6 @@
       "date": "2026-12-15",
       "time": "",
       "source_label": "GameWith イベント一覧",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "news",
-      "title": "VIDEO 更新！",
-      "url": "https://gget.ggame.jp/jp/video/",
-      "date": "2026-12-15",
-      "time": "",
-      "source_label": "ニュース",
       "upcoming": false
     },
     {
@@ -1292,66 +1502,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "【スピリーグ2026】パ・リーグ リーグ優勝決定戦/プロスピAリーグ #6",
-      "url": "https://www.youtube.com/watch?v=lvFAU6tKjPg",
-      "date": "2026-11-29",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "【スピリーグ2026】グループリーグ パ・リーグB/プロスピAリーグ #5",
-      "url": "https://www.youtube.com/watch?v=G7vFETEKTaY",
-      "date": "2026-11-29",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "【スピリーグ2026】グループリーグ パ・リーグA/プロスピAリーグ #4",
-      "url": "https://www.youtube.com/watch?v=Joct75ao_k0",
-      "date": "2026-11-29",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "【スピリーグ2026】セ・リーグ リーグ優勝決定戦/プロスピAリーグ #3",
-      "url": "https://www.youtube.com/watch?v=GkaPodgN5fA",
-      "date": "2026-11-28",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "【スピリーグ2026】グループリーグ セ・リーグB/プロスピAリーグ #2",
-      "url": "https://www.youtube.com/watch?v=qQ_jU9fyU64",
-      "date": "2026-11-28",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "【スピリーグ2026】グループリーグ　セ・リーグA/プロスピAリーグ #1",
-      "url": "https://www.youtube.com/watch?v=Wt6fy4mgGM8",
-      "date": "2026-11-28",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
       "app": "monst",
       "kind": "news",
       "title": "11/30より日本発のオンライン酒屋「クランド」とモンストのコラボ商品を販売開始！ タイアップ",
@@ -1482,31 +1632,11 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "【イチロー・ダルビッシュ・大谷登場！】11周年特別スカウト選手先行公開！イチローも驚愕したプロ野球レジェンドたちの偉業とは？【プロスピA】",
-      "url": "https://www.youtube.com/watch?v=3AY1DVYgAX0",
-      "date": "2026-10-21",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
       "app": "smagro",
       "kind": "youtube",
       "title": "#013 『ドラゴンクエストスマッシュグロウ』の新情報を「マル」がお届け！「スマグロ マル秘 レポート」",
       "url": "https://www.youtube.com/watch?v=qhOVXWhPU-A",
       "date": "2026-10-20",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "11周年新情報発表！プロスピAニュース 11周年記念スペシャル【プロスピA】",
-      "url": "https://www.youtube.com/watch?v=iOUYSQI2wiU",
-      "date": "2026-10-18",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
       "upcoming": false
@@ -1572,16 +1702,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "プロスピA ファンフェスタ in 大阪 / スピリーグ 日本一決定戦 / ダルビッシュジェネレーションカップ 決勝大会 2026シーズン #7",
-      "url": "https://www.youtube.com/watch?v=FPylllU3AVc",
-      "date": "2026-09-28",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
       "app": "monst",
       "kind": "news",
       "title": "「超・アツマリナ祭！モンスト巡業2026」が10/3より開催！",
@@ -1617,26 +1737,6 @@
       "title": "#010 『ドラゴンクエストスマッシュグロウ』の新情報を「マル」がお届け！「スマグロ マル秘 レポート」",
       "url": "https://www.youtube.com/watch?v=VCUZbDw7gU8",
       "date": "2026-09-07",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "ダルビッシュ選手の選んだ珠玉の12選手が登場！ 2026ダルビッシュセレクション選手発表！【プロスピA】",
-      "url": "https://www.youtube.com/watch?v=-ksz_M8XNRk",
-      "date": "2026-09-07",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "2026ダルビッシュセレクション開催記念特別企画！糸井嘉男の2026ダルセレ勝手に大予想！【プロスピA】",
-      "url": "https://www.youtube.com/watch?v=o-KnNdRT-wI",
-      "date": "2026-09-06",
       "time": "",
       "source_label": "公式YouTube（最新動画）",
       "upcoming": false
@@ -1688,7 +1788,7 @@
       "label": "モンスト / GameWith モンストニュース速報",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "ok": true,
-      "count": 7,
+      "count": 5,
       "error": ""
     },
     {
@@ -1776,7 +1876,7 @@
       "label": "ジージェネ / 公式YouTube（最新動画）",
       "url": "https://www.youtube.com/channel/UC7wu64jFsV02bbu6UHUd7JA",
       "ok": true,
-      "count": 1,
+      "count": 8,
       "error": ""
     },
     {
@@ -1808,7 +1908,7 @@
       "label": "ジージェネ / GameWith イベントスケジュール",
       "url": "https://gamewith.jp/ggene-eternal/522839",
       "ok": true,
-      "count": 3,
+      "count": 7,
       "error": ""
     },
     {
@@ -1824,7 +1924,7 @@
       "label": "プロスピ / 公式YouTube（最新動画）",
       "url": "https://www.youtube.com/channel/UCWzEh28vj3mQKpe0fzVTOUw",
       "ok": true,
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
