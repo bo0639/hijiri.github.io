@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-26T02:07:22+09:00",
+  "generated_at": "2026-12-27T01:03:48+09:00",
   "items": [
+    {
+      "app": "ggene",
+      "kind": "guide",
+      "title": "ジムの日イベント 【 開催期間 】 2026/4/6(月)12:00 〜 2026/4/23(木)11:59",
+      "url": "https://game8.jp/ggene-eternal/684154",
+      "date": "2027-04-06",
+      "time": "12:00",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
     {
       "app": "ggene",
       "kind": "guide",
@@ -9,7 +19,8 @@
       "date": "2027-03-31",
       "time": "10:59",
       "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "monst",
@@ -89,16 +100,6 @@
       "date": "2027-03-13",
       "time": "12:00",
       "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "対決カーニバル",
-      "url": "https://game8.jp/prospi_a/754177",
-      "date": "2027-03-12",
-      "time": "",
-      "source_label": "Game8 イベントスケジュール",
       "upcoming": false
     },
     {
@@ -379,7 +380,8 @@
       "date": "2027-01-12",
       "time": "12:00",
       "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "ggene",
@@ -389,7 +391,8 @@
       "date": "2027-01-12",
       "time": "11:59",
       "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "ggene",
@@ -399,7 +402,8 @@
       "date": "2027-01-12",
       "time": "11:59",
       "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "ggene",
@@ -484,16 +488,6 @@
     {
       "app": "ggene",
       "kind": "guide",
-      "title": "強敵襲来 【開催予定日】 12/31(木)12:00~",
-      "url": "https://gamewith.jp/ggene-eternal/522839",
-      "date": "2026-12-31",
-      "time": "12:00",
-      "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
-    },
-    {
-      "app": "ggene",
-      "kind": "guide",
       "title": "教官からの試練 【 開催期間 】 2025/12/31(水)12:00 〜 常設",
       "url": "https://game8.jp/ggene-eternal/684154",
       "date": "2026-12-31",
@@ -504,12 +498,24 @@
     {
       "app": "ggene",
       "kind": "guide",
+      "title": "強敵襲来 【開催予定日】 12/31(木)12:00~",
+      "url": "https://gamewith.jp/ggene-eternal/522839",
+      "date": "2026-12-31",
+      "time": "12:00",
+      "source_label": "GameWith イベントスケジュール",
+      "upcoming": false,
+      "stale": true
+    },
+    {
+      "app": "ggene",
+      "kind": "guide",
       "title": "大規模攻略戦Vol.3 【開催期間】 ~12/31(木)11:29 ユニット報酬 バウンド・ドック キャラ報酬 ジェリド サポーター報酬 バスク",
       "url": "https://gamewith.jp/ggene-eternal/522839",
       "date": "2026-12-31",
       "time": "11:29",
       "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "ggene",
@@ -519,7 +525,8 @@
       "date": "2026-12-31",
       "time": "11:29",
       "source_label": "GameWith イベントスケジュール",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "ggene",
@@ -529,6 +536,36 @@
       "date": "2026-12-31",
       "time": "",
       "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "モンストの新春キャラは、ここ数年12/28のモンストニュースで発表されている。2027年も同様に、高難易度と汎用に優れた新春キャラが加わることになるだろう。",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-28",
+      "time": "",
+      "source_label": "GameWith モンストニュース速報",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "guide",
+      "title": "2025年は石川五右衛門、2024年はえびすが12/28のモンストニュースで獣神化改が発表された。こちらも恒例の流れとなっているため、今年も12/28(月)に限定キャラの獣神化改が実装されるかもしれない。",
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
+      "date": "2026-12-28",
+      "time": "",
+      "source_label": "GameWith モンストニュース速報",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "guide",
+      "title": "熱闘スタジアム",
+      "url": "https://game8.jp/prospi_a/754177",
+      "date": "2026-12-28",
+      "time": "",
+      "source_label": "Game8 イベントスケジュール",
       "upcoming": false
     },
     {
@@ -554,10 +591,10 @@
     {
       "app": "prospi",
       "kind": "news",
-      "title": "無料でエナジーを手に入れよう！公式サイトをチェック！(12月25日 16:50追記)",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9204&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-25",
-      "time": "16:50",
+      "title": "ファンフェスタin大阪についての観覧・視聴アンケート実施中：2027年1月3日(日)23:59まで",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9216&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-26",
+      "time": "23:59",
       "source_label": "お知らせ",
       "upcoming": false
     },
@@ -566,8 +603,58 @@
       "kind": "news",
       "title": "「プロスピA ファンフェスタ 2026シーズン in 大阪」12月26日(土)10:00〜配信！プロスピAニュースも配信決定！",
       "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9210&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "time": "10:00",
+      "source_label": "お知らせ",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "【2026.12.26】M4 FIGHT CLUB vs 黎絶アンビリデ【モンスト公式】",
+      "url": "https://www.youtube.com/watch?v=jDn9UCikHMg",
+      "date": "2026-12-26",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "monst",
+      "kind": "youtube",
+      "title": "みんなは解ける？モンストニュースカウントダウンクイズ！ #モンスト #モンストニュース",
+      "url": "https://www.youtube.com/shorts/4c7fagnWvHU",
+      "date": "2026-12-26",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "youtube",
+      "title": "プロスピA ファンフェスタ in 大阪 / スピリーグ 日本一決定戦 / ダルビッシュジェネレーションカップ 決勝大会 2026シーズン #7",
+      "url": "https://www.youtube.com/watch?v=FPylllU3AVc",
+      "date": "2026-12-26",
+      "time": "",
+      "source_label": "公式YouTube（最新動画）",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "guide",
+      "title": "公開された情報にて1月11日までの開催イベントが確定しています。",
+      "url": "https://game8.jp/prospi_a/37363",
+      "date": "2026-12-26",
+      "time": "",
+      "source_label": "Game8 イベント最新情報",
+      "upcoming": false
+    },
+    {
+      "app": "prospi",
+      "kind": "news",
+      "title": "無料でエナジーを手に入れよう！公式サイトをチェック！(12月25日 16:50追記)",
+      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9204&dpid=&user_id1=&user_id2=&user_id3=",
+      "date": "2026-12-25",
+      "time": "16:50",
       "source_label": "お知らせ",
       "upcoming": false
     },
@@ -702,16 +789,6 @@
       "upcoming": false
     },
     {
-      "app": "ggene",
-      "kind": "guide",
-      "title": "ポケットの中の戦争イベント 【 開催期間 】 2025/12/24(水)12:00 〜 2026/1/9(金)11:59",
-      "url": "https://game8.jp/ggene-eternal/684154",
-      "date": "2026-12-24",
-      "time": "12:00",
-      "source_label": "Game8 イベント最新情報",
-      "upcoming": false
-    },
-    {
       "app": "monst",
       "kind": "youtube",
       "title": "【『五等分の花嫁』×モンスト】中野家の五つ子 登場！降臨キャラでは貴重で高火力なSSに注目！友情ブーストLの効果が乗る「爆絶全属性ホーミング 25」が強力！【新キャラ使ってみた｜モンスト公式】",
@@ -814,16 +891,6 @@
     {
       "app": "monst",
       "kind": "guide",
-      "title": "のモンストニュース内容はこちら",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
-      "date": "2026-12-24",
-      "time": "",
-      "source_label": "GameWith モンストニュース速報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "guide",
       "title": "の注目ニュース",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "date": "2026-12-24",
@@ -849,16 +916,6 @@
       "date": "2026-12-24",
       "time": "",
       "source_label": "GameWith モンストニュース速報",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "guide",
-      "title": "のモンストニュース内容はこちら",
-      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
-      "date": "2026-12-24",
-      "time": "",
-      "source_label": "GameWith モンスト特番",
       "upcoming": false
     },
     {
@@ -942,16 +999,6 @@
       "upcoming": false
     },
     {
-      "app": "ggene",
-      "kind": "youtube",
-      "title": "ジージェネエターナル「Gのレコンギスタ」メインステージ追加PV",
-      "url": "https://www.youtube.com/watch?v=kTZdMAQF_-k",
-      "date": "2026-12-24",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
       "app": "prospi",
       "kind": "youtube",
       "title": "【スピリーグ2026】 ジャイアンツの部 とものりお 球団統一オーダー解説  #プロスピa #野球",
@@ -1002,16 +1049,6 @@
       "upcoming": false
     },
     {
-      "app": "prospi",
-      "kind": "youtube",
-      "title": "【スピリーグ2026】 タイガースの部 さくら 球団統一オーダー解説  #プロスピa #野球",
-      "url": "https://www.youtube.com/shorts/CBMayZoh3eA",
-      "date": "2026-12-24",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
       "app": "ggene",
       "kind": "guide",
       "title": "ロードマップ発表生配信 12/23(火)20:00~ ▶公式YouTube(外部リンク)",
@@ -1019,16 +1056,6 @@
       "date": "2026-12-23",
       "time": "20:00",
       "source_label": "GameWith 生放送まとめ",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "news",
-      "title": "イベント「スコアバトル」開催！12月26日(土)8:59まで！",
-      "url": "https://prospia.konami.net/arb/main/news/detail.php?id=9174&dpid=&user_id1=&user_id2=&user_id3=",
-      "date": "2026-12-23",
-      "time": "08:59",
-      "source_label": "お知らせ",
       "upcoming": false
     },
     {
@@ -1263,26 +1290,6 @@
     },
     {
       "app": "monst",
-      "kind": "youtube",
-      "title": "モンストデータランキング2026！M4(1期)VS M4(2期)【モンスト公式】",
-      "url": "https://www.youtube.com/watch?v=BpH1GzGdWC0",
-      "date": "2026-12-18",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
-      "kind": "youtube",
-      "title": "【新キャラ】ジュリエット 真獣神化！敵の弱点に強力なショットスキル、アシストスキル、SSに注目！SSターン短縮と超SSターンアクセルでSSが早めに使用可能！【新キャラ使ってみた｜モンスト公式】",
-      "url": "https://www.youtube.com/watch?v=Pk0dCoOc1dw",
-      "date": "2026-12-18",
-      "time": "",
-      "source_label": "公式YouTube（最新動画）",
-      "upcoming": false
-    },
-    {
-      "app": "monst",
       "kind": "news",
       "title": "6種類の「復刻モンストクリスマス」が12/22より開催！期間限定クエストも再登場！",
       "url": "https://www.monster-strike.com/news/20261218_3.html",
@@ -1499,7 +1506,8 @@
       "date": "2026-11-30",
       "time": "",
       "source_label": "GameWith スマグロレポート",
-      "upcoming": false
+      "upcoming": false,
+      "stale": true
     },
     {
       "app": "monst",
@@ -1589,16 +1597,6 @@
       "date": "2026-11-12",
       "time": "",
       "source_label": "エンタメ情報",
-      "upcoming": false
-    },
-    {
-      "app": "prospi",
-      "kind": "guide",
-      "title": "ドリームキャラバン 11/11 15:00 〜 11/18 14:59",
-      "url": "https://game8.jp/prospi_a/37363",
-      "date": "2026-11-11",
-      "time": "15:00",
-      "source_label": "Game8 イベント最新情報",
       "upcoming": false
     },
     {
@@ -1788,7 +1786,7 @@
       "label": "モンスト / GameWith モンストニュース速報",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/18926",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -1796,7 +1794,7 @@
       "label": "モンスト / GameWith モンスト特番",
       "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/551444",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -1851,9 +1849,10 @@
       "app": "smagro",
       "label": "スマグロ / GameWith スマグロレポート",
       "url": "https://gamewith.jp/dq-smashgrow/558661",
-      "ok": true,
-      "count": 2,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 500: Internal Server Error / 前回の結果を表示中",
+      "kept": 1
     },
     {
       "app": "smagro",
@@ -1876,7 +1875,7 @@
       "label": "ジージェネ / 公式YouTube（最新動画）",
       "url": "https://www.youtube.com/channel/UC7wu64jFsV02bbu6UHUd7JA",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": ""
     },
     {
@@ -1907,9 +1906,10 @@
       "app": "ggene",
       "label": "ジージェネ / GameWith イベントスケジュール",
       "url": "https://gamewith.jp/ggene-eternal/522839",
-      "ok": true,
-      "count": 7,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 500: Internal Server Error / 前回の結果を表示中",
+      "kept": 7
     },
     {
       "app": "ggene",
